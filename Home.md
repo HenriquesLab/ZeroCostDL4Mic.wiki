@@ -9,6 +9,8 @@ This project is a collaboration between [**Romain Laine**][3], [**Guillaume Jacq
 # How to get the notebooks
 The notebooks can be downloaded from [**here**][6], by downloading the entire repository which includes all the notebooks.
 
+![][7]
+
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
   [3]: https://twitter.com/LaineBioImaging
