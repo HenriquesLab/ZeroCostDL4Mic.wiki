@@ -11,6 +11,9 @@ The notebooks can be downloaded from [**here**][6], by downloading the entire re
 
 ![][7]
 
+Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
+![][8]
+
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
   [3]: https://twitter.com/LaineBioImaging
@@ -18,3 +21,4 @@ The notebooks can be downloaded from [**here**][6], by downloading the entire re
   [5]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/ColabFigure1_v2.png
   [6]: https://github.com/Romain-Laine/DeepLearning_Collab
   [7]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/DirectDownloadGithubCircled.png
+  [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
