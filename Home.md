@@ -15,4 +15,4 @@ The notebooks can be downloaded from [**here**][6], by downloading the entire re
   [4]: https://twitter.com/HenriquesLab
   [5]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/ColabFigure1_v2.png
   [6]: https://github.com/Romain-Laine/DeepLearning_Collab
-  [7]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/DirectDownloadGithub.png
+  [7]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/DirectDownloadGithubCircled.png
