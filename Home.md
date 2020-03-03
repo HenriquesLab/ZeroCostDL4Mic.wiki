@@ -6,13 +6,18 @@ This project is a collaboration between [**Romain Laine**][3], [**Guillaume Jacq
 
 ![][5]
 
-# How to get the notebooks
+# How to get and open the notebooks
 The notebooks can be downloaded from [**here**][6], by downloading the entire repository which includes all the notebooks.
 
 ![][7]
 
 Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
 ![][8]
+
+Then, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference on unseen dataset.
+
+ # How to get our test dataset
+The test dataset can be downloaded from this [**google drive link**][Gdrive_Link].
 
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
@@ -22,3 +27,4 @@ Then, go to the [**Google colab page**][1] and click _File > Open notebooks... >
   [6]: https://github.com/Romain-Laine/DeepLearning_Collab
   [7]: https://github.com/HenriquesLab/DeepLearning_Collab/blob/master/Wiki_files/DirectDownloadGithubCircled.png
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
+  [Gdrive_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
