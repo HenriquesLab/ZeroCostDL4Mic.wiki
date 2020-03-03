@@ -32,6 +32,8 @@ Then, follow the instructions described in the specific notebook that you select
  # How to get our test dataset
 The test dataset can be downloaded from this [**google drive link**][TrainingData_Link].
 
+![][TrainingDataFigure]
+
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
   [3]: https://twitter.com/LaineBioImaging
@@ -54,3 +56,4 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
 
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
+  [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
