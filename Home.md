@@ -23,7 +23,7 @@ The test dataset can be downloaded from this [**google drive link**][Gdrive_Link
   [2]: https://twitter.com/guijacquemet
   [3]: https://twitter.com/LaineBioImaging
   [4]: https://twitter.com/HenriquesLab
-  [5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabPaperFigure1_v4.png
+  [5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabPaperFigure 1_v4.png
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/tree/master/Colab_notebooks
   [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub.png
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
