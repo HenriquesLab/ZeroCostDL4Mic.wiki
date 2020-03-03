@@ -51,7 +51,7 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
   [CARE_NatMethods_link]: https://www.nature.com/articles/s41592-018-0216-7
   [CARE_Github_link]: https://github.com/csbdeep/csbdeep
 
-  [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/tree/master/Colab_notebooks
+  [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic
   [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub.png
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
 
