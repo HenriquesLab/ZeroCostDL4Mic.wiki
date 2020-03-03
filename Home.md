@@ -29,7 +29,7 @@ Then, go to the [**Google colab page**][1] and click _File > Open notebooks... >
 
 Then, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference on unseen dataset.
 
- # How to get our test dataset
+ # How to get the test dataset
 The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
 
 ![][TrainingDataFigure]
