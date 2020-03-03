@@ -17,20 +17,21 @@ Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv
 
 * **CARE (2D and 3D)**: provides denoising using fully supervised training. Performs better than Noise2VOID if sufficient training dataset is available. _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). The notebook was adapted from [**here**][CARE_Github_link].
 
-# How to get and open the notebooks?
+# How to get the notebooks?
 The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
 
 ![][7]
 
+ # How to get the training and test datasets?
+The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
+
+![][TrainingDataFigure]
+
+ # How to open the notebooks?
 Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
 ![][8]
 
 Then, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference on unseen dataset.
-
- # How to get the test dataset?
-The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
-
-![][TrainingDataFigure]
 
 # Collaborators
 * [**Seamus Holden**][SeamusTwitterHandle] from the University of Newcastle Upon Tyne, England, UK
