@@ -17,6 +17,8 @@ Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv
 
 * **Artificial labelling (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). The code is originally based on the code found [**here**][fnet_Github_link].
 
+* **CARE (2D and 3D)**: provides denoising using fully supervised training. Performs better than Noise2VOID if sufficient training dataset is available. _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). The notebook was adapted from [**here**][CARE_Github_link].
+
 # How to get and open the notebooks
 The notebooks can be downloaded from [**here**][6], by downloading the entire repository which includes all the notebooks.
 
@@ -44,6 +46,8 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
   [Stardist_Github_link]: https://github.com/mpicbg-csbd/stardist
   [fnet_NMeth_link]: https://www.nature.com/articles/s41592-018-0111-2
   [fnet_Github_link]: https://github.com/AllenCellModeling/pytorch_fnet
+  [CARE_NatMethods_link]: https://www.nature.com/articles/s41592-018-0216-7
+  [CARE_Github_link]: https://github.com/csbdeep/csbdeep
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/tree/master/Colab_notebooks
   [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub.png
