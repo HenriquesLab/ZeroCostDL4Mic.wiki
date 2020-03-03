@@ -17,8 +17,8 @@ Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv
 
 * **CARE (2D and 3D)**: provides denoising using fully supervised training. Performs better than Noise2VOID if sufficient training dataset is available. _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). The notebook was adapted from [**here**][CARE_Github_link].
 
-# How to get and open the notebooks
-The notebooks can be downloaded from [**here**][6], by downloading the entire repository which includes all the notebooks.
+# How to get and open the notebooks?
+The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
 
 ![][7]
 
@@ -27,7 +27,7 @@ Then, go to the [**Google colab page**][1] and click _File > Open notebooks... >
 
 Then, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference on unseen dataset.
 
- # How to get the test dataset
+ # How to get the test dataset?
 The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
 
 ![][TrainingDataFigure]
@@ -53,7 +53,7 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
   [CARE_Github_link]: https://github.com/csbdeep/csbdeep
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic
-  [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub.png
+  [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub_Release.png
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
 
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
