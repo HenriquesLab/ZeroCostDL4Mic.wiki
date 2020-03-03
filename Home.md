@@ -34,7 +34,7 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
 
 # Collaborators
 [**Seamus Holden**][SeamusTwitterHandle] from the University of Newcastle Upon Tyne, England, UK
-
+[**Christophe Leterrier**][CL_TwitterHandle] from the NeuroCyto lab, Marseille, France
 
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
@@ -61,3 +61,4 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
   [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 
   [SeamusTwitterHandle]: https://twitter.com/seamus_holden
+  [CL_TwitterHandle]: https://twitter.com/christlet
