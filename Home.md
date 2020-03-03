@@ -7,7 +7,7 @@ This [**Google Colab**][1] repository intends to provide an easy toolbox for the
 The set of Colab notebooks currently include the following networks:
 * **U-net**: for segmentation of bioimagem, typically from electron microscopy data or bright-field imaging. _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv paper**][Unet_arXiv_link]). This notebook was adapted from [**here**][Unet_Github_link].
 
-* **Noise2VOID (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
+* **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 Original notebook of Noise2Void can be found [**here**][N2V_Github_link].
 
 * **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by
