@@ -1,4 +1,4 @@
-# Zero-Cost Deep learning - What is it?
+# ZeroCostDL4Mic - What is it?
 
 This [**Google Colab**][1] repository intends to provide an easy toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging.
 
