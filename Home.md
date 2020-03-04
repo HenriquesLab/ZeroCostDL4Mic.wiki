@@ -1,6 +1,6 @@
 # ZeroCostDL4Mic - What is it?
 
-This [**Google Colab**][1] repository provides an easy-to-use toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging.
+ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging. It exploits the ease-of-use and access to GPU provided by [**Google Colab**][1]. 
 
 ![][5]
 
