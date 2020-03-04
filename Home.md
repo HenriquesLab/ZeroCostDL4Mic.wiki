@@ -1,11 +1,11 @@
 # ZeroCostDL4Mic - What is it?
 
-This [**Google Colab**][1] repository intends to provide an easy toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging.
+This [**Google Colab**][1] repository provides an easy-to-use toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging.
 
 ![][5]
 
-The set of Colab notebooks currently include the following networks:
-* **U-net**: for segmentation of bioimagem, typically from electron microscopy data or bright-field imaging. _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv paper**][Unet_arXiv_link]). This notebook was adapted from [**here**][Unet_Github_link].
+We currently provide Colab notebooks for the following popular networks:
+* **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv paper**][Unet_arXiv_link]). This notebook was adapted from [**here**][Unet_Github_link].
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 Original notebook of Noise2Void can be found [**here**][N2V_Github_link].
