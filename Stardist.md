@@ -21,7 +21,7 @@ To train a Stardist network you need matching images of nuclei and of correspond
 ### Sample preparation and image acquisition
 
 Nuclei can be stained using your method of choice (for instance using DAPI for fixed samples or SIR-DNA for live samples) and images can be acquired on a wide variety of instruments. 
-For instance, for the training datasets provided, cells were incubated with ..... (protocol here) and imaged live using a spining disk confocal microscope (more details...)
+For instance, for the training datasets provided, cells were incubated with ..... (more details coming soon) and imaged live using a spining disk confocal microscope (more details coming soon...)
 
 ### Generating masks
 
@@ -31,10 +31,7 @@ Masks can be generated manually in Fiji / imageJ by following the instructions b
 - Open your Nuclei image in Fiji
 - Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
-- Once all the nuclei have been outlined, create a new image that has the same dimension as your nuclei image (File-> New-> Image)
-- Select your new image 
-- Select all the ROI from the ROI manager and fill them (Edit-> Fill)
-- Use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
+- Once all the nuclei have been outlined, use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
 - Save the image
 
 
