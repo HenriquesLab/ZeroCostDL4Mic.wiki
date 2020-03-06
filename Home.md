@@ -9,7 +9,7 @@ We currently provide Colab notebooks for the following popular networks:
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. Original notebook of Noise2Void can be found [**here**][N2V_Github_link]. **References**: _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 
-* **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv paper**][Stardist_arXiv_link]). 
+* **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**arXiv paper**][Stardist_arXiv_link1]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
 
 * **Artificial labelling (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. The code is originally based on the code found [**here**][fnet_Github_link]. **References**: _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). 
 
@@ -46,7 +46,8 @@ Then, follow the instructions described in the specific notebook that you select
   [Unet_NMeth_link]: https://www.nature.com/articles/s41592-018-0261-2#author-information
   [N2V_arXiv_link]: https://arxiv.org/abs/1811.10980
   [N2V_Github_link]: https://github.com/juglab/n2v
-  [Stardist_arxiv_link]: https://arxiv.org/abs/1806.03535
+  [Stardist_arxiv_link1]: https://arxiv.org/abs/1806.03535
+  [Stardist_arxiv_link2]: http://openaccess.thecvf.com/content_WACV_2020/papers/Weigert_Star-convex_Polyhedra_for_3D_Object_Detection_and_Segmentation_in_Microscopy_WACV_2020_paper.pdf
   [Stardist_Github_link]: https://github.com/mpicbg-csbd/stardist
   [fnet_NMeth_link]: https://www.nature.com/articles/s41592-018-0111-2
   [fnet_Github_link]: https://github.com/AllenCellModeling/pytorch_fnet
