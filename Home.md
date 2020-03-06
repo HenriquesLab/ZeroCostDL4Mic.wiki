@@ -5,7 +5,7 @@ ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep L
 ![][5]
 
 We currently provide Colab notebooks for the following popular networks:
-* **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv paper**][Unet_arXiv_link]). This notebook was adapted from [**here**][Unet_Github_link].
+* **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. This notebook was adapted from [**here**][Unet_Github_link]. **References**: _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv**][Unet_arXiv_link]) and _U-Net: deep learning for cell counting, detection, and morphometry_ by Thorsten Falk, Dominic Mai, Robert Bensch et al. ([**Nature Methods**][Unet_NMeth_link]). 
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 Original notebook of Noise2Void can be found [**here**][N2V_Github_link].
@@ -45,6 +45,7 @@ Then, follow the instructions described in the specific notebook that you select
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
   [Unet_Github_link]: https://github.com/zhixuhao/unet
+  [Unet_NMeth_link]: https://www.nature.com/articles/s41592-018-0261-2#author-information
   [N2V_arXiv_link]: https://arxiv.org/abs/1811.10980
   [N2V_Github_link]: https://github.com/juglab/n2v
   [Stardist_arxiv_link]: https://arxiv.org/abs/1806.03535
