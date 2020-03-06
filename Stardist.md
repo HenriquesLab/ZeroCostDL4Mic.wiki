@@ -20,10 +20,11 @@ To train a Stardist network you need matching images of nuclei and of correspond
 
 ### Generating images of Nuclei
 
-
+- Example protocol here
 
 ### Generating masks
 
+- Example protocol here
 
 
 ## Training Stardist in google colab
