@@ -24,7 +24,15 @@ To train a Stardist network you need matching images of nuclei and of correspond
 
 ### Generating masks
 
-- Example protocol here
+Masks can be generated manually in Fiji / imageJ by following the instructions bellow:
+- Install Fiji 
+- Open your Nuclei image in Fiji
+- Draw the outlines of the nuclei one by one using the freehands selection tool
+- Add each outline to the ROI manager (key shortcut "t")
+- One all the nuclei have been outlined, fill the region of interest by 
+
+
+
 
 
 ## Training Stardist in google colab
