@@ -9,12 +9,11 @@ We currently provide Colab notebooks for the following popular networks:
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset for training. Original notebook of Noise2Void can be found [**here**][N2V_Github_link]. **References**: _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 
-* **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by
-Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv paper**][Stardist_arXiv_link]). This notebook was adapted from [**here**][Stardist_Github_link].
+* **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers. ([**arXiv paper**][Stardist_arXiv_link]). 
 
-* **Artificial labelling (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). The code is originally based on the code found [**here**][fnet_Github_link].
+* **Artificial labelling (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. The code is originally based on the code found [**here**][fnet_Github_link]. **References**: _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). 
 
-* **CARE (2D and 3D)**: provides denoising using fully supervised training. Performs better than Noise2VOID if sufficient training dataset is available. _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). The notebook was adapted from [**here**][CARE_Github_link].
+* **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). 
 
 # How to get the notebooks?
 The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
