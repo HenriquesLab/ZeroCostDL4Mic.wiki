@@ -25,11 +25,14 @@ To train a Stardist network you need matching images of nuclei and of correspond
 ### Generating masks
 
 Masks can be generated manually in Fiji / imageJ by following the instructions bellow:
-- Install Fiji 
+- Install [Fiji](https://fiji.sc/) 
+- Install the [LOCI plugin](https://loci.wisc.edu/software/fiji-plugins)  
 - Open your Nuclei image in Fiji
-- Draw the outlines of the nuclei one by one using the freehands selection tool
+- Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
-- One all the nuclei have been outlined, fill the region of interest by 
+- Once all the nuclei have been outlined, select all the ROI from the ROI manager and fill them (Edit-> Fill)
+- Use the LOCI plugin to create a ROI map (Plugin
+
 
 
 
