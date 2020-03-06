@@ -22,6 +22,10 @@ The latest release of the notebooks can be downloaded from [**here**][6]. All th
 
 ![][7]
 
+Alternatively, it is possible to open the latest notebooks directly by using the following links:
+
+* **CARE (2D)** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com//github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_v11.ipynb)
+
  # How to get the training and test datasets?
 The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
 
