@@ -18,9 +18,10 @@ To train a Stardist network you need matching images of nuclei and of correspond
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Stardist_nuclei_masks.png" width="500" title="Stardist masks">
 </p>
 
-### Generating images of Nuclei
+### Sample preparation and image acquisition
 
-- Example protocol here
+Nuclei can be stained using your method of choice (for instance using DAPI for fixed samples or SIR-DNA for live samples) and images can be acquired on a wide variety of instruments. 
+For instance, for the training datasets provided, cells were incubated with ..... (protocol here) and imaged live using a spining disk confocal microscope (more details...)
 
 ### Generating masks
 
@@ -31,7 +32,8 @@ Masks can be generated manually in Fiji / imageJ by following the instructions b
 - Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
 - Once all the nuclei have been outlined, select all the ROI from the ROI manager and fill them (Edit-> Fill)
-- Use the LOCI plugin to create a ROI map (Plugin
+- Use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
+- Save the image
 
 
 
