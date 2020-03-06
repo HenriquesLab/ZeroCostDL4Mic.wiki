@@ -1,0 +1,28 @@
+# Artificial Labelling using Fnet:
+
+**Fnet** is a deep-learning method that can be used to predict fluorescent labels from brightfield data. This page contains information to help you train Fnet networks in google colab using your own images.
+
+## Important disclaimer
+Fnet was created by the Johnson laboratory at the Allen Institute and you can access the original paper here:
+- [Label-free prediction of three-dimensional fluorescence images from transmitted-light microscopy](https://www.nature.com/articles/s41592-018-0111-2)
+
+Stardist code and documentation from the original publication (used here) is freely available in [GitHub](https://github.com/AllenCellModeling/pytorch_fnet/tree/release_1).
+
+**Please also cite these original papers when using Stardist with our notebook.**
+
+## Data required to train Fnet 
+
+To train an Fnet network you need matching images of cells in brightfield and in a fluorescent channel (see example below).
+<p align="center">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Stardist_nuclei_masks.png" width="500" title="Stardist masks">
+</p>
+
+### Sample preparation and image acquisition
+
+
+## Training Fnet in google colab
+
+To open Fnet in google colab 
+Once the notebook is open, follow the instructions.
+
+
