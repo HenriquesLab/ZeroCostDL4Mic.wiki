@@ -31,17 +31,17 @@ Masks can be generated manually in Fiji / imageJ by following the instructions b
 - Open your Nuclei image in Fiji
 - Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
-- Once all the nuclei have been outlined, select all the ROI from the ROI manager and fill them (Edit-> Fill)
+- Once all the nuclei have been outlined, create a new image that has the same dimension as your nuclei image (File-> New-> Image)
+- Select your new image 
+- Select all the ROI from the ROI manager and fill them (Edit-> Fill)
 - Use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
 - Save the image
 
 
 
-
-
-
 ## Training Stardist in google colab
 
-To open Stardist in google colab click on the "Open in Google Colab" button. Once the notebook is open, follow the instructions.
+To open Stardist in google colab 
+Once the notebook is open, follow the instructions.
 
 
