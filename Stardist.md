@@ -1,0 +1,33 @@
+# Segment Nuclei using Stardist:
+
+**Stardist** is deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google colab using your own images.
+
+## Important disclaimer
+Stardist was created by the Myers laboratory and you can access the original papers here:
+- [Cell Detection with Star-convex Polygons](https://arxiv.org/abs/1806.03535)
+- [Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy](https://arxiv.org/abs/1908.03636)
+
+Stardist original code and documentation is freely available in [GitHub](https://github.com/mpicbg-csbd/stardist).
+
+**Please also cite these original papers when using Stardist with our notebook.**
+
+## Data required to train Stardist 
+
+To train a Stardist network you need matching images of nuclei and of corresponding masks (see example bellow).
+<p align="center">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Stardist_nuclei_masks.png" width="500" title="Stardist masks">
+</p>
+
+### Generating images of Nuclei
+
+
+
+### Generating masks
+
+
+
+## Training Stardist in google colab
+
+To open Stardist in google colab click on the "Open in Google Colab" button. Once the notebook is open, follow the instructions.
+
+
