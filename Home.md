@@ -32,8 +32,7 @@ Then, go to the [**Google colab page**][1] and click _File > Open notebooks... >
 Then, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference on unseen dataset.
 
 # Collaborators
-* [**Seamus Holden**][SeamusTwitterHandle] from the University of Newcastle Upon Tyne, England, UK
-* [**Christophe Leterrier**][CL_TwitterHandle] from the NeuroCyto lab, Marseille, France
+To be added...
 
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
