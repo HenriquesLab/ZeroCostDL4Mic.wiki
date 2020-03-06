@@ -32,7 +32,8 @@ Masks can be generated manually in Fiji / imageJ by following the instructions b
 - Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
 - Once all the nuclei have been outlined, use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
-- Save the image
+- Save the mask image
+- Rename the mask image so that it's name matches the corresponding nuclei image
 
 
 
