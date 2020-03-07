@@ -15,7 +15,7 @@ CARE original code and documentation is freely available in [GitHub](https://git
 
 To train a CARE network you need matching images of XXXX (see example bellow).
 <p align="center">
-  <img src="" width="500" title="Stardist masks">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/CARE_wiki.png" width="500" title="">
 </p>
 
 ### Sample preparation and image acquisition
