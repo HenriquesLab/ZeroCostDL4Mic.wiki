@@ -13,14 +13,13 @@ Noise2Void original code and documentation is freely available in [GitHub](https
 
 ## Data required to train Noise2Void 
 
-To train a Noise2Void network all you need are your noisy images. One noisy image is even sufficient to train a network.
+To train a Noise2Void network, all you need are your noisy images. One noisy image is even sufficient to train a network.
 <p align="center">
-  <img src="" width="500" title="Example of a noisy image">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/N2V_wiki.png" width="500" title="Example of a noisy image">
 </p>
 
+
 ### Sample preparation and image acquisition
-
-
 
 
 
