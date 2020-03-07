@@ -21,7 +21,7 @@ To train a Stardist network you need matching images of nuclei and of correspond
 ### Sample preparation and image acquisition
 
 Nuclei can be stained using your method of choice (for instance using DAPI for fixed samples or SIR-DNA for live samples) and images can be acquired on a wide variety of instruments. 
-For instance, for the training dataset provided with our notebook, cells were incubated for 2h with 0.5 µM SiR-DNA (SiR-Hoechst) before beeing imaged live using a spinning-disk confocal microscope. The spinning-disk confocal microscope used was a Marianas spinning disk imaging system with a Yokogawa CSU-W1 scanning unit on an inverted
+For instance, for the training dataset provided with our notebook, cells were incubated for 2h with 0.5 µM SiR-DNA (SiR-Hoechst) before being imaged live using a spinning-disk confocal microscope. The spinning-disk confocal microscope used was a Marianas spinning disk imaging system with a Yokogawa CSU-W1 scanning unit on an inverted
 Zeiss Axio Observer Z1 microscope (Intelligent Imaging Innovations, Inc.) equiped with a 20× (NA 0.8) air, Plan Apochromat objective (Zeiss).
 
 ### Generating masks
