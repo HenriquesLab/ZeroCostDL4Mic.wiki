@@ -5,7 +5,7 @@
 This page contains information to help you train Noise2Void networks in google colab using your own images.
 
 ## Important disclaimer
-Noise2Void was described by [Krull *et al. Learning Denoising from Single Noisy Images](https://arxiv.org/abs/1811.10980)
+Noise2Void was described by [Krull et al. Learning Denoising from Single Noisy Images](https://arxiv.org/abs/1811.10980)
 
 Noise2Void original code and documentation is freely available in [GitHub](https://github.com/juglab/n2v).
 
@@ -13,7 +13,7 @@ Noise2Void original code and documentation is freely available in [GitHub](https
 
 ## Data required to train Noise2Void 
 
-To train a CARE network all you need is a single noisy image matching images of XXXX (see example bellow).
+To train a Noise2Void network all you need are your noisy images. One noisy image is even sufficient to train a network.
 <p align="center">
   <img src="" width="500" title="Example of a noisy image">
 </p>
