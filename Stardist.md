@@ -41,7 +41,9 @@ Masks can be generated manually in Fiji by following the instructions bellow:
 ## Training Stardist in google colab
 
 To train Stardist in google colab:
-- Download our streamlined Stardist notebook 
+- Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_v10.ipynb" download>streamlined Stardist notebook</a>
+
+  
 - Open google [colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 - Upload the notebook
 - Once the notebook is open, follow the instructions.
