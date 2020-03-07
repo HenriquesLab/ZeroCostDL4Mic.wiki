@@ -25,12 +25,12 @@ To train a CARE network you need matching images of XXXX (see example bellow).
 
 
 
-## Training CARE in google colab
+## Training CARE in Google Colab
 
-To train CARE in google colab:
+To train CARE in Google Colab:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/archive/v0.6.zip" download>streamlined ZeroCostDL4Mic notebooks</a>
  
-- Open google [colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
+- Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 - Upload one of the CARE notebook (2D or 3D).
 - Once the notebook is open, follow the instructions.
 
