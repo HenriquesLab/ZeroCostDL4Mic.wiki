@@ -1,8 +1,12 @@
 # ZeroCostDL4Mic - What is it?
 
+## Overview
+
 ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging. It exploits the ease-of-use and access to GPU provided by [**Google Colab**][1]. 
 
 ![][5]
+
+## Currently implemented networks
 
 We currently provide Colab notebooks for the following popular networks:
 * **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. This notebook was adapted from [**here**][Unet_Github_link]. **References**: _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv**][Unet_arXiv_link]) and _U-Net: deep learning for cell counting, detection, and morphometry_ by Thorsten Falk, Dominic Mai, Robert Bensch et al. ([**Nature Methods**][Unet_NMeth_link]). 
@@ -13,7 +17,13 @@ We currently provide Colab notebooks for the following popular networks:
 
 * **Artificial labelling (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. The code is originally based on the code found [**here**][fnet_Github_link]. **References**: _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). 
 
-* **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]). 
+* **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]).
+
+## Want to see a short video demonstration?
+
+| How the ZeroCostDL4Mic Notebooks work | Demonstration of how to use a ZeroCostDL4Mic Notebook |
+|:-:|:-:|
+| [![Description of Notebooks](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://www.youtube.com/watch?v=LTsf1PlcYS4) | [![Demonstration of Notebooks running](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo2_Screenshot_DemonstrationOfNotebook.png)](https://www.youtube.com/watch?v=gSZc1DL-wXI) |
 
 # How to get the notebooks?
 The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
@@ -33,12 +43,6 @@ Then, follow the instructions described in the specific notebook that you select
 
 # Collaborators
 To be added...
-
-# Want to see a short video demonstration?
-
-| How the ZeroCostDL4Mic Notebooks work | Demonstration of how to use a ZeroCostDL4Mic Notebook |
-|:-:|:-:|
-| [![Description of Notebooks](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://www.youtube.com/watch?v=LTsf1PlcYS4) | [![Demonstration of Notebooks running](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo2_Screenshot_DemonstrationOfNotebook.png)](https://www.youtube.com/watch?v=gSZc1DL-wXI) |
 
 
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
