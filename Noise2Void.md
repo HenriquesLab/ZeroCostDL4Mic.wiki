@@ -1,4 +1,4 @@
-# Denoise images using Noise2VOID:
+# Denoise images using Noise2Void:
 
 **Noise2Void** is deep-learning method that can be used to denoise microscopy images. No specific training datasets are required, only your noisy images. One noisy image is sufficient to train a network.
 
