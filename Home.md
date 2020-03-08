@@ -34,6 +34,13 @@ Then, follow the instructions described in the specific notebook that you select
 # Collaborators
 To be added...
 
+# Want to see a short video demonstration?
+
+| How the ZeroCostDL4Mic Notebooks work | Demonstration of how to use a ZeroCostDL4Mic Notebook |
+|:-:|:-:|
+| [![Description of Notebooks](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://www.youtube.com/watch?v=LTsf1PlcYS4) | [![Demonstration of Notebooks running](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo2_Screenshot_DemonstrationOfNotebook.png)](https://www.youtube.com/watch?v=gSZc1DL-wXI) |
+
+
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
   [2]: https://twitter.com/guijacquemet
   [3]: https://twitter.com/LaineBioImaging
