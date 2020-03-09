@@ -35,7 +35,7 @@ In the provided dataset, the high signal-to-noise ratio images were acquired fro
 ## Training CARE in Google Colab
 
 To train CARE in Google Colab:
-- Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/archive/v0.6.zip" download>streamlined ZeroCostDL4Mic notebooks</a>
+- Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 - Upload one of the CARE notebook (2D or 3D).
