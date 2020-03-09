@@ -1,6 +1,7 @@
 # Restore images using CARE:
 
-**CARE** is deep-learning method capable of image restauration from corrupted bio-images. The network allows image denoising and resolution improvement in 2D and 3D images, in a supervised training manner. The function of the network is essentially determined by the set of images provided in the training dataset. For instance, if noisy images are provided as input and high signal-to-noise ratio images are provided as targets, the network will perform denoising.
+**CARE** is a deep-learning method capable of image restoration from corrupted bio-images. The network allows image denoising and resolution improvement in 2D and 3D images, in a supervised training manner. The function of the network is essentially determined by the set of images provided in the training dataset. For instance, if noisy images are provided as input and high signal-to-noise ratio images are provided as targets, the network will perform denoising.
+
 
 This page contains information to help you train CARE networks in google colab using your own images.
 
