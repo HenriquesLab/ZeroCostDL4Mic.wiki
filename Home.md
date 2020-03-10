@@ -19,6 +19,8 @@ We currently provide Colab notebooks for the following popular networks:
 
 * **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature methods paper**][CARE_NatMethods_link]).
 
+![][TrainingDataFigure]
+
 ## Want to see a short video demonstration?
 
 | Description of the ZeroCostDL4Mic notebooks | Running a ZeroCostDL4Mic notebook | Example data in ZeroCostDL4Mic |
@@ -32,8 +34,6 @@ The latest release of the notebooks can be downloaded from [**here**][6]. All th
 
  # How to get the training and test datasets?
 The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
-
-![][TrainingDataFigure]
 
  # How to open the notebooks?
 Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
