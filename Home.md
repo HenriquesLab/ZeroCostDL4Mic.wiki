@@ -21,9 +21,9 @@ We currently provide Colab notebooks for the following popular networks:
 
 ## Want to see a short video demonstration?
 
-| How the ZeroCostDL4Mic Notebooks work | Demonstration of how to use a ZeroCostDL4Mic Notebook |
-|:-:|:-:|
-| [![Description of Notebooks](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://www.youtube.com/watch?v=LTsf1PlcYS4) | [![Demonstration of Notebooks running](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo2_Screenshot_DemonstrationOfNotebook.png)](https://www.youtube.com/watch?v=gSZc1DL-wXI) |
+| Description of the ZeroCostDL4Mic notebooks | Running a ZeroCostDL4Mic notebook | Example data in ZeroCostDL4Mic |
+|:-:|:-:|:-:|
+| [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://youtu.be/PUuQfP5SsqM) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo2_Screenshot_DemonstrationOfNotebook.png)](https://youtu.be/gSZc1DL-wXI) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Screenshot_AnalysisOfExampleDataInZeroCostDL4Mic.png)](https://youtu.be/lC_d4xGYvi4) |
 
 # How to get the notebooks?
 The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
