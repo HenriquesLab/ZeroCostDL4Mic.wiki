@@ -10,7 +10,7 @@ Stardist code and documentation from the original publication (used here) is fre
 
 **Please also cite these original papers when using Stardist with our notebook.**
 
-## Data required to train Fnet 
+## Data required to train fnet 
 
 To train an Fnet network you need matching images of cells in brightfield and in a fluorescent channel (see example below).
 <p align="center">
