@@ -22,7 +22,11 @@ To train an Fnet network you need matching images of cells in brightfield and in
 
 ## Training Fnet in google colab
 
-To open Fnet in google colab 
-Once the notebook is open, follow the instructions.
+To train Fnet in Google Colab:
+- Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
+ 
+- Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
+- Upload the Fnet notebook.
+- Once the notebook is open, follow the instructions.
 
 
