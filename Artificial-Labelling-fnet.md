@@ -19,6 +19,8 @@ To train an Fnet network you need matching images of cells in brightfield and in
 
 ### Sample preparation and image acquisition
 
+More information soon
+
 
 ## Training fnet in google colab
 
