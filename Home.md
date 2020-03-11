@@ -33,7 +33,9 @@ The latest release of the notebooks can be downloaded from [**here**][6]. All th
 ![][7]
 
  # How to get the training and test datasets?
-The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset. 
+The test dataset can be downloaded from this [**google drive link**][TrainingData_Link]. The figure below shows some of the representative dataset that we provide as test dataset.
+
+The description on how to acquire similar test dataset is described in the pages shown in the side bar of this page, as well as on our Supplementary Information. 
 
  # How to open the notebooks?
 Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
