@@ -1,9 +1,14 @@
 # U-net:
 
-**U-net** is a deep-learning method that .
+**U-net** is an encoder-decoder architecture originally used for image segmentation. The first half of the U-net architecture is a downsampling convolutional neural network which acts as a feature extractor from input images. The other half upsamples these results and restores an image by combining results from downsampling with the upsampled images.
 
 ## Important disclaimer
-U-net was created by 
+U-net was described in the following papers:
+
+- [**U-Net: Convolutional Networks for Biomedical Image Segmentation** by *Olaf Ronneberger, Philipp Fischer and Thomas Brox*](https://arxiv.org/abs/1505.04597)
+- [**U-Net: deep learning for cell counting, detection, and morphometry** by *Thorsten Falk et al.*](https://www.nature.com/articles/s41592-018-0261-2)
+
+U-net original code and documentation is freely available in [github](https://github.com/zhixuhao/unet) 
 
 **Please also cite these original papers when using U-net with our notebook.**
 
@@ -12,7 +17,7 @@ U-net was created by
 To train an U-net network you need matching images of 
 
 <p align="center">
-  <img src="" width="500" title="Fnet training data example">
+  <img src="" width="500" title="U-net training data example">
 </p>
 
 ### Sample preparation and image acquisition
