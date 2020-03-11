@@ -1,4 +1,4 @@
-# Artificial Labelling using Fnet:
+# Artificial Labelling using fnet:
 
 **Fnet** is a deep-learning method that can be used to predict fluorescent labels from brightfield data. This page contains information to help you train Fnet networks in google colab using your own images.
 
@@ -20,13 +20,13 @@ To train an Fnet network you need matching images of cells in brightfield and in
 ### Sample preparation and image acquisition
 
 
-## Training Fnet in google colab
+## Training fnet in google colab
 
-To train Fnet in Google Colab:
+To train fnet in Google Colab:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload the Fnet notebook.
+- Upload the fnet notebook.
 - Once the notebook is open, follow the instructions.
 
 
