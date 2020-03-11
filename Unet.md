@@ -22,6 +22,8 @@ To train an U-net network you need matching images of
 
 ### Sample preparation and image acquisition
 
+More information soon
+
 
 ## Training U-net in google colab
 
