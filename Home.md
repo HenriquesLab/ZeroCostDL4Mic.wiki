@@ -4,7 +4,7 @@
 
 ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging. It exploits the ease-of-use and access to GPU provided by [**Google Colab**][1]. 
 
-![][5]
+![][WikiMainFigure]
 
 ## Currently implemented networks
 
@@ -52,6 +52,8 @@ To be added...
   [3]: https://twitter.com/LaineBioImaging
   [4]: https://twitter.com/HenriquesLab
   [5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabPaperFigure1_v4.png
+
+  [WikiMainFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/MainFig1_Wiki_v11.png
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
   [Unet_Github_link]: https://github.com/zhixuhao/unet
