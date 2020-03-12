@@ -19,8 +19,8 @@ To train an Fnet network you need matching images of cells in brightfield and in
 
 ### Sample preparation and image acquisition
 
-More information soon
-
+Training fnet in the provided colab notebook requires 3D stacks in two channels, e.g. brightfield and fluorescent which can be acquired for example on confocal microscopes.
+To prepare a training set, the stacks need to be split into individual folders by channel. The signal files (brightfield) and their respective targets (fluorescence) must be in the same order in their respective folders. It is therefore advisable to number source-target pairs or to give the files the same names.
 
 ## Training fnet in google colab
 
