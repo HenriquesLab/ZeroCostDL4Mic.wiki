@@ -9,7 +9,7 @@
 | Training dataset | |
 | Validation dataset | |
 | Loss function | |
-| Batches (and number thereof) | |
-| Patches (and number thereof) | |
-| Steps (and number thereof) | |
+| Batches | |
+| Patches | |
+| Steps | |
 
