@@ -1,4 +1,3 @@
-# Glossary
 
 | Term | Our definition of it |
 |:-:|:-:|
