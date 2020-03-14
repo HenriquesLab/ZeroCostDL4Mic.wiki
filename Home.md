@@ -8,7 +8,7 @@ ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep L
 
 ## Currently implemented networks
 
-![][TrainingDataFigure]
+![][NetworkTasksFigure]
 
 We currently provide Colab notebooks for the following popular networks:
 * **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. This notebook was adapted from [**here**][Unet_Github_link]. **References**: _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv**][Unet_arXiv_link]) and _U-Net: deep learning for cell counting, detection, and morphometry_ by Thorsten Falk, Dominic Mai, Robert Bensch et al. ([**Nature Methods**][Unet_NMeth_link]). 
@@ -37,6 +37,9 @@ The test dataset can be downloaded from this [**google drive link**][TrainingDat
 
 The description on how to acquire similar test dataset is described in the pages shown in the side bar of this page, as well as on our Supplementary Information. 
 
+![][TrainingDataFigure]
+
+
  # How to open the notebooks?
 Then, go to the [**Google colab page**][1] and click _File > Open notebooks... > Upload_ and select the notebook that you are interested in using. 
 ![][8]
@@ -54,6 +57,7 @@ To be added...
   [5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabPaperFigure1_v4.png
 
   [WikiMainFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/MainFig1_Wiki_v11.png
+  [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingDataset_ShowOff_v1.png
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
   [Unet_Github_link]: https://github.com/zhixuhao/unet
@@ -73,7 +77,7 @@ To be added...
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
 
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
-  [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
+  [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 
   [SeamusTwitterHandle]: https://twitter.com/seamus_holden
   [CL_TwitterHandle]: https://twitter.com/christlet
