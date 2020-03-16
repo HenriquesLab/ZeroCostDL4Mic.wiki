@@ -1,4 +1,4 @@
-# Artificial Labelling using fnet:
+# Label-prediction using fnet:
 
 **fnet** is a deep-learning method that can be used to predict fluorescent labels from brightfield data. This page contains information to help you train Fnet networks in google colab using your own images.
 
