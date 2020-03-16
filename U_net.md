@@ -17,7 +17,7 @@ U-net original code and documentation is freely available in [github](https://gi
 To train an U-net network you need matching images of 
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/wiki unet" width="500" title="U-net training data example">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/wiki unet.png" width="500" title="U-net training data example">
 </p>
 
 ### Sample preparation and image acquisition
