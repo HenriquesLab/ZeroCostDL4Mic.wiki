@@ -12,7 +12,7 @@ fnet code and documentation from the original publication (used here) is freely 
 
 ## Data required to train fnet 
 
-To train an Fnet network you need matching images of cells in brightfield and in a fluorescent channel (see example below).
+To train an Fnet network you need matching images of cells in a bright-field and in a fluorescent channel (see example below).
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Fnet -wiki.png" width="500" title="Fnet training data example">
 </p>
