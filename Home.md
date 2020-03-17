@@ -68,7 +68,7 @@ To be added...
   [5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabPaperFigure1_v4.png
 
   [WikiMainFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/MainFig1_Wiki_v11.png
-  [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingDataset_ShowOff_v2.png
+  [TrainingDataFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingDataset_ShowOff_v3.png
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
   [Unet_Github_link]: https://github.com/zhixuhao/unet
