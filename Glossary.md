@@ -1,10 +1,14 @@
 
 | Term | Our definition of it |
-|:-:|:-:|
+|:-:|:---|
+| Augmentation | This is a common step in data preprocessing for DL applications. This describes the process of increasing the amount of available training data which can improve the performance of the network during training and prevent the network from overfitting. Augmentation can take different forms, such as rotating, shifting or cropping images from the training dataset.
 | Batches | As training datasets are often large they often cannot be loaded in one piece into a neural network. Hence, datasets are often split into batches of data and the network 'sees' only one batch per training step. |
 | Epoch | An epoch is a particular step during training of a network. Usually, a sequence of epochs are running sequentially during which a subset of the training dataset is used to improve the network performance. Typically, at the end of each epoch the loss function is calculated on the validation dataset. |
-| Inference | This is the step in which we use a trained network to perform a prediction on an unseen test dataset.|
-| Loss function | The loss function is a mathematical function which gives a quantitative estimate of the error between network output and a ground-truth target. This quantitative comparison is essential for the network to propagate the observed errors back through the network and improve its performance. |
+| Inference | This is the step in which we use a trained network to perform a prediction on an unseen test dataset. |
+| Input | An image given to the network for training or inference. Also referred to as source or signal. |
+| Loss | The output of the loss function |
+| Loss function | The loss function is a mathematical function which gives a quantitative estimate of the error between network output and its ground-truth target. This quantitative comparison is essential for the network to propagate the observed errors back through the network and improve its performance. |
+| Model | A specific neural network and often used equivalently to 'neural network'. |
 | Neural network | An algorithmic architecture the structure of which was inspired by the network of connected nodes and communication channels in the brain. |
 | Notebook | A notebook refers to a Jupiter notebook. They allow the running of Python code, in the online environment provided by Google Colab |
 | Overfitting | This occurs when a network learns the transformation defined by the training set almost completely. This can occur when the network is trained for too many epochs on insufficient data. When this happens, inference performance becomes unreliable as the network cannot generalize what it learned in the training dataset to new data. Avoiding overfitting is critical to achieving a high-fidelity DL network. Overfitting can be difficult to detect but a good way to avoid it is to compare a network's validation performance with its training performance: When the validation loss increases and diverges from the training loss, the network likely overfits to the given dataset. |
