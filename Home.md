@@ -35,7 +35,7 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
-| U-net | [here][Unet_NMeth_link] | Segmentation | [ISBI challenge][UnetISBILink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
+| U-net | [here][Unet_NMeth_link] | Segmentation | [ISBI challenge][UnetISBILink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb){:target="_blank"} |
 | Stardist | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (2D) | [here][N2V_arXiv_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (3D) | [here][N2V_arXiv_link] | Denoising | [here][Noise2Void3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_3D_ZeroCostDL4Mic.ipynb) |
