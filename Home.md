@@ -32,6 +32,10 @@ The latest release of the notebooks can be downloaded from [**here**][6]. All th
 
 ![][7]
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Artificial_labelling_fnet_v5.ipynb)
+
+- Launch executable versions of these notebooks using [Google Colab](http://colab.research.google.com): [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jakevdp/PythonDataScienceHandbook/blob/master/notebooks/Index.ipynb)
+
  # How to get the training and test datasets?
 
 The figure below shows some of the representative dataset that we provide as test dataset. The description on how to acquire similar test dataset is described in the pages shown in the side bar of this page, as well as on our Supplementary Information. 
