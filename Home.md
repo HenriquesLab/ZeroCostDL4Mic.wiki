@@ -28,13 +28,23 @@ We currently provide Colab notebooks for the following popular networks:
 | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/SuppVideo1_Screenshot_DescriptionOfNotebook.png)](https://youtu.be/PUuQfP5SsqM) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Screenshot_RunningAZeroCostDL4MicNotebook.png)](https://youtu.be/a0EIX1hx_F8) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Screenshot_AnalysisOfExampleDataInZeroCostDL4Mic.png)](https://youtu.be/lC_d4xGYvi4) |
 
 # How to get the notebooks?
-The latest release of the notebooks can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
+If you want to get the latest stable release of the all the notebooks as a set of individual files, it can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
 
 ![][7]
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Artificial_labelling_fnet_v5.ipynb)
+Alternatively it is possible to open the current versions of individual notebooks directly from GitHub into Cola by clicking one of the links below. You will need to create a local copy to your Google Drive in order to save and modify the notebooks.
 
-- Launch executable versions of these notebooks using [Google Colab](http://colab.research.google.com): [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jakevdp/PythonDataScienceHandbook/blob/master/notebooks/Index.ipynb)
+| Network | Task | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+|U-net | Segmentation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
+| Stardist  | Nuclei segmentation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_ZeroCostDL4Mic.ipynb) |
+| Noise2Void (2D) | Denoising | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_2D_ZeroCostDL4Mic.ipynb) |
+| Noise2Void (3D) | Denoising | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_3D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | Denoising | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (3D) | Denoising | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
+| Label-free prediction (fnet) | Artificial labelling | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
+
+
 
  # How to get the training and test datasets?
 
