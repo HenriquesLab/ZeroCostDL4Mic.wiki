@@ -55,23 +55,23 @@ If you want to get the latest stable release of the all the notebooks as a set o
 
 # Collaborators
 
-* [Lucas von Chamier][https://twitter.com/ChamierLucas]
-* [Johanna Jukkala][https://twitter.com/Liehuletti]
-* [Christoph Spahn][https://twitter.com/miCHRIScopy]
-* [Martina Lerche][https://twitter.com/martina_lerche]
-* [Sara Hernández-Pérez][https://twitter.com/sara_mattilalab]
-* [Pieta K. Mattila][https://twitter.com/mattilalab]
-* [Eleni Karinou][https://twitter.com/Kar__El]
-* [Seamus Holden][https://twitter.com/seamus_holden]
-* [Ahmet Can Solak][https://twitter.com/_ahmetcansolak]
-* [Alexander Krull][https://twitter.com/sagzehn]
-* [Tim-Oliver Buchholz][https://twitter.com/tibuch_]
-* [Florian Jug][https://twitter.com/florianjug]
-* [Loïc A Royer][https://twitter.com/loicaroyer]
-* [Mike Heilemann][https://orcid.org/0000-0002-9821-3578]
-* [Romain F. Laine][https://twitter.com/LaineBioImaging]
-* [Guillaume Jacquemet][https://twitter.com/guijacquemet]
-* [Ricardo Henriques][https://twitter.com/HenriquesLab]
+* [Lucas von Chamier](https://twitter.com/ChamierLucas)
+* [Johanna Jukkala](https://twitter.com/Liehuletti)
+* [Christoph Spahn](https://twitter.com/miCHRIScopy)
+* [Martina Lerche](https://twitter.com/martina_lerche)
+* [Sara Hernández-Pérez](https://twitter.com/sara_mattilalab)
+* [Pieta K. Mattila](https://twitter.com/mattilalab)
+* [Eleni Karinou](https://twitter.com/Kar__El)
+* [Seamus Holden](https://twitter.com/seamus_holden)
+* [Ahmet Can Solak](https://twitter.com/_ahmetcansolak)
+* [Alexander Krull](https://twitter.com/sagzehn)
+* [Tim-Oliver Buchholz](https://twitter.com/tibuch_)
+* [Florian Jug](https://twitter.com/florianjug)
+* [Loïc A Royer](https://twitter.com/loicaroyer)
+* [Mike Heilemann](https://orcid.org/0000-0002-9821-3578)
+* [Romain F. Laine](https://twitter.com/LaineBioImaging)
+* [Guillaume Jacquemet](https://twitter.com/guijacquemet)
+* [Ricardo Henriques](https://twitter.com/HenriquesLab)
 
 
 
