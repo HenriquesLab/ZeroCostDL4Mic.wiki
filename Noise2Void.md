@@ -1,8 +1,8 @@
 # Denoise images using Noise2Void:
 
-**Noise2Void** is deep-learning method that can be used to denoise microscopy images. No specific training datasets are required, only your noisy images. One noisy image is sufficient to train a network.
+**Noise2Void** is a deep-learning method that can be used to denoise microscopy images. No specific training datasets are required, only your noisy images. One noisy image is sufficient to train a network.
 
-This page contains information to help you train Noise2Void networks in google colab using your own images.
+This page contains information to help you train Noise2Void networks in Google Colab using your own images.
 
 ## Important disclaimer
 Noise2Void was described by [Krull et al. Learning Denoising from Single Noisy Images](https://arxiv.org/abs/1811.10980)
