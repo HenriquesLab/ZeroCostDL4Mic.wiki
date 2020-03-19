@@ -28,6 +28,14 @@ More information soon
 ## Training U-net in google colab
 
 To train U-net in Google Colab:
+
+
+| Network | Link to example training and test dataset | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+| U-net | [ISBI challenge][UnetISBILink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
+
+or:
+
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
@@ -35,3 +43,4 @@ To train U-net in Google Colab:
 - Once the notebook is open, follow the instructions.
 
 
+ [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
