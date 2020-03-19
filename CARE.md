@@ -5,6 +5,8 @@
 
 This page contains information to help you train CARE networks in google colab using your own images.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb)
+
 ## Important disclaimer
 CARE was described in 2018 by [Weigert *et al.* in Nature Methods](https://www.nature.com/articles/s41592-018-0216-7)
 
@@ -34,7 +36,12 @@ In the provided dataset, the high signal-to-noise ratio images were acquired fro
 
 ## Training CARE in Google Colab
 
-To train CARE in Google Colab:
+To train CARE in Google Colab :
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb)
+
+or:
+
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
