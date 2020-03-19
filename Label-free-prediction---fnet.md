@@ -24,6 +24,12 @@ To prepare a training set, the stacks need to be split into individual folders b
 
 ## Training fnet in google colab
 
+| Network | Link to example training and test dataset | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+| Label-free prediction (fnet) | [here][fnetZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
+
+or:
+
 To train fnet in Google Colab:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
@@ -31,4 +37,4 @@ To train fnet in Google Colab:
 - Upload the fnet notebook.
 - Once the notebook is open, follow the instructions.
 
-
+[fnetZenodoLink]: https://zenodo.org/record/3713386#.XnEJbC2cZQI
