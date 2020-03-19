@@ -55,4 +55,4 @@ or:
 - Upload the Stardist notebook
 - Once the notebook is open, follow the instructions.
 
-[StardistZenodoLink]: https://zenodo.org/record/3713307#.XnECAS2cZQI
+[StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
