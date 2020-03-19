@@ -53,7 +53,7 @@ If you want to get the latest stable release of the all the notebooks as a set o
 
 
 
-# Collaborators
+# Contributing authors
 
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Johanna Jukkala](https://twitter.com/Liehuletti)
@@ -104,7 +104,7 @@ If you want to get the latest stable release of the all the notebooks as a set o
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
   [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 
-  [StardistZenodoLink]: https://zenodo.org/record/3713307#.XnECAS2cZQI
+  [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
   [Noise2Void2DZenodoLink]: https://zenodo.org/record/3713315#.XnEC6i2cZQI
   [Noise2Void3DZenodoLink]: https://zenodo.org/record/3713326#.XnEJjy2cZQI
   [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
