@@ -30,7 +30,7 @@ For fixation, we employed a protocol shown to preserve the cytoskeleton and orga
 
 **Immunofluorescence staining:**
 
-Fixed specimen were permeabilised and blocked using 0.25% TX-100 (Sigma Aldrich, Germany) and 3% IgG-free BSA (Carl Roth, Germany) in PBS for 1,5 h. Cells were labelled for TOM20 using 5 µg/ml rabbit anti-TOM20 primary antibody (#sc-11415, Santa Cruz, USA) and 10 µg/ml donkey anti-rabbit-secondary antibody (Alexa Fluor 594 conjugated, #A32754, Thermo Fisher, USA) in PBS containing 0.1% TX-100 and 1% BSA for 1,5 h each. Samples were rinsed twice and washed 3x with PBS (5 min) after each incubation step. 
+Fixed specimen were permeabilised and blocked using 0.25% TX-100 (Sigma Aldrich, Germany) and 3% IgG-free BSA (Carl Roth, Germany) in PBS for 1.5 h. Cells were labelled for TOM20 using 5 µg/ml rabbit anti-TOM20 primary antibody (#sc-11415, Santa Cruz, USA) and 10 µg/ml donkey anti-rabbit-secondary antibody (Alexa Fluor 594 conjugated, #A32754, Thermo Fisher, USA) in PBS containing 0.1% TX-100 and 1% BSA for 1.5 h each. Samples were rinsed twice and washed 3x with PBS (5 min) after each incubation step. After the staining procedure, the samples were post-fixed for 10 min using 4% methanol-free formaldehlyde in PBS and washed thrice with PBS subsequently.
 
 **Image acquisition:**
 
