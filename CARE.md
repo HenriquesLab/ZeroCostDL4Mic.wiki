@@ -5,8 +5,6 @@
 
 This page contains information to help you train CARE networks in google colab using your own images.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb)
-
 ## Important disclaimer
 CARE was described in 2018 by [Weigert *et al.* in Nature Methods](https://www.nature.com/articles/s41592-018-0216-7)
 
@@ -38,7 +36,10 @@ In the provided dataset, the high signal-to-noise ratio images were acquired fro
 
 To train CARE in Google Colab :
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb)
+| Network | Link to example training and test dataset | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+| CARE (2D) | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (3D) | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
 
 or:
 
@@ -48,4 +49,5 @@ or:
 - Upload one of the CARE notebook (2D or 3D).
 - Once the notebook is open, follow the instructions.
 
-
+ [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
+ [CARE3DZenodoLink]: https://zenodo.org/record/3713337#.XnEJui2cZQI
