@@ -37,7 +37,6 @@ or:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload one of the Noise2Void notebook (2D or 3D).
 - Once the notebook is open, follow the instructions.
 
 [Noise2Void2DZenodoLink]: https://zenodo.org/record/3713315#.XnEC6i2cZQI
