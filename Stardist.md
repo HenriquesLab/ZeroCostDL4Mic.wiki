@@ -52,7 +52,6 @@ or:
 
   
 - Open google [colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload the Stardist notebook
 - Once the notebook is open, follow the instructions.
 
 [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
