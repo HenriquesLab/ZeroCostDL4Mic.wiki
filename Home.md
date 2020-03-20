@@ -98,7 +98,7 @@ If you want to get the latest stable release of the all the notebooks as a set o
   [CARE_Github_link]: https://github.com/csbdeep/csbdeep
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
-  [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DirectDownloadGithub_Release.png
+  [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ReleaseDownload.png
   [8]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenNotebook.png
 
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
