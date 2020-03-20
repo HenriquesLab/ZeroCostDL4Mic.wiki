@@ -39,7 +39,6 @@ or:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload the U-net notebook.
 - Once the notebook is open, follow the instructions.
 
 
