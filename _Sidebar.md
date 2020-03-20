@@ -4,5 +4,5 @@
 + [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
 + [Unet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
 + [Noise2Void](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Noise2Void)
-+ [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/FAQ)
++ [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
