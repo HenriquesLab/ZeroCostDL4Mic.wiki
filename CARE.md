@@ -46,7 +46,6 @@ or:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload one of the CARE notebook (2D or 3D).
 - Once the notebook is open, follow the instructions.
 
  [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
