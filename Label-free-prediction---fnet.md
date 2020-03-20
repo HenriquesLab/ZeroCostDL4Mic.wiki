@@ -48,7 +48,6 @@ To train fnet in Google Colab:
 - Download our <a href="https://github.com/HenriquesLab/ZeroCostDL4Mic/releases">streamlined ZeroCostDL4Mic notebooks</a>
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
-- Upload the fnet notebook.
 - Once the notebook is open, follow the instructions.
 
 [fnetZenodoLink]: https://zenodo.org/record/3713386#.XnEJbC2cZQI
