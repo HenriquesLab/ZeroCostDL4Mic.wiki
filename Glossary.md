@@ -2,7 +2,7 @@
 | Term | Our definition of it |
 |:-:|:---|
 | Augmentation | This is a common step in data preprocessing for DL applications. This describes the process of increasing the amount of available training data which can improve the performance of the network during training and prevent the network from overfitting. Augmentation can take different forms, such as rotating, shifting or cropping images from the training dataset.
-| Batches | As training datasets are often large they often cannot be loaded in one piece into a neural network. Hence, datasets are often split into batches of data and the network 'sees' only one batch per training step. |
+| Batches | As training datasets are sometimes quite large they often cannot be loaded in one piece into a neural network. Hence, datasets are often split into batches of data and the network 'sees' only one batch per training step. |
 | Epoch | An epoch is a round of training of a network during which the network should see the entire training dataset once. Usually, a sequence of epochs are running sequentially during which a subset of the training dataset is used to improve the network performance. Typically, at the end of each epoch the loss function is calculated on the validation dataset. |
 | Inference | This is the step in which we use a trained network to perform a prediction on an unseen test dataset. |
 | Input | An image given to the network for training or inference. Also referred to as source or signal. |
