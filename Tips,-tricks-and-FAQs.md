@@ -3,6 +3,8 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 # Tips and tricks
 
+* It really helps to read through the relevant paper(s) corresponding to the network that you wish to use, in order to understand what the network was designed for originally. Additionally, we also have a specific Wiki page for each provided network (see sidebar on the right) which contains useful info about the notebooks/networks, file format and **how to generate and curate appropriate training dataset**.
+
 * It is useful to Clear the output of all cells in the notebook before starting a new session, by using Edit/Clear all output_. This way, the cells will appear blank, which will make it easier to see which cell has been run in this session.
 
 * Certain file formats do not work for some of the networks. The preferred file format are ".tif" files for most of them. We have tried to clearly state what formats work for each, but if info are missing, please let us know. If you have other formats at hands that you wish to analyse with the notebooks (such as common microscopy formats, e.g. ".czi" or ".nd2"), it is possible to convert them to ".tif" format with the popular open-source [**Fiji**][FijiDownload_link] package.
