@@ -3,11 +3,11 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 # Tips and tricks
 
-* The patch sizes of Label-free prediction (fnet) are hard-coded within the network itself. Currently the patches are 64x64x32 (x,y,z). So, the dataset used for training need to be at the very minimum these sizes, otherwise the notebook will crash.
-
 * It is useful to Clear the output of all cells in the notebook before starting a new session, by using Edit/Clear all output_. This way, the cells will appear blank, which will make it easier to see which cell has been run in this session.
 
 * Certain file formats do not work for some of the networks. The preferred file format are ".tif" files for most of them. We have tried to clearly state what formats work for each, but if info are missing, please let us know. If you have other formats at hands that you wish to analyse with the notebooks (such as common microscopy formats, e.g. ".czi" or ".nd2"), it is possible to convert them to ".tif" format with the popular open-source [**Fiji**][FijiDownload_link] package.
+
+* The patch sizes of Label-free prediction (fnet) are hard-coded within the network itself. Currently the patches are 64x64x32 (x,y,z). So, the dataset used for training need to be at the very minimum these sizes, otherwise the notebook will crash.
 
 # FAQs
 
