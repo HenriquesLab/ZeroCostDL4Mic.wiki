@@ -5,7 +5,13 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 * The patch sizes of Label-free prediction (fnet) are hard-coded within the network itself. Currently the patches are 64x64x32 (x,y,z). So, the dataset used for training need to be at the very minimum these sizes, otherwise the notebook will crash.
 
+* It is useful to Clear the output of all cells in the notebook before starting a new session, by using Edit/Clear all output_. This way, the cells will appear blank, which will make it easier to see which cell has been run in this session.
+
+* Certain file formats do not work for some of the networks. The preferred file format are ".tif" files for most of them. We have tried to clearly state what formats work for each, but if info are missing, please let us know. If you have other formats at hands that you wish to analyse with the notebooks (such as common microscopy formats, e.g. ".czi" or ".nd2"), it is possible to convert them to ".tif" format with the popular open-source [**Fiji**][FijiDownload_link] package.
+
 # FAQs
+
+* **How can I report any issues?** If you encounter any issues, please read through this page, the paper and watch the explanatory videos. This may already help you solve some of the problems. If not, feel free to use the [**issues**][GitIssues_link] page of the repository to describe your issue (please give us some details about what networks, what dataset and errors did you get), and we will try and reply as soon as possible. Also, some other people might have also had the same problem and may already be discussed on that page, so have a look through the page to see if that's the case.
 
 * **Where can I find my Google Drive's content on the notebooks?**
 The Google Drive containing the data should be first mounted. There is always a dedicated cell for that in each of the notebook (see section 1.2 on the Stardist notebook for instance). Once mounted, the dataset will be accessible on the left of the notebook page in the _Files_ tab, _gdrive/My Drive_. 
@@ -13,6 +19,10 @@ So, run the cell (**1**), check that the drive is mounted properly (**2**) and a
 
 ![][GDriveContentAccess]
 
+* **Can I use the training data that you provide to train a model and then use this model to process my own data?** We do not recommend that our training dataset be used on any other data than those provided. More information can be found in the Supplementary Information section of our [**bioRxiv paper**][bRx_link].
 
+
+[bRx_link]: https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1
 [GDriveContentAccess]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDriveAccess_v2.png
-
+[FijiDownload_link]: https://imagej.net/Downloads
+[GitIssues_link]: https://github.com/HenriquesLab/ZeroCostDL4Mic/issues
