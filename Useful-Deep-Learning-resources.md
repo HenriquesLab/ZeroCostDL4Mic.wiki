@@ -4,7 +4,8 @@ This page aims at highlighting a few resources that have been useful for us to p
 
 * [**Deep learning for cellular image analysis**][VanValen_NM_link] by Moen E. _et al._, in Nature Methods, 2019. Another amazing review giving some in-depth insights into the mathematical components of Deep Learning. A great description and explanation of the validation/training error curves is also presented here. 
 
-
+* [**Neocognitron movie**][Neocognitron_YouTube_link]. A YouTube link to a 1986 movie about Neural Network, this is quite entertaining !
 
 [RoyerReview_NM_link]: https://www.nature.com/articles/s41592-019-0458-z
 [VanValen_NM_link]: https://www.nature.com/articles/s41592-019-0403-1
+[Neocognitron_YouTube_link]: https://www.youtube.com/watch?v=Qil4kmvm2Sw&feature=youtu.be
