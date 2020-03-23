@@ -6,6 +6,10 @@ This page aims at highlighting a few resources that have been useful for us to p
 
 * [**Neocognitron movie**][Neocognitron_YouTube_link]. A YouTube link to a 1986 movie about Neural Network, this is quite entertaining !
 
+* [**3Blue1Brown playlist on Neural network**][3Blue1Brown_NeuralNetwork_link].
+
 [RoyerReview_NM_link]: https://www.nature.com/articles/s41592-019-0458-z
 [VanValen_NM_link]: https://www.nature.com/articles/s41592-019-0403-1
 [Neocognitron_YouTube_link]: https://www.youtube.com/watch?v=Qil4kmvm2Sw&feature=youtu.be
+[3Blue1Brown_NeuralNetwork_link]: https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+
