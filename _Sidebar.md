@@ -7,4 +7,4 @@
 + [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
 + [Useful resources](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Useful-Deep-Learning-resources)
-+ [Example gallery](https://twitter.com/i/events/1242133562004045824?s=13)
++ [Example gallery](http://henriqueslab.github.io/tweet_feed_ZeroCostDL4Mic/)
