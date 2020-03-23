@@ -6,4 +6,5 @@
 + [Unet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
 + [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
++ [Useful resources](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Useful-Deep-Learning-resources)
 + [Example gallery](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Examples)
