@@ -8,8 +8,11 @@ This page aims at highlighting a few resources that have been useful for us to p
 
 * [**3Blue1Brown playlist on Neural network**][3Blue1Brown_NeuralNetwork_link]. A great YouTube video about the mathematical concepts of Neural Networks.
 
+* [**Stanford Lecture Collection on Convolutional Neural Networks for Visual Recognition**][Stanford_link]. A YouTube series of the 2017 deep learning lecture at Standford University School of Engineering. Really nice to learn more about the history, vocabulary and basic concepts underlying deep learning.
+
 [RoyerReview_NM_link]: https://www.nature.com/articles/s41592-019-0458-z
 [VanValen_NM_link]: https://www.nature.com/articles/s41592-019-0403-1
 [Neocognitron_YouTube_link]: https://www.youtube.com/watch?v=Qil4kmvm2Sw&feature=youtu.be
 [3Blue1Brown_NeuralNetwork_link]: https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+[Stanford_link]: https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
 
