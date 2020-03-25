@@ -9,7 +9,9 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 * Certain file formats do not work for some of the networks. The preferred file format are ".tif" files for most of them. We have tried to clearly state what formats work for each, but if info are missing, please let us know. If you have other formats at hands that you wish to analyse with the notebooks (such as common microscopy formats, e.g. ".czi" or ".nd2"), it is possible to convert them to ".tif" format with the popular open-source [**Fiji**][FijiDownload_link] package.
 
-* The patch sizes of Label-free prediction (fnet) are hard-coded within the network itself. Currently the patches are 64x64x32 (x,y,z). So, the dataset used for training need to be at the very minimum these sizes, otherwise the notebook will crash.
+* The patch sizes of Label-free prediction (fnet) are hard-coded within the network itself. Currently the patches are 64x64x32 (x,y,z). Stacks with fewer than 32 slices will only successfully train the model when they contain 16, 8 or 4 slices and other values will throw a tensordimensions error. More than 32 slices do not cause an error.
+
+* If an unexpected error occurs that did not appear in previous tests of the notebook given the same conditions, it may help to set *Runtime* to *Factory reset runtime*. This will reset all previously set variables and parameters, disconnect your drive and will allow you a 'fresh' start to the notebook.
 
 # FAQs
 
