@@ -14,7 +14,7 @@ U-net original code and documentation is freely available in [github](https://gi
 
 ## Data required to train U-net 
 
-To train an U-net network you need matching images of 
+To train an U-net network you need matching images of input (8-bit TIF) and masks (8-bit TIF). Additionally, the masks within the training dataset should have values being either **0** or **255**.
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/wiki unet.png" width="500" title="U-net training data example">
