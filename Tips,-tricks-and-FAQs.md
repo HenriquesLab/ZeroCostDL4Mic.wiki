@@ -13,6 +13,8 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 * If an unexpected error occurs that did not appear in previous tests of the notebook given the same conditions, it may help to set *Runtime* to *Factory reset runtime*. This will reset all previously set variables and parameters, disconnect your drive and will allow you a 'fresh' start to the notebook.
 
+* For U-net, the masks within the training dataset should be in 8-bit TIF, with values being either **0** or **255**.
+
 # FAQs
 
 * **How can I report any issues?** If you encounter any issues, please read through this page, the paper and watch the explanatory videos. This may already help you solve some of the problems. If not, feel free to use the [**issues**][GitIssues_link] page of the repository to describe your issue (please give us some details about what networks, what dataset and errors did you get), and we will try and reply as soon as possible. Also, some other people might have also had the same problem and may already be discussed on that page, so have a look through the page to see if that's the case.
