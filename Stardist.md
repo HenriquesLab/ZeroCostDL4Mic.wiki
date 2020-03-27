@@ -39,11 +39,12 @@ Masks can be generated manually in Fiji by following the instructions bellow:
 
 ## Training Stardist in google colab
 
-To train Stardist in google colab:
+To train Stardist (2D and 3D) in google colab:
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| Stardist | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_ZeroCostDL4Mic.ipynb)|
+| Stardist (2D) | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_ZeroCostDL4Mic.ipynb)|
+| Stardist (3D) | [from Stardist github][Stardist3Dgithub] | | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_3D_ZeroCostDL4Mic.ipynb) 
 
 or:
 
@@ -54,3 +55,4 @@ or:
 - Once the notebook is open, follow the instructions.
 
 [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
+[Stardist3Dgithub]: https://github.com/mpicbg-csbd/stardist/releases/download/0.3.0/demo3D.zip
