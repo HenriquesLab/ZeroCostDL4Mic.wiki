@@ -1,6 +1,6 @@
 # U-net:
 
-**U-net** is an encoder-decoder architecture originally used for image segmentation. The first half of the U-net architecture is a downsampling convolutional neural network which acts as a feature extractor from input images. The other half upsamples these results and restores an image by combining results from downsampling with the upsampled images.
+**U-net** is an encoder-decoder architecture originally used for image segmentation. The first half of the U-net architecture is a downsampling convolutional neural network which acts as a feature extractor from input images. The other half upsamples these results and restores an image by combining results from downsampling with the upsampled images. This page contains information to help you train Stardist networks in google colab using your own images.
 
 ## Important disclaimer
 U-net was described in the following papers:
