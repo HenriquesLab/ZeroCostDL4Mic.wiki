@@ -24,7 +24,7 @@ Nuclei can be stained using your method of choice (for instance using DAPI for f
 For instance, for the training dataset provided with our notebook, cells were incubated for 2h with 0.5 µM SiR-DNA (SiR-Hoechst) before being imaged live using a spinning-disk confocal microscope. The spinning-disk confocal microscope used was a Marianas spinning disk imaging system with a Yokogawa CSU-W1 scanning unit on an inverted
 Zeiss Axio Observer Z1 microscope (Intelligent Imaging Innovations, Inc.) equiped with a 20× (NA 0.8) air, Plan Apochromat objective (Zeiss).
 
-### Generating masks
+### Generating masks for Stardist 2D
 
 Masks can be generated manually in Fiji by following the instructions bellow:
 - Install [Fiji](https://fiji.sc/) 
@@ -39,7 +39,7 @@ Masks can be generated manually in Fiji by following the instructions bellow:
 
 ## Training Stardist in google colab
 
-To train Stardist (2D and 3D) in google colab:
+To train Stardist (2D or 3D) in google colab:
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
