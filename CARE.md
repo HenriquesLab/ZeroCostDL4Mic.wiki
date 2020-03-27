@@ -14,7 +14,7 @@ CARE original code and documentation is freely available in [GitHub](https://git
 
 ## Data required to train CARE 
 
-To train a CARE network you need dataset containing matching images, for instance low signal-to-noise ratio (SNR) images and high SNR images (see example below).
+To train a CARE network you need a dataset containing matching images, for instance low signal-to-noise ratio (SNR) images and high SNR images (see example below).
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/CARE_wiki.png" width="500" title="">
 </p>
