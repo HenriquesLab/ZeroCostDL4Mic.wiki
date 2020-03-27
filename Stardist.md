@@ -1,4 +1,4 @@
-# Segmenting Nuclei using Stardist:
+# Segment Nuclei using Stardist:
 
 **Stardist** is a deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google colab using your own images.
 
