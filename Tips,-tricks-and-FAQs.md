@@ -31,8 +31,17 @@ So, run the cell (**1**), check that the drive is mounted properly (**2**) and a
 
 * **Can U-net be used for 3D data as the Nature Methods paper highlights?** The current implementation of U-net that we provide does not work directly on 3D stacks. As an alternative, you can always split your stacks into individual slices and run it as a set of 2D images.
 
+* **Why do my training/validation error curves look like this?** The training and validation error curve shown below was obtained using CARE (2D) on the provided dataset and shows a large overfitting to the training data, highlighted by the two curves deviating significantly from epoch #50. From this point, the error on the training dataset decreases but the generalisation to the validation worsens. 
+![][ValidationCurve_Overfitting]
+
+By decreasing the number of patches significantly, we were able to prevent overfitting to the training dataset. Here, the two error curves concomitantly improve over time. This is a sign that the training improves prediction performance on the training dataset but also on generalised dataset from the validation pool.
+![][ValidationCurve_GoodFit]
+
 
 [bRx_link]: https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1
 [GDriveContentAccess]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDriveAccess_v2.png
 [FijiDownload_link]: https://imagej.net/Downloads
 [GitIssues_link]: https://github.com/HenriquesLab/ZeroCostDL4Mic/issues
+[ValidationCurve_Overfitting]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ValidationCurve_Overfitting.png
+[ValidationCurve_GoodFit]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ValidationCurve_GoodFit.png
+
