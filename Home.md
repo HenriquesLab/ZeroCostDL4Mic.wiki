@@ -6,11 +6,11 @@ ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep L
 
 ![][WikiMainFigure]
 
-Training data can be uploaded to the Google Drive, from where it can be used to train models using the provided Colab notebooks online. Inference on unseen data can then be performed online, therefore not requiring any local hardware or software set-up.
+Training data can be uploaded to the Google Drive from where it can be used to train models using the provided Colab notebooks in a web-browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
 
 ## Currently implemented networks
 
-We currently provide Colab notebooks for the following popular networks, covering a range of important image analysis tasks (segmentation, denoising, restoration and artificial labelling).
+We currently provide Colab notebooks for the following popular networks, covering a range of important image analysis tasks (segmentation, denoising, restoration and label-free prediction).
 
 ![][NetworkTasksFigure]
 
@@ -46,7 +46,7 @@ With the exception of the U-net training data, we provide training and test data
 | CARE (3D) | [here][CARE_NatMethods_link] | Denoising | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
 | Label-free prediction (fnet) | [here][fnet_NMeth_link] | Artificial labelling | [here][fnetZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
 
-The figure below shows some of the representative dataset that we provide as test dataset. The description on how to acquire similar test dataset is described in the pages shown in the side bar of this page, as well as on our Supplementary Information. 
+The figure below shows some of the representative datasets which we provide as examples to use the notebooks with. The description on how to acquire similar test datasets is described in the pages shown in the side bar of this page, as well as in the Supplementary Information of our paper [here](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1). 
 
 ![][TrainingDataFigure]
 
