@@ -18,7 +18,7 @@ We currently provide Colab notebooks for the following popular networks, coverin
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset. Original notebook of Noise2Void can be found [**here**][N2V_Github_link]. **References**: _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 
-* **Stardist**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**arXiv paper**][Stardist_arXiv_link1]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
+* **Stardist (2D and 3D)**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**arXiv paper**][Stardist_arXiv_link1]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
 
 * **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature Methods paper**][CARE_NatMethods_link]).
 
@@ -40,7 +40,7 @@ With the exception of the U-net training data, we provide training and test data
 |:-:|:-:|:-:|:-:|:-:|
 | U-net | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Segmentation | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink]| [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
 | Stardist 2D | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_2D_ZeroCostDL4Mic.ipynb) |
-| Stardist 3D | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_3D_ZeroCostDL4Mic.ipynb) |
+| Stardist 3D | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation | [from Stardist github][Stardist3Dgithub] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Stardist_3D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (2D) | [here][N2V_arXiv_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (3D) | [here][N2V_arXiv_link] | Denoising | [here][Noise2Void3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2VOID_3D_ZeroCostDL4Mic.ipynb) |
 | CARE (2D) | [here][CARE_NatMethods_link] | Denoising | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
@@ -109,6 +109,7 @@ If you want to get the latest stable release of the all the notebooks as a set o
   [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 
   [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
+  [Stardist3Dgithub]: https://github.com/mpicbg-csbd/stardist/releases/download/0.3.0/demo3D.zip
   [Noise2Void2DZenodoLink]: https://zenodo.org/record/3713315#.XnEC6i2cZQI
   [Noise2Void3DZenodoLink]: https://zenodo.org/record/3713326#.XnEJjy2cZQI
   [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
