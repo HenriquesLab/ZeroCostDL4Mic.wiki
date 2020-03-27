@@ -1,6 +1,6 @@
-# Segment Nuclei using Stardist:
+# Segmenting Nuclei using Stardist:
 
-**Stardist** is deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google colab using your own images.
+**Stardist** is a deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google colab using your own images.
 
 ## Important disclaimer
 Stardist was created by the Myers laboratory and you can access the original papers here:
@@ -35,7 +35,6 @@ Masks can be generated manually in Fiji by following the instructions bellow:
 - Once all the nuclei have been outlined, use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
 - Save the mask image
 - Rename the mask image so that it's name matches the corresponding nuclei image
-
 
 
 ## Training Stardist in google colab
