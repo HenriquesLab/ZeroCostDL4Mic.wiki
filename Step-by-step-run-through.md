@@ -9,35 +9,35 @@ But here are the different steps:
 
 If you decide to simply test the networks on our example training dataset, you can simply follow the different Zenodo links that we provide on [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki). You can download the whole dataset by clocking on the **Download** button on the Zenodo pages. (For U-net we do not provide dataset ourselves but point towards an available dataset originally generated for the ISBI 2012 Segmentation challenge, see the [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet) for details).
 
-FIGURE ZENODO
+![][FigureZenodoDownload]
 
-3. In order for Google Colab to have access to these data, they need to be uploaded to your Google Drive. you can do that simply by logging into your Google Drive account and clicking on NEWFIFURE and then use the _Folder upload_ option. **Please ensure that ALL the data is uploaded properly before proceeding further**.
+3. In order for Google Colab to have access to these data, they need to be uploaded to your Google Drive. you can do that simply by logging into your Google Drive account and clicking on ![][GDriveNEWbutton] and then use the _Folder upload_ option. **Please ensure that ALL the data is uploaded properly before proceeding further**.
 
-FIGURE UPLOAD FOLDER GDRIVE
+![][FigureUploadFolderDrive]
 
 4. You can directly open the Google Colab notebook from our [main Wiki page], by clicking on the corresponding **Open In Colab badge** ![][ColabBadge]. This will automatically open the notebook on Google Colab. 
 
-FIGURE OPENINCOLAB
+![][FigureOpenInColab]
 
 On the left-hand side you will find a Table of content that can be navigated through by clocking on the different items. It is important that you read the **0. Before getting started** section.
 
-FIGURE TOC
+![][FigureToC]
 
 At that stage, you will not be bale to make changes to the notebook unless you save a copy of the notebook. This can be easily done by going into _File_ and _Save a copy in Drive..._. If you are signed into a Google Drive account, this will automatically save a copy of the notebook in your Google Drive in the **Colab Notebooks** folder.
 
-FIGURE COLABNOTEBOOK FOLDER in GDRIVE
+![][ColabNotebookFolderOnGDrive]
 
 5. Now you're in the notebook, the first step is to check whether Google Colab will currently allow GPU access and, if so, what type. You can do this by running the **1.1 Change the run-time** section. The GPU type is described on the last line of the Cell output. Here, we have been allocated _Tesla P100-PCIE-16GB_.
 
-FIGURE GPU ACCESS
+![][FigureGPUaccess]
 
 6. Then, you need to give Google Colab access to the data that you uploaded into your Google Drive. This step is called **Mounting the drive** and is executed in the **1.2 Mount your Google Drive** section. You will need to be logged in and provide an access code accessible via the provided link in the notebook.
 
-FIGURE MOUNTING THE DRIVE
+![][FigureMountingDrive]
 
 Once mounted, the drive and all it content is accessible via the dedicated tab on the left of the page.
 
-FIGURE FILE TAB
+![][FigureFileTab]
 
 7. Then, we're ready to install the network and the required dependencies on the virtual machine made available to us by Google Colab. This is done by running the cell corresponding to the section **2** of the notebook. 
 
@@ -47,20 +47,33 @@ After running section 2, if you already have a trained model and only wish to pe
 
 A typical section 3 user input will look like the figure below. **Do not forget to run this cell for the notebook to take your input into account**.
 
-FIGURE USR INPUT
+![][FigureUserInput]
 
 9. The following section will initialise the network and will perform the training. You can also visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
 
-FIGURE DATA INSPECTION
+![][FigureDataInspection]
 
 10. Here we go! Now, you can start the training by running the **Train the network section**. 
 
-FIGURE TRAINING
+![][FigureTrainingSection]
 
 This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take (but yes, you have time for a coffee either way). The time taken for the training will be indicated once it's complete anyway. 
 
-FIGURE EPOCH TIME
+![][FigureEpochTime]
 
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 [ColabBadge]: https://colab.research.google.com/assets/colab-badge.svg
+[FigureZenodoDownload]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Zenodo_download_v1.png
+[GDriveNEWbutton]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDrive_New_v1.png
+[FigureUploadFolderDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDriveUpload_v1.png
+[FigureOpenInColab]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenInColab_v1.png
+[FigureToC]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ToC_v1.png
+[ColabNotebookFolderOnGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabNotebookFolder_v1.png
+[FigureGPUaccess]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/AccessToGPU_v1.png
+[FigureMountingDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DriveMounting_v1.png
+[FigureFileTab]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/FileTab_v1.png
+[FigureUserInput]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/UserInput_v1.png 
+[FigureDataInspection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DatasetInspection_v1.png
+[FigureTrainingSection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingSection_v1.png
+[FigureEpochTime]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/EpochTime_v1.png
