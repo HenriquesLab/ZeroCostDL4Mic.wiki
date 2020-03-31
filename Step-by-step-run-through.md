@@ -33,8 +33,23 @@ FIGURE GPU ACCESS
 
 6. Then, you need to give Google Colab access to the data that you uploaded into your Google Drive. This step is called **Mounting the drive** and is executed in the **1.2 Mount your Google Drive** section. You will need to be logged in and provide an access code accessible via the provided link in the notebook.
 
-FIGURE MOUNTING THE DrIVE
+FIGURE MOUNTING THE DRIVE
 
+Once mounted, the drive and all it content is accessible via the dedicated tab on the left of the page.
+
+FIGURE FILE TAB
+
+7. Then, we're ready to install the network and the required dependencies on the virtual machine made available to us by Google Colab. This is done by running the cell corresponding to the section **2** of the notebook. 
+
+After running section 2, if you already have a trained model and only wish to perform prediction using this trained model on new data, you can then jump to the **5. Use the network** section.
+
+8. Section 3 then provides very important information and requires important user input to prepare for the network training. The first part of section 3 highlights and describes the different parameters that the user will need to provide in order perform the training. This will include going the location (**path**, on the Google Drive) of the different parts of the trining dataset (source and target for fully supervised networks such as U-net, Stardist, CARE and Label-free prediction, or only the source training dataset for unsupervised networks like Noise2Void). The other parts of the user input will be the training parameters, e.g. number of epochs, number of steps, batch size. If you are unsure about the meaning of these parameters, you can also refer to our [Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary).
+
+A typical section 3 user input will look like the figure below.
+
+FIGURE USR INPUT
+
+ 
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 [ColabBadge]: https://colab.research.google.com/assets/colab-badge.svg
