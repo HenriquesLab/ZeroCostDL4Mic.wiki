@@ -5,7 +5,7 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 * It really helps to read through the relevant paper(s) corresponding to the network that you wish to use, in order to understand what the network was designed for originally. Additionally, we also have a specific Wiki page for each provided network (see sidebar on the right) which contains useful info about the notebooks/networks, file format and **how to generate and curate appropriate training dataset**.
 
-* You can set the Google Colab interface site in "Dark mode" (white text on black background) for improved visibility. This can be done through the _Tools_ tab, _Settings..._ and then in the _Site_ tab, set the Theme to *Dark*.
+* You can set the Google Colab interface site in "Dark mode" (white text on black background) for improved visibility. This can be done through the _Tools_ tab, _Settings..._ and then in the _Site_ tab, set the Theme to **Dark**.
 
 * It is useful to Clear the output of all cells in the notebook before starting a new session, by using Edit/Clear all output_. This way, the cells will appear blank, which will make it easier to see which cell has been run in this session.
 
