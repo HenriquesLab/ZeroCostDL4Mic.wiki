@@ -71,35 +71,43 @@ This step can take a few minutes to a few hours depending on the network, traini
 
 ![][FigureEpochTime]
 
-11. After training is complete, you can check how the network loss function changed over time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well
+11. After training is complete, and if you enabled the **Visual assessment** option in **Section 3**, you will be presented with a prediction side-by-side with the target image for visual comparison. This particular image was set aside before starting the training and was therefore never seen by the network previously, this is a good way to see how the network behaves. More quantitative assessment of the trained model can be performed later on if the user has made some quality control data available.
 
-![][FigureErrorCurve]
+![][FigureVisualAssessment]
 
 12. Additionally, Stardist has a step of network optimisation. Not all networks have this step, so please follow the notebook and you'll be alright.
 
-FIGURE NET OPTIMISATION
+![][FigureNetworkOptimisation]
 
 13. At that stage, the trained model will have been saved automatically in the mounted Google Drive in the _model folder_ chosen in **section 3**. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
 
-FIGURE MODEL IN GDRIVE
+![][FigureModelinGDrive]
 
 14. **Section 5** is very important! It allows you to perform some important quality control on the trained network. This can be evaluated using 2 complementary approaches: (1) Observe the evolution of the loss function as a function of training time, and (2) Mapping errors on Quality control dataset (also often called "Test dataset" in the machine learning field), where the known ground truth can be compared to the prediction from these trusted dataset. **These dataset should not be included in the training dataset during training, otherwise the network performance will be over-estimated**.
 
-FIGURE ERROR CURVES and FIGURE QC DATA
+Below are examples of loss function curves over training time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well.
+
+![][FigureErrorCurve]
+
+The second stage of quality control is to see whether the network is able to generalise to unseen dataset. This is performed here by the user providing a set of data with the known ground truth output. We use both Squared Error maps and SSIM maps and metrics in order to visually and qualitatively assess whether the model can provide accurate output from unseen data.
 
 **More info about how to interpret the Square Error and the SSIM maps, as well as the metrics.**
+
+PLACEHOLDER FOR SE AND SSIM MAPS
 
 # Using the trained model to obtain predictions on new data
 
 15. The last step, available in **Section 6**, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to use.
 
-FIGURE ABOUT RUNNING PREDICTION CELL
+![][FigureRunningPredictions]
 
 The notebook will show you an example of prediction output. Here, in this example we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained form the prediction.
 
-FIGURE PREDICTION OUTPUT
+![][FigurePredictionOutput]
 
-16. The predictions obtained form the unseen data is now available in the **Results folder** chosen 
+16. The predictions obtained form the unseen data is now available in the **Results folder** as chosen earlier and can therefore be downloaded from your Google Drive for further analysis.
+
+![][FigurePredictionResultsinGDrive]
 
 
 
@@ -119,4 +127,10 @@ FIGURE PREDICTION OUTPUT
 [FigureDataInspection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DatasetInspection_v1.png
 [FigureTrainingSection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingSection_v1.png
 [FigureEpochTime]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/EpochTime_v1.png
+[FigureVisualAssessment]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/VisualAssessment_v1.png
 [FigureErrorCurve]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ErrorCurve_v1.png
+[FigureNetworkOptimisation]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/NetworkOptimisation_v1.png
+[FigureModelinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/CheckModelInDrive_v1.png
+[FigureRunningPredictions]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionCell_v1.png
+[FigurePredictionOutput]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionOutput_v1.png
+[FigurePredictionResultsinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionResultsinGDrive_v1.png
