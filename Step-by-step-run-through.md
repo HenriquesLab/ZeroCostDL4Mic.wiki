@@ -51,5 +51,16 @@ FIGURE USR INPUT
 
 9. The following section will initialise the network and will perform the training. You can also visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
 
+FIGURE DATA INSPECTION
+
+10. Here we go! Now, you can start the training by running the **Train the network section**. 
+
+FIGURE TRAINING
+
+This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take (but yes, you have time for a coffee either way). The time taken for the training will be indicated once it's complete anyway. 
+
+FIGURE EPOCH TIME
+
+
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 [ColabBadge]: https://colab.research.google.com/assets/colab-badge.svg
