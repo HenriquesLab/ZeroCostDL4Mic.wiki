@@ -1,5 +1,5 @@
 + [Home](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki)
-+ [Ste by step runthrough] (https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Step-by-step-run-through)
++ [Ste by step runthrough](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Step-by-step-run-through)
 + [Unet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
 + [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
 + [Noise2Void](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Noise2Void)
