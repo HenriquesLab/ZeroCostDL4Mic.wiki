@@ -67,7 +67,7 @@ A typical section 3 user input will look like the figure below. **Do not forget 
 
 ![][FigureTrainingSection]
 
-This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take (but yes, you have time for a coffee either way). The time taken for the training will be indicated once it's complete anyway. 
+This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take ((here shown as ~2s / epochs and 400 epochs, it should take about 15min, so yes, you have time for a coffee). The time taken for the training will be indicated once it's complete. 
 
 ![][FigureEpochTime]
 
@@ -79,7 +79,7 @@ This step can take a few minutes to a few hours depending on the network, traini
 
 ![][FigureNetworkOptimisation]
 
-13. At that stage, the trained model will have been saved automatically in the mounted Google Drive in the _model folder_ chosen in **section 3**. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
+13. At that stage, the trained model will have been saved automatically in the mounted Google Drive in the _model folder_ chosen in **Section 3**. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
 
 ![][FigureModelinGDrive]
 
@@ -118,9 +118,9 @@ The notebook will show you an example of prediction output. Here, in this exampl
 [GDriveNEWbutton]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDrive_New_v1.png
 [FigureUploadFolderDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GDriveUpload_v1.png
 [FigureOpenInColab]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/OpenInColab_v1.png
-[FigureToC]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ToC_v1.png
+[FigureToC]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ToC_v2.png
 [ColabNotebookFolderOnGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ColabNotebookFolder_v1.png
-[FigureGPUaccess]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/AccessToGPU_v1.png
+[FigureGPUaccess]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/AccessToGPU_v2.png
 [FigureMountingDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DriveMounting_v1.png
 [FigureFileTab]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/FileTab_v1.png
 [FigureUserInput]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/UserInput_v1.png 
@@ -130,7 +130,7 @@ The notebook will show you an example of prediction output. Here, in this exampl
 [FigureVisualAssessment]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/VisualAssessment_v1.png
 [FigureErrorCurve]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ErrorCurve_v1.png
 [FigureNetworkOptimisation]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/NetworkOptimisation_v1.png
-[FigureModelinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/CheckModelInDrive_v1.png
+[FigureModelinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/CheckModelInDrive_v2.png
 [FigureRunningPredictions]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionCell_v1.png
 [FigurePredictionOutput]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionOutput_v1.png
 [FigurePredictionResultsinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionResultsinGDrive_v1.png
