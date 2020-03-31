@@ -11,7 +11,7 @@ If you decide to simply test the networks on our example training dataset, you c
 
 FIGURE ZENODO
 
-3. In order for Google Colab to have access to these data, they need to be uploaded to your Google Drive. you can do that simply by logging into your Google Drive account and clicking on NEWFIFURE and then use the _Folder upload_ option.
+3. In order for Google Colab to have access to these data, they need to be uploaded to your Google Drive. you can do that simply by logging into your Google Drive account and clicking on NEWFIFURE and then use the _Folder upload_ option. **Please ensure that ALL the data is uploaded properly before proceeding further**.
 
 FIGURE UPLOAD FOLDER GDRIVE
 
@@ -43,13 +43,13 @@ FIGURE FILE TAB
 
 After running section 2, if you already have a trained model and only wish to perform prediction using this trained model on new data, you can then jump to the **5. Use the network** section.
 
-8. Section 3 then provides very important information and requires important user input to prepare for the network training. The first part of section 3 highlights and describes the different parameters that the user will need to provide in order perform the training. This will include going the location (**path**, on the Google Drive) of the different parts of the trining dataset (source and target for fully supervised networks such as U-net, Stardist, CARE and Label-free prediction, or only the source training dataset for unsupervised networks like Noise2Void). The other parts of the user input will be the training parameters, e.g. number of epochs, number of steps, batch size. If you are unsure about the meaning of these parameters, you can also refer to our [Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary).
+8. Section 3 then provides very important information and requires important user input to prepare for the network training. The first part of section 3 highlights and describes the different parameters that the user will need to provide in order perform the training. This will include going the location (**path**, on the Google Drive) of the different parts of the trining dataset (source and target for fully supervised networks such as U-net, Stardist, CARE and Label-free prediction, or only the source training dataset for unsupervised networks like Noise2Void). The other parts of the user input will be the training parameters, e.g. number of epochs, number of steps, batch size. If you are unsure about the meaning of these parameters, you can also refer to our [Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary). Some parameters are currently considered as advanced and can simply be left as their default values if the user wants to get started with a simple training session.
 
-A typical section 3 user input will look like the figure below.
+A typical section 3 user input will look like the figure below. **Do not forget to run this cell for the notebook to take your input into account**.
 
 FIGURE USR INPUT
 
- 
+9. The following section will initialise the network and will perform the training. You can also visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
 [ColabBadge]: https://colab.research.google.com/assets/colab-badge.svg
