@@ -1,3 +1,6 @@
+**WARNING!! This page is under construction. WARNING !!!**
+
+
 This page describes the workflow of a typical notebook run-through in a step-by-step fashion. You can also refer to [this video](https://www.youtube.com/watch?v=GzD2gamVNHI&feature=youtu.be) for a complete run-through.
 
 But here are the different steps:
@@ -60,6 +63,28 @@ A typical section 3 user input will look like the figure below. **Do not forget 
 This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take (but yes, you have time for a coffee either way). The time taken for the training will be indicated once it's complete anyway. 
 
 ![][FigureEpochTime]
+
+11. After training is complete, you can check how the network loss function changed over time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well
+
+FIGURE ERROR CURVE
+
+12. Additionally, Stardist has a step of network optimisation. Not all networks have this step, so please follow the notebook and you'll be alright.
+
+FIGURE NET OPTIMISATION
+
+13. At that stage, the trained model will have been saved automatically in the mounted Google Drive in the _model folder_ chosen in **section 3**. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
+
+FIGURE MODEL IN GDRIVE
+
+14. **Section 5** is very important! It allows you to perform some important quality control on the trained network. This can be evaluated using 2 complementary approaches: (1) Observe the evolution of the loss function as a function of training time, and (2) Mapping errors on Quality control dataset (also often called "Test dataset" in the machine learning field), where the known ground truth can be compared to the prediction from these trusted dataset. **These dataset should not be included in the training dataset during training, otherwise the network performance will be over-estimated**.
+
+FIGURE ERROR CURVES and FIGURE QC DATA
+
+**More info about how to interpret the Square Error and the SSIM maps, as well as the metrics.**
+
+
+15. The last step, available in **Section 6**, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to use
+
 
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
