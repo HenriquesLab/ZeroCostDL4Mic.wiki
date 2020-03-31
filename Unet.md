@@ -22,13 +22,25 @@ To train U-net network you need matching images of input (8-bit TIF) and masks (
 
 ### Sample preparation and image acquisition
 
-As an example dataset to train U-net in our notebook, we are using the dataset the original Unet was designed for which are EM images of neuronal membranes and segmentation masks from the ISBI segmentation challenge 2012 (more information can be found [here](https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/full?utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Neuroanatomy&id=152591)).
+As an example dataset to train U-net in our notebook, we are using the dataset the original U-net was designed for which are EM images of neuronal membranes and segmentation masks from the ISBI segmentation challenge 2012 (more information can be found [here](https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/full?utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Neuroanatomy&id=152591)).
 However, segmentation masks can also be drawn by hand using drawing tools as those which are available in Fiji/ImageJ, see for example the instructions for [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist). This is not limited to EM images and could also work e.g. for brightfield images. The masks should be saved in the same 8-bit format as the example masks given in our dataset.
 
 **!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided. !!**
 
 When using [this link](https://github.com/zhixuhao/unet) to download the dataset, please follow the steps described below:
-1. 
+1. Download the repository that contains the useful data, by clicking on _Clone or download_ and save as a .zip file.
+![][UnetDownload_step1]
+
+2. Once you have the folder downloaded, the data we are interested in are the "train-labels.tif" and "train-volume.tif" stacks.
+![][UnetDownload_step2]
+
+3. Load "train-volume.tif" stack into [Fiji](https://imagej.net/Fiji/Downloads) and save the stack as an image sequence. 
+
+![][UnetDownload_step3]
+![][UnetDownload_step4]
+
+4. The data will now be saved as individual images into a folder of your choice. Repeat the operation for the "train-labels.tif" stack. You can also set aside some of this data as test dataset.
+![][UnetDownload_step5]
 
 
 ## Training U-net in google colab
@@ -48,4 +60,10 @@ or:
 - Once the notebook is open, follow the instructions.
 
 
- [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
+[UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
+
+[UnetDownload_step1]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Unet_download_step1_v1.png
+[UnetDownload_step2]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Unet_download_step2_v1.png
+[UnetDownload_step3]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Unet_download_step3_v1.png
+[UnetDownload_step4]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Unet_download_step4_v1.png
+[UnetDownload_step5]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Unet_download_step5_v1.png
