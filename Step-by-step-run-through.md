@@ -1,9 +1,12 @@
 **WARNING!! This page is under construction. WARNING !!!**
 
-
 This page describes the workflow of a typical notebook run-through in a step-by-step fashion. You can also refer to [this video](https://www.youtube.com/watch?v=GzD2gamVNHI&feature=youtu.be) for a complete run-through.
 
+[![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ZeroCostDL4Mic_SuppVideo1_Running_a_notebook.jpg)](https://youtu.be/GzD2gamVNHI)
+
 But here are the different steps:
+
+# Preparing your data
 
 1. Decide what task you want to perform using ZeroCostDL4Mic: we currently provide published networks that can perform **image segmentation**, **denoising**, **restoration** and **artificial labelling**. Please refer to [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) for info on the currently implemented notebooks. You should also read our [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1) on the general framework to understand whether that's the right tool for you.
 ![][NetworkTasksFigure]
@@ -18,7 +21,9 @@ If you decide to simply test the networks on our example training dataset, you c
 
 ![][FigureUploadFolderDrive]
 
-4. You can directly open the Google Colab notebook from our [main Wiki page], by clicking on the corresponding **Open In Colab badge** ![][ColabBadge]. This will automatically open the notebook on Google Colab. 
+# Getting started with the notebook and initialising the parameters 
+
+4. You can directly open the Google Colab notebook from our [main Wiki page], by clicking on the corresponding **Open In Colab badge** ![][ColabBadge]. This will automatically open the notebook on Google Colab. Here, we've chosen to use the Dark mode of the notebook (white text on black background) for improved visibility.
 
 ![][FigureOpenInColab]
 
@@ -56,7 +61,9 @@ A typical section 3 user input will look like the figure below. **Do not forget 
 
 ![][FigureDataInspection]
 
-10. Here we go! Now, you can start the training by running the **Train the network section**. 
+# Training the model and performing quality control
+
+10. Here we go! Now, you can start the training by running the **Train the network section**. In some cases, the network may throw some minor warnings about TensorFlow versions, this is not an issue and this can be ignored. We have enforced specific versions of TensorFlow in order to improve reliability of the notebooks.
 
 ![][FigureTrainingSection]
 
@@ -66,7 +73,7 @@ This step can take a few minutes to a few hours depending on the network, traini
 
 11. After training is complete, you can check how the network loss function changed over time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well
 
-FIGURE ERROR CURVE
+![][FigureErrorCurve]
 
 12. Additionally, Stardist has a step of network optimisation. Not all networks have this step, so please follow the notebook and you'll be alright.
 
@@ -82,8 +89,18 @@ FIGURE ERROR CURVES and FIGURE QC DATA
 
 **More info about how to interpret the Square Error and the SSIM maps, as well as the metrics.**
 
+# Using the trained model to obtain predictions on new data
 
-15. The last step, available in **Section 6**, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to use
+15. The last step, available in **Section 6**, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to use.
+
+FIGURE ABOUT RUNNING PREDICTION CELL
+
+The notebook will show you an example of prediction output. Here, in this example we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained form the prediction.
+
+FIGURE PREDICTION OUTPUT
+
+16. The predictions obtained form the unseen data is now available in the **Results folder** chosen 
+
 
 
 
@@ -102,3 +119,4 @@ FIGURE ERROR CURVES and FIGURE QC DATA
 [FigureDataInspection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DatasetInspection_v1.png
 [FigureTrainingSection]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/TrainingSection_v1.png
 [FigureEpochTime]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/EpochTime_v1.png
+[FigureErrorCurve]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ErrorCurve_v1.png
