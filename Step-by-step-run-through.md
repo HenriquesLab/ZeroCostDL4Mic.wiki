@@ -109,7 +109,9 @@ The notebook will show you an example of prediction output. Here, in this exampl
 
 ![][FigurePredictionResultsinGDrive]
 
+# Final notes
 
+Many thanks for trying out ZeroCostDL4Mic! Whether you find it useful, intuitive or difficult and buggy, we want to hear from you and always welcome constructive feedbacks. Feel free to report issues on [this page](https://github.com/HenriquesLab/ZeroCostDL4Mic/issues) or drop us an email or simply Tweet your results using #ZeroCostDL4Mic.
 
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
