@@ -5,7 +5,7 @@
 This page contains information to help you train Noise2Void networks in Google Colab using your own images.
 
 ## Important disclaimer
-Noise2Void was described by [Krull et al. Learning Denoising from Single Noisy Images](https://arxiv.org/abs/1811.10980)
+Noise2Void was described by [Krull _et al_. Learning Denoising from Single Noisy Images](https://arxiv.org/abs/1811.10980)
 
 Noise2Void original code and documentation is freely available in [GitHub](https://github.com/juglab/n2v).
 
