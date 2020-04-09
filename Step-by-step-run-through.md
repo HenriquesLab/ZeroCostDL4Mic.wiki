@@ -81,34 +81,36 @@ Section 5 of the notebook is very important! It allows you to perform some impor
 
 (2) Compute quantitative image metrics on Quality control dataset (also often called "Test dataset" in the machine learning field), where the known ground truth can be compared to the prediction from this trusted dataset. 
 
-The Quality control datasets should not be included in the training dataset during training, otherwise the network performance will be over-estimated.
+The Quality control datasets should **not** be included in the training dataset during training, otherwise the network performance will be over-estimated.
 
-First, you will need to choose whether you are performing Quality control on the current trained model (as obtained in section 4), or whether you will be doing on a model that was previously trained in a different session. For the latter, you will need to provide model path and name. 
+12. First, you will need to choose whether you are performing Quality control on the current trained model (as obtained in section 4), or whether you will be doing on a model that was previously trained in a different session. For the latter, you will need to provide model path and name. 
 
- ---------- STOP HERE --------
-
+![][QCModelChoice]
 
 Below are examples of loss function curves over training time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well.
 
 ![][FigureErrorCurve]
 
-The second stage of quality control is to see whether the network is able to generalise to unseen dataset. This is performed here by the user providing a set of data with the known ground truth output. We use both Squared Error maps and SSIM maps and metrics in order to visually and qualitatively assess whether the model can provide accurate output from unseen data.
+13. The second stage of quality control is to see whether the network is able to generalise to unseen dataset, using a Quality control dataset. This is performed here by the user providing a set of data with the known ground truth output. Depending on the type of network, we use Root Squared Error (RSE) and SSIM or Intersection over union as metrics in order to visually and qualitatively assess whether the model can provide accurate output from unseen data.
 
-**More info about how to interpret the Square Error and the SSIM maps, as well as the metrics.**
+Here in the case of Stardist, because the model predicts a segmentation image, the metric used is Intersection over union. We describe the meaning of these metrics in details in the Supplementary information of our paper.
 
-PLACEHOLDER FOR SE AND SSIM MAPS
+![][QCmaps]
 
 # Using the trained model to obtain predictions on new data
 
-15. The last step, available in **Section 6**, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to use.
+14. The last step, available in Section 6, is what you have been waiting for the whole time: It is the generation of predictions from unseen data using the trained model. This can be performed by giving the path to the Google Drive directory containing the new unseen data that you wish to run the prediction on.
+
+A different model from the currently loaded model can also be used by providing the name and path to the model to be used.
+
 
 ![][FigureRunningPredictions]
 
-The notebook will show you an example of prediction output. Here, in this example we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained form the prediction.
+15. The notebook will show you an example of prediction chosen at random from the set of data provided. Here, in this example we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained from the prediction.
 
 ![][FigurePredictionOutput]
 
-16. The predictions obtained form the unseen data is now available in the **Results folder** as chosen earlier and can therefore be downloaded from your Google Drive for further analysis.
+16. The predictions obtained from the unseen data is now available in the Results folder as chosen earlier and can therefore be downloaded from your Google Drive for further analysis.
 
 ![][FigurePredictionResultsinGDrive]
 
@@ -139,3 +141,5 @@ Many thanks for trying out ZeroCostDL4Mic! Whether you find it useful, intuitive
 [FigureRunningPredictions]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionCell_v1.png
 [FigurePredictionOutput]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionOutput_v1.png
 [FigurePredictionResultsinGDrive]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/PredictionResultsinGDrive_v2.png
+[QCModelChoice]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/QCModelChoice_v1.png
+[QCmaps]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/QCmaps_v2.png
