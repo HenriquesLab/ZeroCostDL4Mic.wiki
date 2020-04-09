@@ -57,13 +57,13 @@ A typical section 3 user input will look like the figure below. **Do not forget 
 
 ![][FigureUserInput]
 
-9. The following section will initialise the network and will perform the training. You can also visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
+9. You will also be able to visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
 
 ![][FigureDataInspection]
 
 # Training the model and performing quality control
 
-10. Here we go! Now, you can start the training by running the **Train the network section**. In some cases, the network may throw some minor warnings about TensorFlow versions, this is not an issue and this can be ignored. We have enforced specific versions of TensorFlow in order to improve reliability of the notebooks.
+10. Here we go! Now, you can start the training by running the **Train the network** section. In some cases, the network may throw some minor warnings about TensorFlow versions, this is not an issue and this can be ignored. We have enforced specific versions of TensorFlow in order to improve reliability of the notebooks.
 
 ![][FigureTrainingSection]
 
@@ -71,19 +71,22 @@ This step can take a few minutes to a few hours depending on the network, traini
 
 ![][FigureEpochTime]
 
-11. After training is complete, and if you enabled the **Visual assessment** option in **Section 3**, you will be presented with a prediction side-by-side with the target image for visual comparison. This particular image was set aside before starting the training and was therefore never seen by the network previously, this is a good way to see how the network behaves. More quantitative assessment of the trained model can be performed later on if the user has made some quality control data available.
-
-![][FigureVisualAssessment]
-
-12. Additionally, Stardist has a step of network optimisation. Not all networks have this step, so please follow the notebook and you'll be alright.
-
-![][FigureNetworkOptimisation]
-
-13. At that stage, the trained model will have been saved automatically in the mounted Google Drive in the _model folder_ chosen in **Section 3**. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
+11. After training is complete, the trained model is automatically saved into the model_path folder previously selected. This allows you to set the training running and ignore the risk of running into time-out issues after the training is over. The following sections of the notebooks can be run as a new Colab session if sections 1 and 2 of the notebook are run again. You can download the trained model from your Google Drive for safekeeping or for sharing with another user (provided the limitations of using pre-trained model highlighted in [our bioRxiv paper](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1)).
 
 ![][FigureModelinGDrive]
 
-14. **Section 5** is very important! It allows you to perform some important quality control on the trained network. This can be evaluated using 2 complementary approaches: (1) Observe the evolution of the loss function as a function of training time, and (2) Mapping errors on Quality control dataset (also often called "Test dataset" in the machine learning field), where the known ground truth can be compared to the prediction from these trusted dataset. **These dataset should not be included in the training dataset during training, otherwise the network performance will be over-estimated**.
+Section 5 of the notebook is very important! It allows you to perform some important quality control on the trained model. This can be evaluated using 2 complementary approaches: 
+
+(1) Observe the evolution of the loss function as a function of training time. This allows for the inspection of the presence of over- or under-fitting of the model to the training dataset.
+
+(2) Compute quantitative image metrics on Quality control dataset (also often called "Test dataset" in the machine learning field), where the known ground truth can be compared to the prediction from this trusted dataset. 
+
+The Quality control datasets should not be included in the training dataset during training, otherwise the network performance will be over-estimated.
+
+First, you will need to choose whether you are performing Quality control on the current trained model (as obtained in section 4), or whether you will be doing on a model that was previously trained in a different session. For the latter, you will need to provide model path and name. 
+
+ ---------- STOP HERE --------
+
 
 Below are examples of loss function curves over training time, both from the training and validation dataset. If this doesn't make sense, please see [our Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary) and also [this review](https://www.nature.com/articles/s41592-019-0403-1), which explains how to interpret the curves very well.
 
