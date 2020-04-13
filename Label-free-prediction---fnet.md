@@ -50,4 +50,4 @@ To train fnet in Google Colab:
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 - Once the notebook is open, follow the instructions.
 
-[fnetZenodoLink]: https://zenodo.org/record/3713386#.XnEJbC2cZQI
+[fnetZenodoLink]: https://zenodo.org/record/3748967#.XpRQgy-ZNQI
