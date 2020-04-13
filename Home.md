@@ -118,7 +118,7 @@ If you want to get the latest stable release of the all the notebooks as a set o
   [Noise2Void3DZenodoLink]: https://zenodo.org/record/3713326#.XnEJjy2cZQI
   [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
   [CARE3DZenodoLink]: https://zenodo.org/record/3713337#.XnEJui2cZQI
-  [fnetZenodoLink]: https://zenodo.org/record/3713386#.XnEJbC2cZQI
+  [fnetZenodoLink]: https://zenodo.org/record/3748967#.XpRQgy-ZNQI
   [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
   
