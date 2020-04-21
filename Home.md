@@ -18,7 +18,7 @@ We currently provide Colab notebooks for the following popular networks, coverin
 
 * **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset. Original notebook of Noise2Void can be found [**here**][N2V_Github_link]. **References**: _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
 
-* **Stardist (2D and 3D)**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**arXiv paper**][Stardist_arXiv_link1]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
+* **Stardist (2D and 3D)**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**link here**][StardistMICCAIlink]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
 
 * **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature Methods paper**][CARE_NatMethods_link]).
 
@@ -121,4 +121,6 @@ If you want to get the latest stable release of the all the notebooks as a set o
   [fnetZenodoLink]: https://zenodo.org/record/3748967#.XpRQgy-ZNQI
   [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
+
+  [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   
