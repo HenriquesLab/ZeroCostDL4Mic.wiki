@@ -85,7 +85,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Ricardo Henriques](https://twitter.com/HenriquesLab)
 
-## Contributors who advised in improving networks
+## Contributors providing guidance or recommendations
 * [Martin Weigert](https://twitter.com/martweig)
 * [Uwe Schmidt](https://twitter.com/uschmidt83) 
 
