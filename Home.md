@@ -8,33 +8,26 @@ ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep L
 
 Training data can be uploaded to the Google Drive from where it can be used to train models using the provided Colab notebooks in a web-browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
 
-## Currently implemented networks
-
-We currently provide Colab notebooks for the following popular networks, covering a range of important image analysis tasks (segmentation, denoising, restoration and label-free prediction).
-
-![][NetworkTasksFigure]
-
-* **U-net**: for segmentation of bioimages, typically from electron microscopy data or bright-field imaging. This notebook was adapted from [**here**][Unet_Github_link]. **References**: _Convolutional Networks for Biomedical Image Segmentation_ by Olaf Ronneberger, Philipp Fischer, Thomas Brox ([**arXiv**][Unet_arXiv_link]) and _U-Net: deep learning for cell counting, detection, and morphometry_ by Thorsten Falk, Dominic Mai, Robert Bensch et al. ([**Nature Methods paper**][Unet_NMeth_link]). 
-
-* **Noise2Void (2D and 3D)**: for denoising directly from the raw data, unsupervised so no need for paired training dataset. Original notebook of Noise2Void can be found [**here**][N2V_Github_link]. **References**: _Noise2Void - Learning Denoising from Single Noisy Images_ by Alexander Krull, Tim-Oliver Buchholz, Florian Jug ([**arXiv paper**][N2V_arXiv_link]).
-
-* **Stardist (2D and 3D)**: for segmentation of cell nuclei in fluorescence images, specifically designed to detect round/oval objects. This notebook was adapted from [**here**][Stardist_Github_link]. **References**: _Cell Detection with Star-convex Polygons_ by Uwe Schmidt, Martin Weigert, Coleman Broaddus, and Gene Myers ([**link here**][StardistMICCAIlink]) and _Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy_ by Martin Weigert, Uwe Schmidt, Robert Haase, Ko Sugawara and Gene Myers ([**arXiv paper**][Stardist_arXiv_link2]). 
-
-* **CARE (2D and 3D)**: provides image restoration (denoising and resolution enhancement, among other features) using fully supervised training. The notebook was adapted from [**here**][CARE_Github_link]. **References**: _Content-aware image restoration: pushing the limits of fluorescence microscopy_ by Martin Weight et al. ([**Nature Methods paper**][CARE_NatMethods_link]).
-
-* **Label-free prediction (fnet)**: provides pseudo-fluorescence images from bright-field or EM data. The code is originally based on the code found [**here**][fnet_Github_link]. **References**: _Label-free prediction of three-dimensional fluorescence images from transmitted light microscopy_ by Chawin Ounkomol, Sharmishtaa Seshamani, Mary M. Maleckar, Forrest Collman & Gregory R. Johnson ([**Nature Methods paper**][fnet_NMeth_link]). 
-
 # Want to see a short video demonstration?
 
 | Running a ZeroCostDL4Mic notebook | Example data in ZeroCostDL4Mic | Romain's talk @ Aurox conference |
 |:-:|:-:|:-:|
 | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ZeroCostDL4Mic_SuppVideo1_Running_a_notebook.jpg)](https://youtu.be/l46tDyLO8QQ) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ZeroCostDL4Mic_SuppVideo2_Analysis_of_example_data.jpg)](https://youtu.be/hh2I5xJH67k) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ScreenShot_AuroxTalk_resized.jpg)](https://youtu.be/rCEbYOnNJp0) |
 
-# How to get the notebooks and test datasets?
+## Implemented networks
 
-The current versions of the individual notebooks can be directly opened from GitHub into Colab by clicking one of the respective links in the table below. **You will need to create a local copy to your Google Drive in order to save and modify the notebooks.** Once opened in Colab, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference and predictions on unseen data.
+ZeroCostDL4Mic provides fully annotated Google Colab optimised Jupyter Notebooks for popular pre-existing networks. These cover a range of important image analysis tasks (e.g. segmentation, denoising, restoration, label-free prediction). There are 3 types of implemented networks:
+* **[Fully supported](Home#fully-supported-networks)** - considered mature and considerably tested by our team. 
+* **[Under beta-testing](Home#under-beta-testing)** - an early prototype of networks which may not be stable yet.
+* **[Contributed](Home#contributed)** - networks following the ZeroCostDL4Mic guidelines and contributed by community members. Although the core ZeroCostDL4Mic team does not maintain these networks, we synergise with the developers with the goal of providing researchers with a similar workflow experience and quality control.
 
-With the exception of the U-net training data, we provide training and test datasets that were generated by our labs. These can be downloaded from Zenodo using the various links below. The U-net data was obtained from the ISBI segmentation contest.
+### How to get the notebooks and test datasets?
+
+Both fully supported and beta-testing versions of the individual notebooks can be directly opened from GitHub into Colab by clicking one of the respective links in the table below. **You will need to create a local copy to your Google Drive in order to save and modify the notebooks.** Once opened in Colab, follow the instructions described in the specific notebook that you selected to install the relevant packages, load the training dataset, train, check on test dataset and perform inference and predictions on unseen data.
+
+With the exception of the U-net training data, we provide training and test datasets that were generated by our labs. These can be downloaded from Zenodo using the various links below. The U-net data was obtained from the ISBI segmentation contest. 
+
+## Fully supported networks
 
 **!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided (more info on this on the dedicated [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)) !!**
 
@@ -49,20 +42,31 @@ With the exception of the U-net training data, we provide training and test data
 | CARE (3D) | [here][CARE_NatMethods_link] | Denoising | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
 | Label-free prediction (fnet) | [here][fnet_NMeth_link] | Artificial labelling | [here][fnetZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
 
+## Under beta-testing
 
+Available soon...
 
-The figure below shows some of the representative datasets which we provide as examples to use the notebooks with. The description on how to acquire similar test datasets is described in the pages shown in the side bar of this page, as well as in the Supplementary Information of our paper [here](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1). 
+## Contributed
+
+We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
+
+Available soon...
+
+## Example datasets
+
+The figure below shows some of the representative datasets which we provide as examples to use the notebooks with. The description on how to acquire similar test datasets is described in the pages shown in the sidebar of this page, as well as in the Supplementary Information of our paper [here](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1). 
 
 ![][TrainingDataFigure]
 
-If you want to get the latest stable release of the all the notebooks as a set of individual files, it can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
+## Downloading notebooks code
+
+If you want to get the latest fully supported and beta-testing releases of all the notebooks as a set of individual files, it can be downloaded from [**here**][6]. All the notebooks are included in the compressed folder.
 
 ![][7]
 
+# Contributors
 
-
-# Contributing authors
-
+## Founding contributors 
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Johanna Jukkala](https://twitter.com/Liehuletti)
 * [Christoph Spahn](https://twitter.com/miCHRIScopy)
@@ -81,6 +85,9 @@ If you want to get the latest stable release of the all the notebooks as a set o
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Ricardo Henriques](https://twitter.com/HenriquesLab)
 
+## Contributors providing guidance or recommendations
+* [Martin Weigert](https://twitter.com/martweig)
+* [Uwe Schmidt](https://twitter.com/uschmidt83) 
 
 
   [1]: https://colab.research.google.com/notebooks/intro.ipynb
