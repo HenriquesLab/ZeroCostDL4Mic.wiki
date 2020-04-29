@@ -9,6 +9,7 @@
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
 + [Useful resources](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Useful-Deep-Learning-resources)
 + [Example gallery](http://henriqueslab.github.io/tweet_feed_ZeroCostDL4Mic/)
-+ [How to contribute](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute/)
+
 Under construction:
-+ [New Home](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/HomeDraft)
++ [New Home](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/HomeDraft/)
++ [How to contribute](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute/)
