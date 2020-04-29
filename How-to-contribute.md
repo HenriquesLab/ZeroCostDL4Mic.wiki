@@ -8,5 +8,5 @@ Here's a list of current collaborators:
 
 | Network | Paper(s) | Contributor(s) | Task | Link to repository | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| balboa | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Rocky | Punch | direction to Mordor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
+| balboa | TP | Rocky | Punch | direction to Mordor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_ZeroCostDL4Mic.ipynb) |
 
