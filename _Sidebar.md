@@ -4,7 +4,7 @@ Main:
 + [How to contribute](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute/)
 + [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 
-Network info:
+Fully supported network info:
 + [Unet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
 + [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
 + [Noise2Void](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Noise2Void)
