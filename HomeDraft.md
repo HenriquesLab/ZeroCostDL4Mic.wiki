@@ -17,9 +17,9 @@ Training data can be uploaded to the Google Drive from where it can be used to t
 ## Implemented networks
 
 ZeroCostDL4Mic provides fully annotated Google Colab optimised Jupyter Notebooks for popular pre-existing networks. These cover a range of important image analysis tasks (segmentation, denoising, restoration, label-free prediction...). There are 3 types of implemented networks:
-* **Fully supported** - considered mature and considerably tested by our team. 
-* **Under beta-testing** - an early prototype of networks which may not be stable yet.
-* **Contributed** - networks following the ZeroCostDL4Mic guidelines and contributed by community members. Although the core ZeroCostDL4Mic team does not maintain these networks, we synergise with their developers with the goal of providing researchers with a similar workflow experience and quality-control.
+* **[Fully supported](HomeDraft#fully-supported-networks)** - considered mature and considerably tested by our team. 
+* **[Under beta-testing](HomeDraft#under-beta-testing)** - an early prototype of networks which may not be stable yet.
+* **[Contributed](HomeDraft#contributed)** - networks following the ZeroCostDL4Mic guidelines and contributed by community members. Although the core ZeroCostDL4Mic team does not maintain these networks, we synergise with their developers with the goal of providing researchers with a similar workflow experience and quality-control.
 
 ### How to get the notebooks and test datasets?
 
