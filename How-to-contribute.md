@@ -4,7 +4,7 @@ Please find **a template notebook** here [![Open In Colab](https://colab.researc
 
 Please test it extensively and provide data (training and test) as much as possible for users to be able to test performance and functionality.
 
-Here's a list of current collaborators:
+Here's a list of current contributors:
 
 | Network | Paper(s) | Contributor(s) | Task | Link to repository | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|
