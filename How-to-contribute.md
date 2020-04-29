@@ -4,7 +4,7 @@ We welcome the contribution of notebooks following the ZeroCostDL4Mic guidelines
 * Contributions are hosted in external repositories owned by the contributor(s). The ZeroCostDL4Mic website will provide links to these repositories. The contributor is responsible for providing support for their own networks.
 * Contributed notebooks should follow the structure we provide in this **template notebook** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Template_ZeroCostDL4Mic.ipynb)
 * Links to example microscopy training and test data need to be provided so that users can easily test the featured notebooks.
-* Quality control steps need to be in place to validate both training and inference. Contributors are invited to see examples from our [fully supported networks](HomeDraft#fully-supported-networks).
+* Quality control steps need to be in place to validate both training and inference. Contributors are invited to see examples from our [fully supported networks](Home#fully-supported-networks).
 * And of course, the network needs to work with the example data.
 
 ## Submitting a contribution
