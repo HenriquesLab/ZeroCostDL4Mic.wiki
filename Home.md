@@ -44,8 +44,9 @@ With the exception of the U-net training data, we provide training and test data
 
 ## Under beta-testing
 
-Available soon...
-
+| Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
+|:-:|:-:|:-:|:-:|:-:|
+| Stardist 2D -Fiji version | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation. The trained model can be used in the [Stardist Fiji plugin][Stardist_Fiji] | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/Stardist_2D_Fiji_ZeroCostDL4Mic.ipynb) |
 ## Contributed
 
 We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
@@ -111,6 +112,8 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [fnet_Github_link]: https://github.com/AllenCellModeling/pytorch_fnet
   [CARE_NatMethods_link]: https://www.nature.com/articles/s41592-018-0216-7
   [CARE_Github_link]: https://github.com/csbdeep/csbdeep
+  [Stardist_Fiji]: https://imagej.net/StarDist
+
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
   [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ReleaseDownload.png
