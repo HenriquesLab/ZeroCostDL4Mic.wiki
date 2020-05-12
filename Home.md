@@ -46,9 +46,9 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
+| Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][EliasGitHubpage] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/DeepSTORM_2D_ZeroCostDL4Mic.ipynb) |
 | Stardist 2D -Fiji version | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Nuclei segmentation. The models trained with this notebook can be used in the [Stardist Fiji plugin][Stardist_Fiji] | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/Stardist_2D_Fiji_ZeroCostDL4Mic.ipynb) |
 ## Contributed
-
 We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
 
 Available soon...
@@ -133,4 +133,5 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
-  
+  [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
+  [EliasGitHubpage]: https://github.com/EliasNehme/Deep-STORM
