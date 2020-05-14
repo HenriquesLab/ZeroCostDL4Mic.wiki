@@ -17,7 +17,7 @@ When you're ready, please send us an email with the following information:
 * Link to repository
 * Link to example training and test dataset
 
-Note that we may not to feature your network if it doesn't follow the points above or if we find a considerable issue with it. 
+Note that we may not feature your network if it doesn't follow the points above or if we find a considerable issue with it. 
 
 Thank you in advance for your help and helping us make ZeroCostDL4Mic better =).
 
