@@ -67,7 +67,9 @@ If you want to get the latest fully supported and beta-testing releases of all t
 
 # Contributors
 
-## Founding contributors 
+## Developers and testers 
+
+### Founding
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Johanna Jukkala](https://twitter.com/Liehuletti)
 * [Christoph Spahn](https://twitter.com/miCHRIScopy)
@@ -86,7 +88,12 @@ If you want to get the latest fully supported and beta-testing releases of all t
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Ricardo Henriques](https://twitter.com/HenriquesLab)
 
-## Contributors that provided guidance or recommendations
+### Newcomers
+* [Elias Nehme](https://github.com/EliasNehme)
+* [Lucien Weiss](https://twitter.com/Lucosaurus)
+* [Yoav Shechtman](https://twitter.com/ShechtmanLab)
+
+## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
 * [Uwe Schmidt](https://twitter.com/uschmidt83) 
 
