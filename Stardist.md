@@ -7,13 +7,15 @@ Stardist was created by the Myers laboratory and you can access the original pap
 - [Cell Detection with Star-convex Polygons](https://arxiv.org/abs/1806.03535)
 - [Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy](https://arxiv.org/abs/1908.03636)
 
-Stardist original code and documentation is freely available in [GitHub](https://github.com/mpicbg-csbd/stardist).
-
-A stardist Q and A is available [here]{https://forum.image.sc/t/neubias-academy-home-webinar-introduction-to-nuclei-segmentation-with-stardist-questions-answers/38274}.
-
-A Stardist Webinar: [Introduction to nuclei segmentation with StarDist]{https://www.youtube.com/watch?v=Amn_eHRGX5M&t=2840s}
-
 **Please also cite these original papers when using Stardist with our notebook.**
+
+## Stardist resources
+
+- Stardist original code and documentation is freely available in [GitHub](https://github.com/mpicbg-csbd/stardist).
+
+- A stardist Q and A is available [here](https://forum.image.sc/t/neubias-academy-home-webinar-introduction-to-nuclei-segmentation-with-stardist-questions-answers/38274).
+
+- A Stardist Webinar: [Introduction to nuclei segmentation with StarDist](https://www.youtube.com/watch?v=Amn_eHRGX5M&t=2840s)
 
 ## Data required to train Stardist 
 
