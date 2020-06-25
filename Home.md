@@ -98,6 +98,9 @@ If you want to get the latest fully supported and beta-testing releases of all t
 * [Elias Nehme](https://github.com/EliasNehme)
 * [Lucien Weiss](https://twitter.com/Lucosaurus)
 * [Yoav Shechtman](https://twitter.com/ShechtmanLab)
+* [Christophe Leterrier](https://twitter.com/christlet)
+* [Daniel Krentzel](https://twitter.com/DanielKrentzel)
+* [Martin Jones](https://twitter.com/martinjones78)
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
