@@ -46,15 +46,11 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
-| U-net (3D) | [here][3D_UNET_paper] | Segmentation | Available soon...
- | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/U-net_3D_ZeroCostDL4Mic.ipynb) |
+| U-net (3D) | [here][3D_UNET_paper] | Segmentation | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/U-net_3D_ZeroCostDL4Mic.ipynb) |
 | Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][EliasGitHubpage] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/DeepSTORM_2D_ZeroCostDL4Mic.ipynb) |
-| CycleGAN | [here][CycleGAN_paper] | Unpaired Image-to-Image Translation | Available soon...
- | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) |
-| pix2pix | [here][Pix2pix_paper]  | Paired Image-to-Image Translation | Available soon...
- | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
-| Yolo v2 | [here][Yolo_paper] | Object detection (bounding boxes) | Available soon...
- | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/YoloV2_ZeroCostDL4Mic.ipynb) |
+| CycleGAN | [here][CycleGAN_paper] | Unpaired Image-to-Image Translation | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) |
+| pix2pix | [here][Pix2pix_paper]  | Paired Image-to-Image Translation | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
+| Yolo v2 | [here][Yolo_paper] | Object detection (bounding boxes) | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/YoloV2_ZeroCostDL4Mic.ipynb) |
 | Stardist (2D) Fiji version | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2] | Nuclei segmentation. The models trained in this notebook can be exported to be used in the [Stardist Fiji plugin][Stardist_Fiji] | [here][StardistZenodoLink]
  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/Stardist_2D_Fiji_ZeroCostDL4Mic.ipynb) |
 | Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
