@@ -76,11 +76,11 @@ Once a Stardist model has been trained, it can be applied to detect nuclei (or o
 ![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Stardist_trackmate.gif)
 
 **Step-by-step protocol**
-**Step1: train a Stardist model using our ZeroCostDL4Mic Stardist 2D notebook**
+**Step 1: train a Stardist model using our ZeroCostDL4Mic Stardist 2D notebook**
   - For detailed instructions, see above
   - Make sure to evaluate your Stardist model using our QC section.
 
-**Step2: Use ZeroCostDL4Mic Stardist 2D notebook to generate tracking files**
+**Step 2: Use ZeroCostDL4Mic Stardist 2D notebook to generate tracking files**
 
   - Save all the video you want to analyse as .tif file in a folder and upload them to google drive 
   - Initiate the ZeroCostDL4Mic Stardist 2D notebook (Section 1 and 2)
@@ -92,7 +92,7 @@ Once a Stardist model has been trained, it can be applied to detect nuclei (or o
 
 The "tracking files" are images where the centre of each detected nuclei is indicated as a spot. This can then easily be detected in [Trackmate](https://github.com/fiji/TrackMate).
 
-**Step3: Perform the tracking using Trackmate**
+**Step 3: Perform the tracking using Trackmate**
 
 **Analysis of one file at the time:**
 
@@ -113,7 +113,7 @@ You can download it <a id="raw-url" href="https://raw.githubusercontent.com/Henr
   - Click on "run"
   - Follow the instructions
 
-**Step4: Analysis of cell tracks**
+**Step 4: Analysis of cell tracks**
 
 Once tracked using Trackmate, results can be further processed using [Motility lab](http://www.motilitylab.net/plots.php). 
 In particular, our automated tracking script will save files that are optimized to be analysed with this online tool.
