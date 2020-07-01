@@ -11,7 +11,7 @@ Our pix2pix notebook is based on the following paper:
 
 - The source code of the PyTorch implementation of pix2pix can be found here: https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
 
-<font size = 4>**Please also cite this original paper when using or developing this notebook.**
+<font size = 4>**Please also cite this original paper when using or developing our notebook.**
 
 
 ## Data required to train pix2pix 
