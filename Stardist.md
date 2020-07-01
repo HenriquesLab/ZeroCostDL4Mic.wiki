@@ -1,6 +1,6 @@
 # Segment Nuclei using Stardist:
 
-**Stardist** is a deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google colab using your own images.
+**Stardist** is a deep-learning method that can be used to segment cell nuclei in 2D (xy) single images or in stacks (xyt). This page contains information to help you train Stardist networks in google Colab using your own images.
 
 ## Important disclaimer
 Stardist was created by the Myers laboratory and you can access the original papers here:
@@ -28,24 +28,24 @@ To train a Stardist network you need matching images of nuclei and of correspond
 
 Nuclei can be stained using your method of choice (for instance using DAPI for fixed samples or SIR-DNA for live samples) and images can be acquired on a wide variety of instruments. 
 For instance, for the training dataset provided with our notebook, cells were incubated for 2h with 0.5 µM SiR-DNA (SiR-Hoechst) before being imaged live using a spinning-disk confocal microscope. The spinning-disk confocal microscope used was a Marianas spinning disk imaging system with a Yokogawa CSU-W1 scanning unit on an inverted
-Zeiss Axio Observer Z1 microscope (Intelligent Imaging Innovations, Inc.) equiped with a 20× (NA 0.8) air, Plan Apochromat objective (Zeiss).
+Zeiss Axio Observer Z1 microscope (Intelligent Imaging Innovations, Inc.) equipped with a 20× (NA 0.8) air, Plan Apochromat objective (Zeiss).
 
 ### Generating masks for Stardist 2D
 
-Masks can be generated manually in Fiji by following the instructions bellow:
+Masks can be generated manually in Fiji by following the instructions below:
 - Install [Fiji](https://fiji.sc/) 
 - Install the [LOCI plugin](https://loci.wisc.edu/software/fiji-plugins)  
 - Open your Nuclei image in Fiji
 - Draw the outlines of the nuclei, one by one, using the freehands selection tool
 - Add each outline to the ROI manager (key shortcut "t")
-- Once all the nuclei have been outlined, use the LOCI plugin to create a ROI map (Plugins-> LOCI-> ROI map)
+- Once all the nuclei have been outlined, use the LOCI plugin to create an ROI map (Plugins-> LOCI-> ROI map)
 - Save the mask image
-- Rename the mask image so that it's name matches the corresponding nuclei image
+- Rename the mask image so that its name matches the corresponding nuclei image
 
 
-## Training Stardist in google colab
+## Training Stardist in Google Colab
 
-To train Stardist (2D or 3D) in google colab:
+To train Stardist (2D or 3D) in Google Colab:
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
