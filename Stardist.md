@@ -63,3 +63,40 @@ or:
 
 [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
 [Stardist3Dgithub]: https://github.com/mpicbg-csbd/stardist/releases/download/0.3.0/demo3D.zip
+
+## Automated Cell Tracking using Stardist and Trackmate
+
+Once a Stardist model has been trained, it can be applied to detect nuclei (or other roundish objects) from microscopy images. One possible biological application is to detect nuclei over time from live-cell imaging data (cell migration experiments). Once detected the Nuclei can be track. Bellow is a short protocol illustrating how Stardist and Trackmate can be connected to automatically track and quantify cell migration. 
+
+![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Stardist_trackmate.gif)
+
+**Step-by-step protocol**
+**Step1: train a Stardist model using our ZeroCostDL4Mic Stardist 2D notebook**
+  - For detailed instructions, see above
+  - Make sure to evaluate your Stardist model using our QC section.
+
+**Step2: Use ZeroCostDL4Mic Stardist 2D notebook to generate tracking files**
+
+  - Save all the video you want to analyse as .tif file in a folder and upload them to google drive 
+  - Initiate the ZeroCostDL4Mic Stardist 2D notebook (Section 1 and 2)
+  - Go to the section 6 of the ZeroCostDL4Mic Stardist 2D notebook
+  - Choose "stacks" as Data Types
+  - Enable the "Tracking file" option
+  - Make sure to load the correct Stardist model you want to use to make predictions
+  - Download the Tracking files
+
+The "tracking files" are images where the centre of each detected nuclei is indicated as a spot. This can then easily be detected in Trackmate.
+
+**Step3: Perform the tracking using Trackmate**
+
+  - Open the previously generated tracking files in Fiji
+  - Open Trackmate (Plugin -> Tracking -> Trackmate)
+  - In Trackmate, choose the Downsample LoG detector
+  - Use the following parameters: Estimated blob diameter (1), Threshold (1), (downsampling factor (1). Use preview to ensure that the detection is correct
+  - Choose the LAP tracker
+  - Choose an appropriate frame linking distance. Consider enabling Track segment splitting (cells can divide) and disable Track segment merging. 
+
+
+
+
+
