@@ -35,10 +35,15 @@ To replicate this on your own dataset, follow these steps:
 </p>
 
 5. When you have finished your labels list, select 'Going on my own' - and leave the boxes unchecked.
+<p align="center">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_8.PNG" width="500" title="Object Detection">
+</p>
+
+
 6. Now you can start labelling your image. Draw bounding boxes with a cursor, and then select the label name, on the right-hand side, by clicking on 'Select Label' and then choosing from the dropdown list.
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_3.PNG" width="500" title="Object Detection">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_6.PNG" width="500" title="Object Detection">
 </p>
 
 7. When all images are labelled to satisfaction, click on 'Export Labels' on the top right and select **A .zip package containing files in VOC XML format**. Leave the other boxes unchecked. Then click export.
