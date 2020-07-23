@@ -45,5 +45,7 @@ To replicate this on your own dataset, follow these steps:
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_7.PNG" width="500" title="Object Detection">
 </p>
+
 8. The labels will have the name of the original image file with an .xml suffix.
+
 9. Put your source images and target annotations in separate folders, upload them to your drive and you're ready to start with the training.
