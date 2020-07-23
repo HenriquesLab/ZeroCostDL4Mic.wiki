@@ -12,6 +12,12 @@
 + [CARE](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/CARE)
 + [Label free prediction fnet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet)
 
+**Beta Notebooks:**
++ [Object Detection (YoloV2)]
++ [Pix2Pix]
++ [CycleGAN]
++ [DeepSTORM]
+
 **Other resources:**
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
 + [Useful resources](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Useful-Deep-Learning-resources)
