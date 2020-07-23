@@ -18,36 +18,36 @@ Training an object detection notebook requires a dataset with annotations which 
 as targets the corresponding files containing the coordinates of all the bounding boxes and classifications in a given image. To use this notebook these target files need to be **.xml files in the PASCAL VOC format.** To create such a dataset on custom examples, we used a simple web-tool, [makesense.ai](https://www.makesense.ai/), which allows to upload images (which need to be .jpg or .png format) and label them in a simple GUI.
 To replicate this on your own dataset, follow these steps:
 1. Go to makesense.ai and click on 'Get Started'
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_1.PNG" width="500" title="Makesense.ai">
 </p>
 
 2. Upload your images - click on the main box to browse your files (need to be .png or .jpg, not .tif)
 3. When your images are uploaded select 'Object Detection'
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_2.PNG" width="500" title="Upload Data">
 </p>
 
 
 4. Create a labels list with the names of the classes you want to identify in your dataset. You can add these classes by clicking on the '+' in the top left corner. (If you forget something you can always add more labels later by clicking on the ''Update Label Names' on the top and then on '+' in the dialogue box.)
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_5.PNG" width="500" title="Object Detection">
 </p>
 
 5. When you have finished your labels list, select 'Going on my own' - and leave the boxes unchecked.
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_8.PNG" width="500" title="Object Detection">
 </p>
 
 
 6. Now you can start labelling your image. Draw bounding boxes with a cursor, and then select the label name, on the right-hand side, by clicking on 'Select Label' and then choosing from the dropdown list.
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_6.PNG" width="500" title="Object Detection">
 </p>
 
 7. When all images are labelled to satisfaction, click on 'Export Labels' on the top right and select **A .zip package containing files in VOC XML format**. Leave the other boxes unchecked. Then click export.
-<p align="center">
+<p align="left">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_7.PNG" width="500" title="Object Detection">
 </p>
 
