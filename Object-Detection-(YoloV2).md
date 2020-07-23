@@ -19,7 +19,10 @@ as targets the corresponding files containing the coordinates of all the boundin
 To replicate this on your own dataset, follow these steps:
 1. Go to makesense.ai and click on 'Get Started'
 
-![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_1.PNG)
+<p align="center">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_1.PNG" width="500" title="U-net training data example">
+</p>
+
 2. Upload your images - click on the main box to browse your files (need to be .png or .jpg, not .tif)
 
 ![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_2.PNG)
