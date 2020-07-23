@@ -19,10 +19,10 @@ as targets the corresponding files containing the coordinates of all the boundin
 To replicate this on your own dataset, follow these steps:
 1. Go to makesense.ai and click on 'Get Started'
 
-![][Makesense_step_1]
+![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_1.PNG)
 2. Upload your images - click on the main box to browse your files (need to be .png or .jpg, not .tif)
 
-
+![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Makesense_step_2.PNG)
 3. When your images are uploaded select 'Object Detection'
 4. Create a labels list with the names of the classes you want to identify in your dataset. You can add these classes by clicking on the '+' in the top left corner. (If you forget something you can always add more labels later by clicking on the ''Update Label Names' on the top and then on '+' in the dialogue box.)
 5. When you have finished your labels list, select 'Going on my own' - and leave the boxes unchecked.
