@@ -16,7 +16,7 @@
 + [Object Detection (YoloV2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YoloV2))
 + [Pix2Pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
 + [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
-+ [DeepSTORM](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Deep-STORM)
++ [Deep-STORM](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Deep-STORM)
 
 **Other resources:**
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
