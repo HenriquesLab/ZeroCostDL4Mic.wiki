@@ -20,8 +20,8 @@ To replicate this on your own dataset, follow these steps:
 1. Go to makesense.ai and click on 'Get Started'
 2. Upload your images - click on the main box to browse your files (need to be .png or .jpg, not .tif)
 3. When your images are uploaded select 'Object Detection'
-4. Create a labels list with the names of the classes you want to identify in your dataset. You can add these classes by clicking on the '+' in the top left corner. (If you forget something you can always add more labels later by clicking on the Select labels box and then on '+'.
-5. When you have finished your labels list, select 'Going on my own' - Leave the boxes unchecked.
+4. Create a labels list with the names of the classes you want to identify in your dataset. You can add these classes by clicking on the '+' in the top left corner. (If you forget something you can always add more labels later by clicking on the ''Update Label Names' on the top and then on '+' in the dialogue box.)
+5. When you have finished your labels list, select 'Going on my own' - and leave the boxes unchecked.
 6. Now you can start labelling your image. Draw bounding boxes with a cursor, and then select the label name, on the right-hand side, by clicking on 'Select Label' and then choosing from the dropdown list.
 7. When all images are labelled to satisfaction, click on 'Export Labels' on the top right and select **A .zip package containing files in VOC XML format**. Leave the other boxes unchecked. Then click export.
 8. The labels will have the name of the original image file with an .xml suffix.
