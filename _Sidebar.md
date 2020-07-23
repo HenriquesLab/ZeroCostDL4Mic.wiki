@@ -14,8 +14,8 @@
 
 **Beta Notebooks:**
 + [Object Detection (YoloV2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YoloV2))
-+ [Pix2Pix]
-+ [CycleGAN]
++ [Pix2Pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
++ [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
 + [DeepSTORM]
 
 **Other resources:**
