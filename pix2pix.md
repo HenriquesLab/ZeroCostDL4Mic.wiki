@@ -37,7 +37,7 @@ Coming soon...
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| pix2pix | [here][https://zenodo.org/record/3941889#.XxrkzWMzaV4] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
+| pix2pix | [here](https://zenodo.org/record/3941889#.XxrkzWMzaV4) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
 
 or:
 
