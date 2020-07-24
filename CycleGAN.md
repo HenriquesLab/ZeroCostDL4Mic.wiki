@@ -33,7 +33,7 @@ Coming soon...
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| CycleGAN | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) 
+| CycleGAN | [here](https://zenodo.org/record/3941884#.XxrmkGMzaV4) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) 
 
 or:
 
