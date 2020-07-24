@@ -151,6 +151,10 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [CARE3DZenodoLink]: https://zenodo.org/record/3713337#.XnEJui2cZQI
   [fnetZenodoLink]: https://zenodo.org/record/3748967#.XpRQgy-ZNQI
   [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
+  [DeepSTORMZenodoLink] : https://zenodo.org/record/3959089#.Xxrko2MzaV4
+  [pix2pixZenodoLink] : https://zenodo.org/record/3941889#.XxrkzWMzaV4
+  [CycleGANZenodoLink] : https://zenodo.org/record/3941884#.XxrkwWMzaV4
+  [Yolov2ZenodoLink] : https://zenodo.org/record/3941908#.XxrksWMzaV4
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
