@@ -46,7 +46,7 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
-| U-net (3D) | [here][3D_UNET_paper] | Segmentation | Available soon... | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/U-net_3D_ZeroCostDL4Mic.ipynb) |
+| U-net (3D) | [here][3D_UNET_paper] | Segmentation | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/U-net_3D_ZeroCostDL4Mic.ipynb) |
 | Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/DeepSTORM_2D_ZeroCostDL4Mic.ipynb) |
 | CycleGAN | [here][CycleGAN_paper] | Unpaired Image-to-Image Translation | [here][CycleGANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) |
 | pix2pix | [here][Pix2pix_paper]  | Paired Image-to-Image Translation | [here][pix2pixZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
@@ -156,6 +156,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [CycleGANZenodoLink]: https://zenodo.org/record/3941884#.XxrkwWMzaV4
   [Yolov2ZenodoLink]: https://zenodo.org/record/3941908#.XxrksWMzaV4
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
+  [3DUnetDataset]: https://www.epfl.ch/labs/cvlab/data/data-em/
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
