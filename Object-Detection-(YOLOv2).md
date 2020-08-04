@@ -1,4 +1,4 @@
-YoloV2 is an object detection network developed by Redmon & Farhadi, which identifies objects in images and draws bounding boxes around them. Here, we have a adapted a keras version of YoloV2. While Yolo can be used for any object detection task, we demonstrate how the notebook can be used on a hand-labelled example dataset of migrating cells where cells are identified as elongated, rounded, dividing or interphase cells and background or dead cells are identified as debris.
+YOLOv2 is an object detection network developed by Redmon & Farhadi, which identifies objects in images and draws bounding boxes around them. Here, we have a adapted a keras version of YoloV2. While Yolo can be used for any object detection task, we demonstrate how the notebook can be used on a hand-labelled example dataset of migrating cells where cells are identified as elongated, rounded, dividing or spread-out cells.
 
 ## Important disclaimer
 
@@ -12,7 +12,7 @@ Our pix2pix notebook is based on the following paper:
 
 <font size = 4>**Please also cite this original paper when using or developing our notebook.**
 
-## Data required to train YoloV2
+## Data required to train YOLOv2
 
 Training an object detection notebook requires a dataset with annotations which means images with objects identified and labelled by a human. To train on a custom dataset such as specific cells types requires hand-annotating a dataset. The training dataset will then consist of the raw images as inputs and 
 as targets the corresponding files containing the coordinates of all the bounding boxes and classifications in a given image. To use this notebook these target files need to be **.xml files in the PASCAL VOC format.** To create such a dataset on custom examples, we used a simple web-tool, [makesense.ai](https://www.makesense.ai/), which allows to upload images (which need to be .jpg or .png format) and label them in a simple GUI.
