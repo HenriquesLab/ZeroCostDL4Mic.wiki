@@ -13,7 +13,7 @@
 + [Label free prediction fnet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet)
 
 **Beta Notebooks:**
-+ [Object Detection (YoloV2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YoloV2))
++ [Object Detection (YoloV2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YOLOv2))
 + [Pix2Pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
 + [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
 + [Deep-STORM](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Deep-STORM)
