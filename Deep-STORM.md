@@ -50,11 +50,11 @@ The simulator will need to emulate as best as possible the type of data that the
 
 * **sigma**: The PSF sigma can also be estimated from the MLE estimation. Alternatively, it can also be estimated by the wavelength and the NA of the objective. These can be set using the known values of the experimental conditions. But it’s useful to check with the experimental data. For a Gaussian model: 
 
-𝜎≈0.21 𝜆/𝑁𝐴
+𝜎 ≈ 0.21 𝜆/𝑁𝐴
 
-as described in [this paper](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-46-10-1819).
+where 𝜆 is the wavelength in nm and 𝑁𝐴 is the numerical aperture of the objective used, as described in [this paper](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-46-10-1819).
 
-But it can be over-optimistic about how narrow the PSF is (ignoring any amount of aberrations) so it’s useful to check the estimate of the PSF size provided (called Sigma and quoted in nm) to what real PSF look like in the user’s data (this can also be estimated in ThunderSTORM). Here, Sigma is the standard deviation of the Gaussian model used to simulate the PSF so it should be compared to the standard deviation of Gaussian fitting to real dataset. 
+But estimating the PSF sigma with the above equation can be over-optimistic about how narrow the PSF is (ignoring any amount of aberrations) so it’s useful to check the estimate of the PSF size provided (called Sigma and quoted in nm) to what real PSF look like in the user’s data (this can also be estimated in ThunderSTORM). Here, Sigma is the standard deviation of the Gaussian model used to simulate the PSF so it should be compared to the standard deviation of Gaussian fitting to real dataset. 
 In the case of a significant disagreement, the NA or the wavelength of the simulation can be adjusted to match the experimental value.
 Similarly to other parameters, a variability on sigma can be added by setting **sigma_std**.
 
