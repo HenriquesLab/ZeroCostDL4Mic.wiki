@@ -19,6 +19,8 @@ Also, please feel free to let us know if you find any other tips and tricks or i
 
 * Although some notebooks may run without GPU access (in the case that no GPUs are available on Colab), others will not work without access to GPU (such as Fnet). In this case you will need to wait before using the notebook with GPU again.
 
+* For a single Google account, it is currently possible to run up to 2 Google Colab sessions in parallel, as long as they are different notebooks. it can be useful to speed things up !
+
 # FAQs
 
 * **How can I report any issues?** If you encounter any issues, please read through this page, the paper and watch the explanatory videos. This may already help you solve some of the problems. If not, feel free to use the [**issues**][GitIssues_link] page of the repository to describe your issue (please give us some details about what networks, what dataset and errors did you get), and we will try and reply as soon as possible. Also, some other people might have also had the same problem and may already be discussed on that page, so have a look through the page to see if that's the case.
