@@ -6,15 +6,13 @@
 + [Data augmentation](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Data-Augmentation)
 
 **Fully supported networks:**
-+ [Unet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
-+ [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
++ [U-Net](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
++ [StarDist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
 + [Noise2Void](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Noise2Void)
 + [CARE](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/CARE)
 + [Label free prediction fnet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet)
-
-**Beta Notebooks:**
-+ [Object Detection (YoloV2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YOLOv2))
-+ [Pix2Pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
++ [Object Detection (YOLOv2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YOLOv2))
++ [pix2pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
 + [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
 + [Deep-STORM](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Deep-STORM)
 
