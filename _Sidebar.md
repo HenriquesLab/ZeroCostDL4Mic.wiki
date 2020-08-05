@@ -10,7 +10,7 @@
 + [StarDist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
 + [Noise2Void](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Noise2Void)
 + [CARE](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/CARE)
-+ [Label free prediction fnet](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet)
++ [Label free prediction (fnet)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet)
 + [Object Detection (YOLOv2)](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Object-Detection-(YOLOv2))
 + [pix2pix](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/pix2pix)
 + [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
