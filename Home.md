@@ -43,11 +43,9 @@ With the exception of the U-net training data, we provide training and test data
 | Label-free prediction (fnet) | [here][fnet_NMeth_link] | Artificial labelling | [here][fnetZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
 | 3D U-Net | [here][3D_UNET_paper] | Segmentation | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/U-net_3D_ZeroCostDL4Mic.ipynb) |
 | Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/DeepSTORM_2D_ZeroCostDL4Mic.ipynb) |
-| CycleGAN | [here][CycleGAN_paper] | Unpaired Image-to-Image Translation | [here][CycleGANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/CycleGAN_ZeroCostDL4Mic.ipynb) |
+| CycleGAN | [here][CycleGAN_paper] | Unpaired Image-to-Image Translation | [here][CycleGANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CycleGAN_ZeroCostDL4Mic.ipynb) |
 | pix2pix | [here][Pix2pix_paper]  | Paired Image-to-Image Translation | [here][pix2pixZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/pix2pix_ZeroCostDL4Mic.ipynb) |
 | YOLOv2 | [here][Yolo_paper] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/YoloV2_ZeroCostDL4Mic.ipynb) |
-| StardDist (2D) Fiji version | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2] | Nuclei segmentation. The models trained in this notebook can be exported to be used in the [Stardist Fiji plugin][Stardist_Fiji] | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks_Beta/Stardist_2D_Fiji_ZeroCostDL4Mic.ipynb)
-| Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 
 
 ## Under beta-testing
@@ -55,6 +53,7 @@ We've been hard at work to make sure that all our current notebook reached matur
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
+| Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 
 ## Contributed
 We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
