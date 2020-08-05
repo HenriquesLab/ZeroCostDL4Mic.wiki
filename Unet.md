@@ -1,20 +1,20 @@
-# U-net:
+# U-Net:
 
-**U-net** is an encoder-decoder architecture originally used for image segmentation. The first half of the U-net architecture is a downsampling convolutional neural network which acts as a feature extractor from input images. The other half upsamples these results and restores an image by combining results from downsampling with the upsampled images. This page contains information to help you train Unet in google colab using your own images.
+**U-Net** is an encoder-decoder architecture originally used for image segmentation. The first half of the U-Net architecture is a downsampling convolutional neural network which acts as a feature extractor from input images. The other half upsamples these results and restores an image by combining results from downsampling with the upsampled images. This page contains information to help you train Unet in google colab using your own images.
 
 ## Important disclaimer
-U-net was described in the following papers:
+U-Net was described in the following papers:
 
 - [**U-Net: Convolutional Networks for Biomedical Image Segmentation** by *Olaf Ronneberger, Philipp Fischer and Thomas Brox*](https://arxiv.org/abs/1505.04597)
 - [**U-Net: deep learning for cell counting, detection, and morphometry** by *Thorsten Falk et al.*](https://www.nature.com/articles/s41592-018-0261-2)
 
-U-net original code and documentation is freely available in [github](https://github.com/zhixuhao/unet) 
+U-Net original code and documentation is freely available in [github](https://github.com/zhixuhao/unet) 
 
 **Please also cite these original papers when using U-net with our notebook.**
 
 ## Data required to train U-net 
 
-To train U-net network you need matching images of input (8-bit TIF) and masks (8-bit TIF). Additionally, the masks within the training dataset should have values being either **0** or **255**.
+To train U-Net network you need matching images of input (8-bit TIF) and masks (8-bit TIF). Additionally, the masks within the training dataset should have values being either **0** or **255**.
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/wiki unet.png" width="500" title="U-net training data example">
@@ -22,7 +22,7 @@ To train U-net network you need matching images of input (8-bit TIF) and masks (
 
 ### Sample preparation and image acquisition
 
-As an example dataset to train U-net in our notebook, we are using the dataset the original U-net was designed for which are EM images of neuronal membranes and segmentation masks from the ISBI segmentation challenge 2012 (more information can be found [here](https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/full?utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Neuroanatomy&id=152591)).
+As an example dataset to train U-Net in our notebook, we are using the dataset the original U-Net was designed for which are EM images of neuronal membranes and segmentation masks from the ISBI segmentation challenge 2012 (more information can be found [here](https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/full?utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Neuroanatomy&id=152591)).
 However, segmentation masks can also be drawn by hand using drawing tools as those which are available in Fiji/ImageJ, see for example the instructions for [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist). This is not limited to EM images and could also work e.g. for brightfield images. The masks should be saved in the same 8-bit format as the example masks given in our dataset.
 
 **!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided. !!**
@@ -43,14 +43,14 @@ When using [this link](https://github.com/zhixuhao/unet) to download the dataset
 ![][UnetDownload_step5]
 
 
-## Training U-net in google colab
+## Training U-Net in google colab
 
-To train U-net in Google Colab:
+To train U-Net in Google Colab:
 
 
 | Network | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| U-net (2D) | [ISBI challenge][UnetISBILink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_2D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) | [ISBI challenge][UnetISBILink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-net_2D_ZeroCostDL4Mic.ipynb) |
 
 or:
 
