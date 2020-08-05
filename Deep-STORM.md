@@ -49,7 +49,10 @@ The simulator will need to emulate as best as possible the type of data that the
 * **n_photons**: similarly to above, the average number of photons in each localization can be estimated from the ME-MLE analysis (provided that the conversion factor was provided properly). One thing to keep in mind is that, when using EMCCD, there is a significant effect of the excess noise of the camera. This will effectively double the Poisson noise contribution, affecting the SNR. One way to take this into account is to do the following: divide the number of photons measured by a factor 2 and multiply the ADC/photon conversion factor by 2 in the simulation. The standard deviation of the number of photons can be similarly estimated from the distribution of photon counts from ThunderSTORM. This allows the network to train on a range of photon counts and make the reconstruction more robust.
 
 * **sigma**: The PSF sigma can also be estimated from the MLE estimation. Alternatively, it can also be estimated by the wavelength and the NA of the objective. These can be set using the known values of the experimental conditions. But it’s useful to check with the experimental data. For a Gaussian model: 
-𝜎≈0.21 𝜆/𝑁𝐴   [ https://www.osapublishing.org/ao/abstract.cfm?uri=ao-46-10-1819 ]
+
+𝜎≈0.21 𝜆/𝑁𝐴
+
+as described in [this paper](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-46-10-1819).
 
 But it can be over-optimistic about how narrow the PSF is (ignoring any amount of aberrations) so it’s useful to check the estimate of the PSF size provided (called Sigma and quoted in nm) to what real PSF look like in the user’s data (this can also be estimated in ThunderSTORM). Here, Sigma is the standard deviation of the Gaussian model used to simulate the PSF so it should be compared to the standard deviation of Gaussian fitting to real dataset. 
 In the case of a significant disagreement, the NA or the wavelength of the simulation can be adjusted to match the experimental value.
