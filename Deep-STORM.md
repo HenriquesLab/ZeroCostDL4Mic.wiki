@@ -62,9 +62,9 @@ Similarly to other parameters, a variability on sigma can be added by setting **
 The simulated training dataset can be visualized/saved and downloaded once simulation is complete for assessment that the data appear reasonable to the user.
 
 The next step is to generate training patches from the training dataset. This is performed in section 3.2.
-For DeepSTORM, 10,000 patches / 100 epochs tend to do a good job. For the batch size, keep a number divisible by 2 (16 or 32 for instance). The higher, the faster it’ll train, but the more GPU memory you’ll need. 
+For Deep-STORM, 10,000 patches / 100 epochs tend to do a good job. For the batch size, keep a number divisible by 2 (16 or 32 for instance). The higher, the faster it’ll train, but the more GPU memory you’ll need. 
 The number of steps should allow for the whole set of patches to be seen for each epoch therefore: a good rule of thumb for steps_per_epochs is to use (Total number of patches used for training)/(batch size) (This calculation will be automated in future versions of the notebook). 
-Training DeepSTORM is usually quite quick (1-4h).
+
 
 ## Training Deep-STORM in Google Colab
 
