@@ -67,3 +67,5 @@ To train YOLOv2 in Google Colab:
  
 - Open Google [Colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 - Once the notebook is open, follow the instructions.
+
+[Yolov2ZenodoLink]: https://zenodo.org/record/3941908#.XxrksWMzaV4
