@@ -1,8 +1,10 @@
 **WARNING!! This page is under construction. WARNING !!!**
 
-This page describes the workflow of a typical notebook run-through in a step-by-step fashion. You can also refer to [this video](https://www.youtube.com/watch?v=GzD2gamVNHI&feature=youtu.be) for a complete run-through.
+This page describes the workflow of a typical notebook run-through in a step-by-step fashion. You can also refer to [this video](https://www.youtube.com/watch?v=GzD2gamVNHI&feature=youtu.be) for a complete run-through or take a look at the manual as PDF [here](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/ZeroCostDL4Mic_UserManual_v1.2.pdf).
 
 [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ZeroCostDL4Mic_SuppVideo1_Running_a_notebook.jpg)](https://youtu.be/GzD2gamVNHI)
+
+
 
 But here are the different steps:
 
