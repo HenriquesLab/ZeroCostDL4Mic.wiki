@@ -10,9 +10,9 @@ U-Net was described in the following papers:
 
 U-Net original code and documentation is freely available in [github](https://github.com/zhixuhao/unet) 
 
-**Please also cite these original papers when using U-net with our notebook.**
+**Please also cite these original papers when using U-Net with our notebook.**
 
-## Data required to train U-net 
+## Data required to train U-Net 
 
 To train U-Net network you need matching images of input (8-bit TIF) and masks (8-bit TIF). Additionally, the masks within the training dataset should have values being either **0** or **255**.
 
@@ -25,7 +25,7 @@ To train U-Net network you need matching images of input (8-bit TIF) and masks (
 As an example dataset to train U-Net in our notebook, we are using the dataset the original U-Net was designed for which are EM images of neuronal membranes and segmentation masks from the ISBI segmentation challenge 2012 (more information can be found [here](https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/full?utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Neuroanatomy&id=152591)).
 However, segmentation masks can also be drawn by hand using drawing tools as those which are available in Fiji/ImageJ, see for example the instructions for [Stardist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist). This is not limited to EM images and could also work e.g. for brightfield images. The masks should be saved in the same 8-bit format as the example masks given in our dataset.
 
-**!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided. !!**
+**!! For U-Net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided. !!**
 
 When using [this link](https://github.com/zhixuhao/unet) to download the dataset, please follow the steps described below:
 1. Download the repository that contains the useful data, by clicking on _Clone or download_ and save as a .zip file.
