@@ -10,11 +10,11 @@ The demonstrated advantages are:
 
 
 ## Important disclaimer
-Deep-STORM was described in the following papers:
+Deep-STORM was originally described in the following papers:
 
 - [**Deep-STORM: super-resolution single-molecule microscopy by deep learning** by *Elias Nehme, Lucien E. Weiss, Tomer Michaeli, and Yoav Shechtman*](https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458)
 
-Deep-STORM original code and documentation is freely available in [GitHub](https://github.com/EliasNehme/Deep-STORM) 
+Deep-STORM original code and documentation is freely available on [Elias' GitHub page](https://github.com/EliasNehme/Deep-STORM) 
 
 **Please also cite these original papers when using Deep-STORM with our notebook.**
 
@@ -22,10 +22,10 @@ Deep-STORM original code and documentation is freely available in [GitHub](https
 
 Training Deep-STORM is a bit easier compared to other neural networks since it can be trained exclusively using simulated data. So, in our ZeroCostDL4Mic notebook, we implemented a simulator into the notebook in order to enable this directly. However, initially in the published paper, the authors used the simulator from ThunderSTORM so we also enabled that possibility in the notebook (in this case both the localization file and the tiff stack need to be provided).
 
-The simulator will need to emulate as best as possible the type of data that the user intends to reconstruct with this model, so a few need to be provided. A number of parameters are self-explanatory (e.g. pixel size, conversion) but some others need to be estimated by the user from their own dataset. The following will guide the user in estimating these.
+The simulator will need to emulate as best as possible the type of data that the user intends to reconstruct with this model, so a few parameters need to be provided. A number of parameters are self-explanatory (e.g. pixel size, conversion) but some others need to be estimated by the user from their own experimental dataset. The following will guide the user in estimating these.
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DeepSTORM_simulation.png" width="500" title="DeepSTORM_simulation">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DeepSTORM_simulation.png" width="800" title="DeepSTORM_simulation">
 </p>
 
 
@@ -33,16 +33,17 @@ The simulator will need to emulate as best as possible the type of data that the
 
 * **number_of_frames**: It’s typically sufficient to simulate 20 frames.
 
-* The **ADC_offset** and **ReadoutNoise_ADC** parameters can be estimated by selecting a representative ROI of the data, thresholding out the areas representing the localizations/signal and obtain the mean and standard deviation of the background.
+* The **ADC_offset** and **ReadoutNoise_ADC** parameters can be estimated by selecting a representative ROI of the data, thresholding out the areas representing the localizations/signal and obtain the mean and standard deviation of the background. This can be easily done in [Fiji](https://imagej.net/Fiji/Downloads), by using the adjusting the _Threshold_ then use the _Create selection_ option and perform a _Measurement_.
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingADCoffset.png" width="500" title="DeepSTORM_simulation">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingADCoffset.png" width="800" title="DeepSTORM_simulation">
 </p>
+
 
 * **emitter_density**: this is an important parameter and should be estimated from a region of representative density of the dataset to reconstruct, either by doing a visual estimation or by running a multi-emitter MLE analysis on that small region (and a few representative frames). Check that emitters were identified correctly and estimate the density from the number of localization and the size of that FOV. **Important note**: the density measured this way may well be an underestimate of the local density to the structure of interest and should therefore be taken as a lower limit of the density to use in simulation.
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingDensitySigmaPhotons.png" width="500" title="DeepSTORM_simulation">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingDensitySigmaPhotons.png" width="800" title="DeepSTORM_simulation">
 </p>
 
 * **n_photons**: similarly to above, the average number of photons in each localization can be estimated from the ME-MLE analysis (provided that the conversion factor was provided properly). One thing to keep in mind is that, when using EMCCD, there is a significant effect of the excess noise of the camera. This will effectively double the Poisson noise contribution, affecting the SNR. One way to take this into account is to do the following: divide the number of photons measured by a factor 2 and multiply the ADC/photon conversion factor by 2 in the simulation. The standard deviation of the number of photons can be similarly estimated from the distribution of photon counts from ThunderSTORM. This allows the network to train on a range of photon counts and make the reconstruction more robust.
