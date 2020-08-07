@@ -41,7 +41,7 @@ The simulator will need to emulate as best as possible the type of data that the
 </p>
 
 
-* **emitter_density**: this is an important parameter and should be estimated from a region of representative density of the dataset to reconstruct, either by doing a visual estimation or by running a multi-emitter MLE analysis on that small region (and a few representative frames). Check that emitters were identified correctly and estimate the density from the number of localization and the size of that FOV. **Important note**: the density measured this way may well be an underestimate of the local density to the structure of interest and should therefore be taken as a lower limit of the density to use in simulation.
+* **emitter_density**: this is an important parameter and should be estimated from a region of representative density of the dataset to reconstruct, either by doing a visual estimation or by running a multi-emitter MLE analysis (e.g. using [ThunderSTORM](https://zitmen.github.io/thunderstorm/)) on that small region (and a few representative frames). Check that emitters were identified correctly and estimate the density from the number of localization and the size of that FOV. **Important note**: the density measured this way may well be an underestimate of the local density to the structure of interest and should therefore be taken as a lower limit of the density to use in simulation.
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingDensitySigmaPhotons.png" width="800" title="DeepSTORM_simulation">
