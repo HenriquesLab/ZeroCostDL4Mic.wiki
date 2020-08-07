@@ -7,6 +7,7 @@
 The demonstrated advantages are:
 * it works at higher emitter density than common (Maximum Likelihood Estimation) MLE approaches
 * it produces the super-resolved image faster than common MLE approaches
+* training is performed on simulated data, which is much faster than acquiring a large amount of training data
 
 
 ## Important disclaimer
@@ -33,7 +34,7 @@ The simulator will need to emulate as best as possible the type of data that the
 
 * **number_of_frames**: It’s typically sufficient to simulate 20 frames.
 
-* The **ADC_offset** and **ReadoutNoise_ADC** parameters can be estimated by selecting a representative ROI of the data, thresholding out the areas representing the localizations/signal and obtain the mean and standard deviation of the background. This can be easily done in [Fiji](https://imagej.net/Fiji/Downloads), by using the adjusting the _Threshold_ then use the _Create selection_ option and perform a _Measurement_. The _Mean_ and _StdDev_ measurements will correspond to **ADC_offset** and **ReadoutNoise_ADC** respectively.
+* The **ADC_offset** and **ReadoutNoise_ADC** parameters can be estimated by selecting a representative ROI of the data, thresholding out the areas representing the localizations/signal and obtain the mean and standard deviation of the background. This can be easily done in [Fiji](https://imagej.net/Fiji/Downloads), by using the adjusting the _Threshold_ then use the _Create selection_ option and perform a _Measurement_. The _Mean_ and _StdDev_ measurements will correspond to **ADC_offset** and **ReadoutNoise_ADC** respectively. If these parameters are missing in the results table, they can be added using the _Set Measurement_ option in Fiji.
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingADCoffset.png" width="800" title="DeepSTORM_simulation">
