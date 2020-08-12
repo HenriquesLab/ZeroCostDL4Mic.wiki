@@ -30,7 +30,7 @@ The simulator will need to emulate as best as possible the type of data that the
 </p>
 
 
-* **FOV_sive**: It’s typically sufficient to simulate FOV that correspond to 64x64 images, since many patches can be obtained from this image size already.
+* **FOV_size**: It’s typically sufficient to simulate FOV that correspond to 64x64 images, since many patches can be obtained from this image size already.
 
 * **number_of_frames**: It’s typically sufficient to simulate 20 frames.
 
@@ -41,13 +41,13 @@ The simulator will need to emulate as best as possible the type of data that the
 </p>
 
 
-* **emitter_density**: this is an important parameter and should be estimated from a region of representative density of the dataset to reconstruct, either by doing a visual estimation or by running a multi-emitter MLE analysis (e.g. using [ThunderSTORM](https://zitmen.github.io/thunderstorm/)) on that small region (and a few representative frames). Check that emitters were identified correctly and estimate the density from the number of localization and the size of that FOV. **Important note**: the density measured this way may well be an underestimate of the local density to the structure of interest and should therefore be taken as a lower limit of the density to use in simulation.
+* **emitter_density**: this is an important parameter and should be estimated from a region of representative density of the dataset to reconstruct, either by doing a visual estimation or by running a multi-emitter MLE analysis (e.g. using [ThunderSTORM](https://zitmen.github.io/thunderstorm/)) on that small region (and a few representative frames). Check that emitters were identified correctly and estimate the density from the number of localization and the size of that FOV. **Important note**: the density measured this way may well be an underestimate of the local density of the structure of interest and should therefore be taken as a lower limit of the density to use in simulation.
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/GettingDensitySigmaPhotons.png" width="800" title="DeepSTORM_simulation">
 </p>
 
-* **n_photons**: similarly to above, the average number of photons in each localization can be estimated from the ME-MLE analysis (provided that the conversion factor was provided properly). One thing to keep in mind is that, when using EMCCD, there is a significant effect of the excess noise of the camera. This will effectively double the Poisson noise contribution, affecting the SNR. One way to take this into account is to do the following: divide the number of photons measured by a factor 2 and multiply the ADC/photon conversion factor by 2 in the simulation. The standard deviation of the number of photons can be similarly estimated from the distribution of photon counts from ThunderSTORM. This allows the network to train on a range of photon counts and make the reconstruction more robust.
+* **n_photons**: similarly to above, the average number of photons in each localization can be estimated from the ME-MLE analysis (provided that the conversion factor was provided properly). One thing to keep in mind is that, when using EMCCD, there is a significant effect of the excess noise of the camera. This will effectively double the Poisson noise contribution, affecting the SNR. In the simulator provided by ThunderSTORM, this can be directly set within the camera settings. For the simulator that we provide, this can be taken into account by doing the following: divide the number of photons measured by a factor 2 and multiply the ADC/photon conversion factor by 2 in the simulation. The standard deviation of the number of photons can be similarly estimated from the distribution of photon counts from ThunderSTORM. This allows the network to train on a range of photon counts and make the reconstruction more robust.
 
 * **sigma**: The PSF sigma can also be estimated from the MLE estimation. Alternatively, it can also be estimated by the wavelength and the NA of the objective. These can be set using the known values of the experimental conditions. But it’s useful to check with the experimental data. For a Gaussian model: 
 
@@ -56,7 +56,7 @@ The simulator will need to emulate as best as possible the type of data that the
 where 𝜆 is the wavelength in nm and 𝑁𝐴 is the numerical aperture of the objective used, as described in [this paper](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-46-10-1819).
 
 But estimating the PSF sigma with the above equation can be over-optimistic about how narrow the PSF is (ignoring any amount of aberrations) so it’s useful to check the estimate of the PSF size provided (called Sigma and quoted in nm) to what real PSF look like in the user’s data (this can also be estimated in ThunderSTORM). Here, Sigma is the standard deviation of the Gaussian model used to simulate the PSF so it should be compared to the standard deviation of Gaussian fitting to real dataset. 
-In the case of a significant disagreement, the NA or the wavelength of the simulation can be adjusted to match the experimental value.
+In the case of a significant disagreement, the Sigma parameter can be adjusted to match the experimental value.
 Similarly to other parameters, a variability on sigma can be added by setting **sigma_std**.
 
 
@@ -64,7 +64,7 @@ The simulated training dataset can be visualized/saved and downloaded once simul
 
 The next step is to generate training patches from the training dataset. This is performed in section 3.2.
 For Deep-STORM, 10,000 patches / 100 epochs tend to do a good job. For the batch size, keep a number divisible by 2 (16 or 32 for instance). The higher, the faster it’ll train, but the more GPU memory you’ll need. 
-The number of steps should allow for the whole set of patches to be seen for each epoch therefore: a good rule of thumb for steps_per_epochs is to use (Total number of patches used for training)/(batch size) (This calculation will be automated in future versions of the notebook). 
+The number of steps should allow for the whole set of patches to be seen for each epoch. Therefore, a good rule of thumb for **steps_per_epochs** is to use (Total number of patches used for training)/(batch size) (This calculation will be automated in future versions of the notebook). 
 
 
 ## Training Deep-STORM in Google Colab
