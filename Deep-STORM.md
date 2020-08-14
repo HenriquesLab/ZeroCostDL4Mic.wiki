@@ -66,6 +66,23 @@ The next step is to generate training patches from the training dataset. This is
 For Deep-STORM, 10,000 patches / 100 epochs tend to do a good job. For the batch size, keep a number divisible by 2 (16 or 32 for instance). The higher, the faster it’ll train, but the more GPU memory you’ll need. 
 The number of steps should allow for the whole set of patches to be seen for each epoch. Therefore, a good rule of thumb for **steps_per_epochs** is to use (Total number of patches used for training)/(batch size) (This calculation will be automated in future versions of the notebook). 
 
+## Deep-STORM reconstruction
+
+In section 6 of the notebook, you can finally use the model that you just trained to reconstruct super-resolved images from unseen high-density SMLM data. Along with the super-resolved image itself, the notebook will also extract single-molecule localizations coordinates using a Center of Gravity (CoG) estimator. This is especially useful as localization lists allow for post-processing, significantly improving image quality and providing access to downstream analysis approaches. This includes:
+* Drift correction (can be performed directly in the notebook!)
+* Filtering of localizations (e.g. spatiotemporal linking of localizations)
+* Point pattern analysis (e.g. cluster analysis algorithms such as [DBSCAN](https://www.aaai.org/Papers/KDD/1996/KDD96-037.pdf)
+
+First, you have to set the required parameters such as the data/results folder, pixel size or model to be used. To avoid running into RAM limitation issues, the time series are split into subsets, where the batch size represents the number of imaging frames that are transferred into the RAM for inference. This allows you to work with large field of views or long time series!
+
+Finally, you have to set post-processing parameters in order to extract the localization coordinates. Deep-STORM hereby assigns a confidence value to each localization, which describes the likelihood for the predicted localization to be a ‘true’ localization. Higher values (closer to 1) hence represent a higher likelihood. The threshold sets the lower limit of the confidence value, meaning that you will get less localizations when setting this parameter to higher values. This value is also provided as a separate column in the localization file, therefore also allowing you to filter your localization dataset at a later time point (e.g. using ThunderSTORM).
+
+The figure below illustrates the power of coordinate-based post processing. The dataset is a DNA-PAINT measurement of a cell labelled for β-tubulin consisting of only 2,000 camera frames! The Deep-STORM reconstruction without post-processing looks heavily impaired. Merging (linking) of localizations after the drift correction removes prominent spots in the image that are introduced by long-binding imager strands or a high label density at crossings. Filtering according to the confidence value is somehow comparable to filtering by localization precision, as often performed in conventional SMLM analysis pipelines.
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/DS_postprocessing.png" width="800" title="DeepSTORM_postprocessing">
+</p>
+
 
 ## Training Deep-STORM in Google Colab
 
