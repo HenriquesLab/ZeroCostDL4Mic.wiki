@@ -49,7 +49,6 @@ With the exception of the U-net training data, we provide training and test data
 
 
 ## Under beta-testing
-We've been hard at work to make sure that all our current notebook reached maturity and can be considered as stable and fully supported, so we have currently no notebooks in beta.
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
