@@ -53,6 +53,7 @@ We've been hard at work to make sure that all our current notebook reached matur
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
+| DenoiSeg | [here][DenoiSeg_paper] | Denoising and Segmentation | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta notebooks/DenoiSeg_2D_ZeroCostDL4Mic.ipynb) |
 | Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 
 ## Contributed
@@ -135,6 +136,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [CycleGAN_paper]: https://arxiv.org/abs/1703.10593
   [Yolo_paper]: https://ieeexplore.ieee.org/document/8100173
   [Augmentor_paper]: https://academic.oup.com/bioinformatics/article-abstract/35/21/4522/5466454?redirectedFrom=fulltext
+  [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
 
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
