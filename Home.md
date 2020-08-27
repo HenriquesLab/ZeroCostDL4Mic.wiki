@@ -106,6 +106,8 @@ If you want to get the latest fully supported and beta-testing releases of all t
 * [Christophe Leterrier](https://twitter.com/christlet)
 * [Daniel Krentzel](https://twitter.com/DanielKrentzel)
 * [Martin Jones](https://twitter.com/martinjones78)
+* [Wei Ouyang](https://twitter.com/weioyang)
+* [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
