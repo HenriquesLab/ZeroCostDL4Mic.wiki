@@ -24,7 +24,7 @@ For pix2pix to train, **it needs to have access to a paired training dataset**. 
 
  - **Additionally, the corresponding input and output files need to have the same name**.
 
- - Please note that you currently can **only use .PNG files!**
+ - Please note that you currently can **only use RGB .PNG files!**
 
 ### Sample preparation and image acquisition
 
