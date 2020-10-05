@@ -41,7 +41,7 @@ In the pix2pix and CycleGAN notebooks, the model checkpoints are saved every fiv
 
 The SSIM metric is used to evaluate whether two images contain the same structures. It is a normalized metric and an SSIM of 1 indicates a perfect similarity between two images. Therefore for SSIM, the closer to 1, the better. The SSIM maps are constructed by calculating the SSIM metric in each pixel by considering the surrounding structural similarity in the neighborhood of that pixel (currently defined as a window of 11 pixels and with Gaussian weighting of 1.5-pixel standard deviation, see our Wiki for more info). 
 
-**mSSIM** is the SSIM value calculated across the entire window of both images.
+**mSSIM** calculated in the notebooks is the SSIM value calculated across the entire window of both images.
 
 
 ## The RSE (Root Squared Error) map
