@@ -60,7 +60,7 @@ The **Intersection over Union** metric is a method that can be used to quantify 
 
 These scores are available in the YOLOv2 notebook. If you want to read in more detail about these scores, we recommend [this brief explanation](https://medium.com/@jonathan_hui/map-mean-average-precision-for-object-detection-45c121a31173).
 
-*mAP score:** This refers to the mean average precision of the model on the given dataset. This value gives an indication of how precise the predictions of the classes on this dataset are when compared to the ground-truth. Values closer to 1 indicate a good fit.
+**mAP score:** This refers to the mean average precision of the model on the given dataset. This value gives an indication of how precise the predictions of the classes on this dataset are when compared to the ground-truth. Values closer to 1 indicate a good fit.
 
 **Precision:** This is the proportion of the correct classifications (true positives) in all the predictions made by the model.
 
