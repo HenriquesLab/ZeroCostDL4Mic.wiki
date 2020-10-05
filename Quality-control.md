@@ -50,8 +50,19 @@ This is a display of the root of the squared difference between the normalized p
 
 **PSNR (Peak signal-to-noise ratio)** is a metric that gives the difference between the ground truth and prediction (or source input) in decibels, using the peak pixel values of the prediction and the MSE between the images. The higher the score the better the agreement.
 
-## The SSIM (structural similarity) map
+## Intersection over Union
 
+The **Intersection over Union** metric is a method that can be used to quantify the percent overlap between the target mask and your prediction output. **Therefore, the closer to 1, the better the performance.** This metric can be used to assess the quality of your model to accurately predict segmentation. 
+
+## mAP score, Precision and Recall
+
+These scores are available in the YOLOv2 notebook. If you want to read in more detail about these scores, we recommend [this brief explanation](https://medium.com/@jonathan_hui/map-mean-average-precision-for-object-detection-45c121a31173).
+
+*mAP score:** This refers to the mean average precision of the model on the given dataset. This value gives an indication of how precise the predictions of the classes on this dataset are when compared to the ground-truth. Values closer to 1 indicate a good fit.
+
+**Precision:** This is the proportion of the correct classifications (true positives) in all the predictions made by the model.
+
+**Recall:** This is the proportion of the detected true positives in all the detectable data.
 
 
 
