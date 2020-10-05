@@ -28,7 +28,31 @@ For networks producing a grey-scale image, e.g. CARE, Noise2Void, U-Net, and Lab
 
 For networks producing a binary or semantic image, e.g., StarDist, the metric used is IoU (intersection over union). The YOLOv2 notebook uses the mean average precision score (mAP) as in Everingham et al., reflecting the validity of the bounding box positions and the corresponding classification. More information on how these metrics are implemented can be found in the ZeroCostDL4Mic manuscript.
 
-
+![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/QCmaps_v2.png)
 
 In the pix2pix and CycleGAN notebooks, the model checkpoints are saved every five epochs; the QC section helps to identify the best checkpoint to use and retrieves the corresponding optimal model. Specifically, these QC sections allow the user to perform predictions using all the saved checkpoints and estimate the quality of these predictions by comparing them to the provided ground truth images using the SSIM metrics.
+
+
+# Quality metrics used in the notebooks
+
+## The SSIM (structural similarity) map
+
+The SSIM metric is used to evaluate whether two images contain the same structures. It is a normalized metric and an SSIM of 1 indicates a perfect similarity between two images. Therefore for SSIM, the closer to 1, the better. The SSIM maps are constructed by calculating the SSIM metric in each pixel by considering the surrounding structural similarity in the neighborhood of that pixel (currently defined as a window of 11 pixels and with Gaussian weighting of 1.5-pixel standard deviation, see our Wiki for more info). 
+
+**mSSIM** is the SSIM value calculated across the entire window of both images.
+
+
+## The RSE (Root Squared Error) map
+
+This is a display of the root of the squared difference between the normalized predicted and target or the source and the target. In this case, a smaller RSE is better. A perfect agreement between target and prediction will lead to an RSE map showing zeros everywhere (dark).
+
+**NRMSE (normalized root mean squared error)** gives the average difference between all pixels in the images compared to each other. Good agreement yields low NRMSE scores.
+
+**PSNR (Peak signal-to-noise ratio)** is a metric that gives the difference between the ground truth and prediction (or source input) in decibels, using the peak pixel values of the prediction and the MSE between the images. The higher the score the better the agreement.
+
+## The SSIM (structural similarity) map
+
+
+
+
 
