@@ -1,4 +1,3 @@
-**WARNING!! This page is under construction. WARNING !!!**
 
 This page describes the workflow of a typical notebook run-through in a step-by-step fashion. You can also refer to [this video](https://www.youtube.com/watch?v=GzD2gamVNHI&feature=youtu.be) for a complete run-through or take a look at the manual as PDF [here](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/ZeroCostDL4Mic_UserManual_v1.2.pdf).
 
@@ -15,7 +14,7 @@ But here are the different steps:
 
 2. Now, you need some training dataset. You can either test the networks on the example training dataset that we provide or generate your own training dataset to be used on your own data. The different pages of our Wiki describe how to acquire the data you need in order to train the different networks. 
 
-If you decide to simply test the networks on our example training dataset, you can simply follow the different Zenodo links that we provide on [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki). You can download the whole dataset by clocking on the **Download** button on the Zenodo pages. (For U-net we do not provide dataset ourselves but point towards an available dataset originally generated for the ISBI 2012 Segmentation challenge, see the [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet) for details).
+If you decide to simply test the networks on our example training dataset, you can simply follow the different Zenodo links that we provide on [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki). You can download the whole dataset by clicking on the **Download** button on the Zenodo pages. (For U-net we do not provide dataset ourselves but point towards an available dataset originally generated for the ISBI 2012 Segmentation challenge, see the [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet) for details).
 
 ![][FigureZenodoDownload]
 
@@ -29,11 +28,11 @@ If you decide to simply test the networks on our example training dataset, you c
 
 ![][FigureOpenInColab]
 
-On the left-hand side you will find a Table of content that can be navigated through by clocking on the different items. It is important that you read the **0. Before getting started** section.
+On the left-hand side, you will find a Table of content that can be navigated through by clicking on the different items. It is important that you read the **0. Before getting started** section.
 
 ![][FigureToC]
 
-At that stage, you will not be bale to make changes to the notebook unless you save a copy of the notebook. This can be easily done by going into _File_ and _Save a copy in Drive..._. If you are signed into a Google Drive account, this will automatically save a copy of the notebook in your Google Drive in the **Colab Notebooks** folder.
+At that stage, you will not be able to make changes to the notebook unless you save a copy of the notebook. This can be easily done by going into _File_ and _Save a copy in Drive..._. If you are signed into a Google Drive account, this will automatically save a copy of the notebook in your Google Drive in the **Colab Notebooks** folder.
 
 ![][ColabNotebookFolderOnGDrive]
 
@@ -45,7 +44,7 @@ At that stage, you will not be bale to make changes to the notebook unless you s
 
 ![][FigureMountingDrive]
 
-Once mounted, the drive and all it content is accessible via the dedicated tab on the left of the page.
+Once mounted, the drive and all its content is accessible via the dedicated tab on the left of the page.
 
 ![][FigureFileTab]
 
@@ -53,23 +52,23 @@ Once mounted, the drive and all it content is accessible via the dedicated tab o
 
 After running section 2, if you already have a trained model and only wish to perform prediction using this trained model on new data, you can then jump to the **5. Use the network** section.
 
-8. Section 3 then provides very important information and requires important user input to prepare for the network training. The first part of section 3 highlights and describes the different parameters that the user will need to provide in order perform the training. This will include going the location (**path**, on the Google Drive) of the different parts of the trining dataset (source and target for fully supervised networks such as U-net, Stardist, CARE and Label-free prediction, or only the source training dataset for unsupervised networks like Noise2Void). The other parts of the user input will be the training parameters, e.g. number of epochs, number of steps, batch size. If you are unsure about the meaning of these parameters, you can also refer to our [Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary). Some parameters are currently considered as advanced and can simply be left as their default values if the user wants to get started with a simple training session.
+8. Section 3 then provides very important information and requires important user input to prepare for the network training. The first part of section 3 highlights and describes the different parameters that the user will need to provide in order to perform the training. This will include going the location (**path**, on the Google Drive) of the different parts of the training dataset (source and target for fully supervised networks such as U-net, Stardist, CARE, and Label-free prediction, or only the source training dataset for unsupervised networks like Noise2Void). The other parts of the user input will be the training parameters, e.g. number of epochs, number of steps, batch size. If you are unsure about the meaning of these parameters, you can also refer to our [Glossary page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary). Some parameters are currently considered as advanced and can simply be left as their default values if the user wants to get started with a simple training session.
 
 A typical section 3 user input will look like the figure below. **Do not forget to run this cell for the notebook to take your input into account**.
 
 ![][FigureUserInput]
 
-9. You will also be able to visualise a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
+9. You will also be able to visualize a randomly chosen dataset from your training dataset for inspection that the data was uploaded and mounted properly.
 
 ![][FigureDataInspection]
 
 # Training the model and performing quality control
 
-10. Here we go! Now, you can start the training by running the **Train the network** section. In some cases, the network may throw some minor warnings about TensorFlow versions, this is not an issue and this can be ignored. We have enforced specific versions of TensorFlow in order to improve reliability of the notebooks.
+10. Here we go! Now, you can start the training by running the **Train the network** section. In some cases, the network may throw some minor warnings about TensorFlow versions, this is not an issue and this can be ignored. We have enforced specific versions of TensorFlow in order to improve the reliability of the notebooks.
 
 ![][FigureTrainingSection]
 
-This step can take a few minutes to a few hours depending on the network, training parameters and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take ((here shown as ~2s / epochs and 400 epochs, it should take about 15min, so yes, you have time for a coffee). The time taken for the training will be indicated once it's complete. 
+This step can take a few minutes to a few hours depending on the network, training parameters, and training dataset size. So be patient! The time taken by each epoch is sometimes displayed as an output of the network training. This can be used to estimate how long the training will take ((here shown as ~2s / epochs and 400 epochs, it should take about 15min, so yes, you have time for a coffee). The time taken for the training will be indicated once it's complete. 
 
 ![][FigureEpochTime]
 
@@ -85,7 +84,7 @@ Section 5 of the notebook is very important! It allows you to perform some impor
 
 The Quality control datasets should **not** be included in the training dataset during training, otherwise the network performance will be over-estimated.
 
-12. First, you will need to choose whether you are performing Quality control on the current trained model (as obtained in section 4), or whether you will be doing on a model that was previously trained in a different session. For the latter, you will need to provide model path and name. 
+12. First, you will need to choose whether you are performing Quality control on the current trained model (as obtained in section 4), or whether you will be doing on a model that was previously trained in a different session. For the latter, you will need to provide a model path and name. 
 
 ![][QCModelChoice]
 
@@ -95,7 +94,7 @@ Below are examples of loss function curves over training time, both from the tra
 
 13. The second stage of quality control is to see whether the network is able to generalise to unseen dataset, using a Quality control dataset. This is performed here by the user providing a set of data with the known ground truth output. Depending on the type of network, we use Root Squared Error (RSE) and SSIM or Intersection over union as metrics in order to visually and qualitatively assess whether the model can provide accurate output from unseen data.
 
-Here in the case of Stardist, because the model predicts a segmentation image, the metric used is Intersection over union. We describe the meaning of these metrics in details in the Supplementary information of our paper.
+Here in the case of Stardist, because the model predicts a segmentation image, the metric used is Intersection over union. We describe the meaning of these metrics in detail in the Supplementary information of our paper.
 
 ![][QCmaps]
 
@@ -108,17 +107,17 @@ A different model from the currently loaded model can also be used by providing 
 
 ![][FigureRunningPredictions]
 
-15. The notebook will show you an example of prediction chosen at random from the set of data provided. Here, in this example we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained from the prediction.
+15. The notebook will show you an example of prediction chosen at random from the set of data provided. Here, in this example, we trained a Stardist model and the notebook shows an overlay of the original input image with the mask image obtained from the prediction.
 
 ![][FigurePredictionOutput]
 
-16. The predictions obtained from the unseen data is now available in the Results folder as chosen earlier and can therefore be downloaded from your Google Drive for further analysis.
+16. The predictions obtained from the unseen data are now available in the Results folder as chosen earlier and can therefore be downloaded from your Google Drive for further analysis.
 
 ![][FigurePredictionResultsinGDrive]
 
 # Final notes
 
-Many thanks for trying out ZeroCostDL4Mic! Whether you find it useful, intuitive or difficult and buggy, we want to hear from you and always welcome constructive feedbacks. Feel free to report issues on [this page](https://github.com/HenriquesLab/ZeroCostDL4Mic/issues) or drop us an email or simply Tweet your results using #ZeroCostDL4Mic.
+Many thanks for trying out ZeroCostDL4Mic! Whether you find it useful, intuitive, or difficult and buggy, we want to hear from you and always welcome constructive feedback. Feel free to report issues on [this page](https://github.com/HenriquesLab/ZeroCostDL4Mic/issues) or drop us an email or simply Tweet your results using #ZeroCostDL4Mic.
 
 
 [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
