@@ -16,7 +16,7 @@ The metrics calculated will help the user improve the models created by comparin
 
 # Inspection of the loss function
 
-The first performance metrics shown to users are loss curves for model training and validation. They allow users to determine if the training has converged and if the model is overfitting, identifiable by an increasing divergence between the validation and training loss. This divergence appears if the model learns features specific to the training dataset instead of general features applicable to all similar datasets, therefore preventing it from generalizing to unseen data, a common problem for deep neural networks.
+The first performance metrics shown to users are loss curves for model training and validation. **They allow users to determine if the training has converged and if the model is overfitting**, identifiable by an increasing divergence between the validation and training loss. This divergence appears if the model learns features specific to the training dataset instead of general features applicable to all similar datasets, therefore preventing it from generalizing to unseen data, a common problem for deep neural networks.
 
 ![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ErrorCurve_v2.png)
 
@@ -43,22 +43,22 @@ In the pix2pix and CycleGAN notebooks, a different model (called model checkpoin
 
 ## The SSIM (structural similarity) map
 
-The SSIM metric is used to evaluate whether two images contain the same structures. It is a normalized metric and an SSIM of 1 indicates a perfect similarity between two images. Therefore for SSIM, the closer to 1, the better. The SSIM maps are constructed by calculating the SSIM metric in each pixel by considering the surrounding structural similarity in the neighborhood of that pixel (currently defined as a window of 11 pixels and with Gaussian weighting of 1.5-pixel standard deviation, see our Wiki for more info). 
+The SSIM metric is used to evaluate whether two images contain the same structures. It is a normalized metric and an SSIM of 1 indicates a perfect similarity between two images. Therefore for SSIM, the closer to 1, the better. This can be evaluated locally in images, which therefore allows to build a SSIM map. These maps are constructed by calculating the SSIM metric in each pixel by considering the surrounding structural similarity in the neighbourhood of that pixel (typically in a 11x11 pixels window surrounding the pixel of interest). 
 
-**mSSIM** calculated in the notebooks is the SSIM value calculated across the entire window of both images.
+The overall metric **mSSIM** calculated in the notebooks is the SSIM value calculated across the entire image.
 
 
 ## The RSE (Root Squared Error) map
 
-This is a display of the root of the squared difference between the normalized predicted and target or the source and the target. In this case, a smaller RSE is better. A perfect agreement between target and prediction will lead to an RSE map showing zeros everywhere (dark).
+This is a display of the root of the squared difference between the normalized predicted and target or the source and the target (basically showing the absolute value of the pixel difference between the two images). In this case, the closer to 0 the RSE, the better. Therefore, a perfect agreement between target and prediction will lead to an RSE map showing zeros everywhere (dark).
 
 **NRMSE (normalized root mean squared error)** gives the average difference between all pixels in the images compared to each other. Good agreement yields low NRMSE scores.
 
 **PSNR (Peak signal-to-noise ratio)** is a metric that gives the difference between the ground truth and prediction (or source input) in decibels, using the peak pixel values of the prediction and the MSE between the images. The higher the score the better the agreement.
 
-## Intersection over Union
+## Intersection over Union (IoU)
 
-The **Intersection over Union** metric is a method that can be used to quantify the percent overlap between the target mask and your prediction output. **Therefore, the closer to 1, the better the performance.** This metric can be used to assess the quality of your model to accurately predict segmentation. 
+The **Intersection over Union** metric is a method that can be used to **quantify the percentage of overlap between the target mask and the network output**. The closer to 1, the better the performance. This metric can be used to assess the quality of models to accurately predict segmentation.
 
 ## mAP score, Precision and Recall
 
