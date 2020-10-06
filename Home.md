@@ -29,7 +29,7 @@ With the exception of the U-net training data, we provide training and test data
 
 ## Fully supported networks
 
-**!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided (more info on this on the dedicated [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)) !!**
+**!! For U-net example dataset, it seems that the ISBI website is currently broken, so please use the alternative link provided (more info on this on the dedicated [U-Net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)) !!**
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
