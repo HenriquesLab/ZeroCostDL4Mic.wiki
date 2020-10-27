@@ -33,7 +33,7 @@ So, run the cell (**1**), check that the drive is mounted properly (**2**) and a
 
 * **Can I use the training data that you provide to train a model and then use this model to process my own data?** We do not recommend that our training dataset be used on any other data than those provided. More information can be found in the Supplementary Information section of our [**bioRxiv paper**][bRx_link].
 
-* **Can U-net be used for 3D data as the Nature Methods paper highlights?** The current implementation of U-net that we provide does not work directly on 3D stacks. As an alternative, you can always split your stacks into individual slices and run it as a set of 2D images.
+* **Can U-Net be used for 3D data as the Nature Methods paper highlights?** Yes, you should however use the [3D U-Net](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_3D_ZeroCostDL4Mic.ipynb) implementation instead which operates directly on 3D stacks. Alternatively, you can always split your stacks into individual slices and run it as a set of 2D images using the 2D U-Net implementation.    
 
 * **Why do my training/validation error curves look like this?** The training and validation error curve shown below was obtained using CARE (2D) on the provided dataset and shows a large overfitting to the training data, highlighted by the two curves deviating significantly from epoch #50. From this point, the error on the training dataset decreases but the generalization to the validation worsens. 
 ![][ValidationCurve_Overfitting]
