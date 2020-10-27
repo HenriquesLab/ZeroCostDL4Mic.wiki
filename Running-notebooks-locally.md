@@ -1,5 +1,3 @@
-# Running notebooks locally
-
 In order to run ZeroCostDL4Mic notebooks locally, it is important to ensure that the correct packages are installed. We recommend creating a new conda environment on your local machine for every notebook that you intend to use and to install the required packages with pip from a requirements file. 
 
 For instance, to create a conda environment to run the 3D U-Net notebook locally follow these steps:
