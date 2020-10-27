@@ -5,6 +5,7 @@
 + [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 + [Data augmentation](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Data-Augmentation)
 + [Quality control](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Quality-control)
++ [Running notebooks locally](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Running-notebooks-locally)
 
 
 **Fully supported networks:**
