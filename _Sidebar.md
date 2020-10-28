@@ -4,7 +4,7 @@
 + [How to contribute](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute/)
 + [Tips, tricks and FAQs](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Tips,-tricks-and-FAQs)
 + [Data augmentation](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Data-Augmentation)
-+ [Quality control](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Quality-control)
++ [Quality control](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Quality-control-of-trained-models)
 + [Running notebooks locally](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Running-notebooks-locally)
 
 
