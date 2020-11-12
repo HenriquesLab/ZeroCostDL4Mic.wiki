@@ -53,6 +53,8 @@ With the exception of the U-net training data, we provide training and test data
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
 | DenoiSeg | [here][DenoiSeg_paper] | Joint denoising and segmentation | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DenoiSeg_2D_ZeroCostDL4Mic.ipynb) |
+| 3D-RCAN | [here][DenoiSeg_paper] | Joint denoising and segmentation | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DenoiSeg_2D_ZeroCostDL4Mic.ipynb) |
+| Deep-STORM with DeepImageJ export | [Deep-STORM][DeepSTORMpaperLink] and [DeepImageJ][DIJlink]| Joint denoising and segmentation | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DenoiSeg_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -142,6 +144,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [Yolo_paper]: https://ieeexplore.ieee.org/document/8100173
   [Augmentor_paper]: https://academic.oup.com/bioinformatics/article-abstract/35/21/4522/5466454?redirectedFrom=fulltext
   [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
+  [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v2
 
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
