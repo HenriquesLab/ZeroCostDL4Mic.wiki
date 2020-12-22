@@ -6,6 +6,7 @@
 + [Data augmentation](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Data-Augmentation)
 + [Quality control](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Quality-control-of-trained-models)
 + [Running notebooks locally](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Running-notebooks-locally)
++ [Running notebooks on FloydHub] (https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Running-ZeroCostDL4Mic-notebooks-on-FloydHub)
 
 
 **Fully supported networks:**
