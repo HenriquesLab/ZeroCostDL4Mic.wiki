@@ -1,5 +1,3 @@
-# Running ZeroCostDL4Mic notebooks in FloydHub
-
 The notebooks in the ZeroCostDL4Mic project can be exported to other platforms that can use jupyter notebooks. This means that users who encounter resource limitations in Google Colab can easily use the notebooks in more powerful cloud-computing platforms. We had good experience with importing the notebooks to the platform FloydHub [https://www.floydhub.com/](https://www.floydhub.com/) which provides services beyond those available in Google Colab, but for a fee which is calculated based on GPU usage.
 
 ## Below is a step-by-step guide on how to import and use the ZeroCostDL4Mic notebooks in FloydHub.
