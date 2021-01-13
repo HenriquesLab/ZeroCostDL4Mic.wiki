@@ -58,6 +58,7 @@ With the exception of the U-net training data, we provide training and test data
 | 3D-RCAN | [here][3DRCANlink] | Denoising | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/3D-RCAN_ZeroCostDL4Mic.ipynb) |
 | Deep-STORM with DeepImageJ export | [Deep-STORM][DeepSTORMpaperLink] and [DeepImageJ][DIJlink]| Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Deep-STORM_2D_ZeroCostDL4Mic_Fiji_export.ipynb) |
 | U-Net (2D) with DeepImageJ export | [U-Net][Unet_NMeth_link] and [DeepImageJ][DIJlink]| Segmentation | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/U-Net_2D_ZeroCostDL4Mic_exportDeepImageJ.ipynb) |
+| SplineDist | [SplineDist][SplineDist_link] | Instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -176,3 +177,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
   [EliasGitHubpage]: https://github.com/EliasNehme/Deep-STORM
+  [SplineDist_link]: https://www.biorxiv.org/content/10.1101/2020.10.27.357640v1
