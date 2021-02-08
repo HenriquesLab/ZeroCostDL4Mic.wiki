@@ -60,6 +60,7 @@ With the exception of the U-net training data, we provide training and test data
 | U-Net (2D) with DeepImageJ export | [U-Net][Unet_NMeth_link] and [DeepImageJ][DIJlink]| Segmentation | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/U-Net_2D_ZeroCostDL4Mic_exportDeepImageJ.ipynb) |
 | SplineDist | [here][SplineDist_link] | Instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
 | Detectron2 | [here][Detectron2_repo] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Detectron2_2D_ZeroCostDL4Mic.ipynb) |
+| DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -180,3 +181,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [EliasGitHubpage]: https://github.com/EliasNehme/Deep-STORM
   [SplineDist_link]: https://www.biorxiv.org/content/10.1101/2020.10.27.357640v1
   [Detectron2_repo]: https://github.com/facebookresearch/detectron2
+  [DRMIME_link]: https://arxiv.org/abs/2001.09865
