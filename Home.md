@@ -59,6 +59,7 @@ With the exception of the U-net training data, we provide training and test data
 | Deep-STORM with DeepImageJ export | [Deep-STORM][DeepSTORMpaperLink] and [DeepImageJ][DIJlink]| Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Deep-STORM_2D_ZeroCostDL4Mic_Fiji_export.ipynb) |
 | U-Net (2D) with DeepImageJ export | [U-Net][Unet_NMeth_link] and [DeepImageJ][DIJlink]| Segmentation | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/U-Net_2D_ZeroCostDL4Mic_exportDeepImageJ.ipynb) |
 | SplineDist | [here][SplineDist_link] | Instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
+| Detectron2 | [here][Detectron2_repo] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/master/Colab_notebooks/Beta%20notebooks/Detectron2_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -178,3 +179,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
   [EliasGitHubpage]: https://github.com/EliasNehme/Deep-STORM
   [SplineDist_link]: https://www.biorxiv.org/content/10.1101/2020.10.27.357640v1
+  [Detectron2_repo]: https://github.com/facebookresearch/detectron2
