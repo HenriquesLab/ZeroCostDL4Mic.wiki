@@ -153,7 +153,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
   [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v2
   [3DRCANlink]: https://www.biorxiv.org/content/10.1101/2020.08.27.270439v1.full
-  [here][Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
+  [Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
 
 
 
@@ -185,4 +185,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [SplineDist_link]: https://www.biorxiv.org/content/10.1101/2020.10.27.357640v1
   [Detectron2_repo]: https://github.com/facebookresearch/detectron2
   [DRMIME_link]: https://arxiv.org/abs/2001.09865
-  [Cellpose_link] : https://cellpose.readthedocs.io/en/latest/#
+  [Cellpose_link]: https://cellpose.readthedocs.io/en/latest/#
