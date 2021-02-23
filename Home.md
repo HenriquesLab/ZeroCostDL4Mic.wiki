@@ -61,6 +61,7 @@ With the exception of the U-net training data, we provide training and test data
 | SplineDist | [here][SplineDist_link] | Instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
 | Detectron2 | [here][Detectron2_repo] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Detectron2_2D_ZeroCostDL4Mic.ipynb) |
 | DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
+| Cellpose (2D) | [here][Cellpose_NMeth_link] and [here][Cellpose_link] | Cells or Nuclei segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Cellpose_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -152,6 +153,8 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
   [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v2
   [3DRCANlink]: https://www.biorxiv.org/content/10.1101/2020.08.27.270439v1.full
+  [here][Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
+
 
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
@@ -182,3 +185,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [SplineDist_link]: https://www.biorxiv.org/content/10.1101/2020.10.27.357640v1
   [Detectron2_repo]: https://github.com/facebookresearch/detectron2
   [DRMIME_link]: https://arxiv.org/abs/2001.09865
+  [Cellpose_link] : https://cellpose.readthedocs.io/en/latest/#
