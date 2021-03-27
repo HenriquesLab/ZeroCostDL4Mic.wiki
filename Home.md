@@ -62,6 +62,7 @@ With the exception of the U-net training data, we provide training and test data
 | Detectron2 | [here][Detectron2_repo] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Detectron2_2D_ZeroCostDL4Mic.ipynb) |
 | DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
 | Cellpose (2D) | [here][Cellpose_NMeth_link] | Cells or Nuclei segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Cellpose_2D_ZeroCostDL4Mic.ipynb) |
+| DecoNoising (2D) | [here][DecoNoising_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
@@ -154,7 +155,7 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v2
   [3DRCANlink]: https://www.biorxiv.org/content/10.1101/2020.08.27.270439v1.full
   [Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
-
+  [DecoNoising_link]: https://arxiv.org/abs/2008.08414
 
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
