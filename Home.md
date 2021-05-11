@@ -66,9 +66,10 @@ With the exception of the U-net training data, we provide training and test data
 | DecoNoising (2D) | [here][DecoNoising_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
-| Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
+| Network | Paper(s) | Task | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
 | Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
+| Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
 
 ## Contributed
 We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
