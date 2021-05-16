@@ -120,6 +120,8 @@ If you want to get the latest fully supported and beta-testing releases of all t
 * [Martin Jones](https://twitter.com/martinjones78)
 * [Wei Ouyang](https://twitter.com/weioyang)
 * [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
+* [Erlantz Calvo ](https://github.com/ErlantzCalvo)
+* [Ignacio Arganda-Carreras](https://sites.google.com/site/iargandacarreras/home?authuser=0)
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
