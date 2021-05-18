@@ -64,6 +64,7 @@ With the exception of the U-net training data, we provide training and test data
 | DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
 | Cellpose (2D) | [here][Cellpose_NMeth_link] | Cells or Nuclei segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Cellpose_2D_ZeroCostDL4Mic.ipynb) |
 | DecoNoising (2D) | [here][DecoNoising_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
+| Interactive Segmentation - Kaibu | [here][Kaibu_link] | Interactive instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Interactive_Segmentation_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to the notebook in Colab |
@@ -191,3 +192,4 @@ If you want to get the latest fully supported and beta-testing releases of all t
   [Detectron2_repo]: https://github.com/facebookresearch/detectron2
   [DRMIME_link]: https://arxiv.org/abs/2001.09865
   [Cellpose_link]: https://cellpose.readthedocs.io/en/latest/#
+  [Kaibu_link]: https://f1000research.com/articles/10-142?s=09#ref-15
