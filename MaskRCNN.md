@@ -2,7 +2,7 @@ The MaskRCNN ZeroCostDL4Mic notebook is currently in beta. To enable bioimaging 
 
 Please follow these steps to annotate data in Fiji, using this notebook.
 
-1. Open our Annotate_MRCNN_Data macro for Fiji.
+1. Open our Annotate_MRCNN_Data macro for Fiji, [download here](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Annotate_MRCNN_Data.zip).
 1. Open the images you wish to annotate in Fiji.
 2. Use the Polygon selection tool to outline the objects you wish to segment and add each object to the ROI manager using CTRL + t.
 3. Once all the objects are labelled, click on an ROI in the ROI manager and click 'rename'. 
