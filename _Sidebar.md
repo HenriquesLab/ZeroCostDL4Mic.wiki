@@ -20,6 +20,9 @@
 + [CycleGAN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/cycleGAN)
 + [Deep-STORM](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Deep-STORM)
 
+**Beta notebooks
++ [MaskRCNN](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/MaskRCNN)
+
 **Other resources:**
 + [Glossary](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Glossary)
 + [Useful resources](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Useful-Deep-Learning-resources)
