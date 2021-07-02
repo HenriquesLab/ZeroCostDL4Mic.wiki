@@ -1,6 +1,6 @@
-The MaskRCNN ZeroCostDL4Mic notebook is currently in beta. To enable bioimaging tasks, the notebook is designed to take as annotation files csv files which can be created from the ROI manager in Fiji/ImageJ. Below is a macro that can be used to export annotations from the ROI manager into a format that is accepted by the notebook.
+The MaskRCNN ZeroCostDL4Mic notebook is currently in beta. To enable bioimaging tasks, the notebook is designed to take .csvs as annotation files which can be created and exported from the ROI manager in Fiji/ImageJ. You can use our Fiji macro (see link below) to export annotations from Fiji's ROI manager into a format that is accepted by the notebook.
 
-Please follow these steps to annotate data in Fiji, using this notebook.
+To annotate data for the MaskRCNN notebook using the macro, follow the steps below.
 
 1. Open our Annotate_MRCNN_Data macro for Fiji, [download here](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Annotate_MRCNN_Data.zip).
 1. Open the images you wish to annotate in Fiji.
@@ -10,3 +10,5 @@ Please follow these steps to annotate data in Fiji, using this notebook.
 5. When all objects are annotated, enter the directory you want to save the annotations to, into the first line of the macro.
 6. Click Run on the macro. This will save the annotations as a csv file in the directory chosen in 5, and will close the image.
 7. Repeat this for all the images you want to annotate.
+
+To find out more about MaskRCNN, also have a look at the original repository: https://github.com/matterport/Mask_RCNN which contains many questions and answers about MaskRCNN. We will also add some tips and tricks for the use of the ZeroCostDL4Mic notebook here soon.
