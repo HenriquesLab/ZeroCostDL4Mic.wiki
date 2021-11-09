@@ -18,8 +18,9 @@ Training data can be uploaded to the Google Drive from where it can be used to t
 
 ZeroCostDL4Mic provides fully annotated Google Colab optimised Jupyter Notebooks for popular pre-existing networks. These cover a range of important image analysis tasks (e.g. segmentation, denoising, restoration, label-free prediction). There are 3 types of implemented networks:
 * **[Fully supported](Home#fully-supported-networks)** - considered mature and considerably tested by our team. 
-* **[Under beta-testing](Home#under-beta-testing)** - an early prototype of networks which may not be stable yet.
-* **[Contributed](Home#contributed)** - networks following the ZeroCostDL4Mic guidelines and contributed by community members. Although the core ZeroCostDL4Mic team does not maintain these networks, we synergise with the developers with the goal of providing researchers with a similar workflow experience and quality control. We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
+* **[Under beta-testing](Home#under-beta-testing)** - an early prototype of networks that may not be stable yet.
+
+We welcome network contributions from the research community. If you wish to contribute, please read our [guidelines](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/How-to-contribute) first.
 
 ### How to get the notebooks and test datasets?
 
@@ -102,6 +103,13 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 | Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 | Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
 
+## Releated projects hosted elsewhere
+| Network | Paper(s) | Task | Status | Link to example training and test dataset | Direct link to the notebook in Colab |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
+| Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
+
+
 
 # Contributors
 
@@ -137,6 +145,8 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 * [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 * [Erlantz Calvo ](https://github.com/ErlantzCalvo)
 * [Ignacio Arganda-Carreras](https://sites.google.com/site/iargandacarreras/home?authuser=0)
+* [Amin Rezaei](https://twitter.com/AminrezaeiAmin)
+* [Ainhoa Serrano](https://github.com/sgainhoa/DFCAN_ZeroCostDL4Mic)
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
