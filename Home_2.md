@@ -61,7 +61,7 @@ With the exception of the U-net training data, we provide training and test data
 | Network | Paper(s) | Tasks | Status | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Fully supported | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Deep-STORM_2D_ZeroCostDL4Mic.ipynb) |
-| DFCAN | [here][DFCANpaperLink] | XXXX | Under beta-testing | Coming soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Deep-STORM_2D_ZeroCostDL4Mic.ipynb) |
+| DFCAN | [here][DFCANpaperLink] | XXXX | Under beta-testing | [here][DFCANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DFCAN_ZeroCostDL4Mic.ipynb) |
 
 
 ## Object detection networks
@@ -209,6 +209,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [Yolov2ZenodoLink]: https://zenodo.org/record/3941908#.XxrksWMzaV4
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
   [3DUnetDataset]: https://www.epfl.ch/labs/cvlab/data/data-em/
+  [DFCANZenodoLink]: https://www.dropbox.com/s/9f9xat4jbgkdchh/F-actin-small.zip?dl=0
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
@@ -222,4 +223,5 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [BioImageIO_link]: https://bioimage.io/
   [ImageJ_link]: https://imagej.net/
   [EmbedSeg_link]: https://arxiv.org/abs/2101.10033
+  [DFCANpaperLink]: https://www.nature.com/articles/s41592-020-01048-5
 
