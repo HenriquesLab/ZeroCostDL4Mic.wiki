@@ -109,6 +109,9 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 | DeepBacs | [here][DeepBacs_paper] | Toolbox to use Deep Learning to analyse microscopy images of bacteria | [here][DeepBacs_github] | None | 
 | CAFI - DAIN | [here][CAFI_paper] | Content-aware frame interpolation using DAIN | [here][CAFI_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/mpriessner/CAFI/blob/main/DAIN_4_Microscopy.ipynb)|
 | CAFI - ZoomingSlowMo | [here][CAFI_paper] | Content-aware frame interpolation using ZoomingSlowMo | [here][CAFI_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/mpriessner/CAFI/blob/main/ZoomingSlowMo_4_Microscopy.ipynb)|
+| DECODE | [here][DECODE_paper] | Single Molecule Localization Microscopy (SMLM) image reconstruction | [here][DECODE_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uQ7w1zaqpy9EIjUdaLyte99FJIhJ6N8E?usp=sharing)|
+| EM-stellar | [here][EM-stellar_paper] | Electron microscopy image segmentation | [here][EM-stellar_github] | [![Open In Colab](https://colab.research.google.com/github/akhadangi/EM-stellar/blob/master/EM_stellar.ipynb)|
+| EPySeg | [here][EPySeg_paper] | Segmentation of microscopy images of epithelia | [here][EPySeg_github] | [![Open In Colab](https://colab.research.google.com/github/akhadangi/EM-stellar/blob/master/EM_stellar.ipynb)|
 
 
 
@@ -230,4 +233,10 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [DeepBacs_github]: https://github.com/HenriquesLab/DeepBacs/wiki
   [CAFI_paper]: https://www.biorxiv.org/content/10.1101/2021.11.02.466664v1
   [CAFI_github]: https://github.com/mpriessner/CAFI
+  [DECODE_paper]: https://www.nature.com/articles/s41592-021-01236-x
+  [DECODE_github]: https://github.com/TuragaLab/DECODE
+  [EM-stellar_paper]: https://academic.oup.com/bioinformatics/article/37/1/97/6069571?login=true
+  [EM-stellar_github]: https://github.com/cellsmb/em-stellar
+  [EPySeg_paper]: https://journals.biologists.com/dev/article/147/24/dev194589/226105/EPySeg-a-coding-free-solution-for-automated
+  [EPySeg_github]: https://github.com/baigouy/EPySeg
 
