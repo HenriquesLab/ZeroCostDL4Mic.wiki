@@ -100,14 +100,15 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 ## Tools
 | Network | Paper(s) | Task | Status | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
-| Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
+| Augmentor | [here][Augmentor_paper] | Image augmentation | Fully supported  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
+| Quality Control | [here][QC_paper] | Error mapping and quality metrics estimation | Fully supported  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
 
 ## Releated projects hosted elsewhere
-| Network | Paper(s) | Task | Status | Link to example training and test dataset | Direct link to the notebook in Colab |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
-| Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
+| Network | Paper(s) | Aim | Link to the project | Direct link to the notebook in Colab |
+|:-:|:-:|:-:|:-:|:-:|
+| DeepBacs | [here][DeepBacs_paper] | Toolbox to use Deep Learning to analyse microscopy images of bacteria | [here][DeepBacs_github] | None | 
+| CAFI - DAIN | [here][CAFI_paper] | Content-aware frame interpolation using DAIN | [here][CAFI_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/mpriessner/CAFI/blob/main/DAIN_4_Microscopy.ipynb)|
+| CAFI - ZoomingSlowMo | [here][CAFI_paper] | Content-aware frame interpolation using ZoomingSlowMo | [here][CAFI_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/mpriessner/CAFI/blob/main/ZoomingSlowMo_4_Microscopy.ipynb)|
 
 
 
@@ -219,9 +220,14 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [DRMIME_link]: https://arxiv.org/abs/2001.09865
   [Cellpose_link]: https://cellpose.readthedocs.io/en/latest/#
   [Kaibu_link]: https://f1000research.com/articles/10-142?s=09#ref-15
+  [QC_paper]: https://www.nature.com/articles/s41592-021-01284-3
 
   [BioImageIO_link]: https://bioimage.io/
   [ImageJ_link]: https://imagej.net/
   [EmbedSeg_link]: https://arxiv.org/abs/2101.10033
   [DFCANpaperLink]: https://www.nature.com/articles/s41592-020-01048-5
+  [DeepBacs_paper]: https://www.biorxiv.org/content/10.1101/2021.11.03.467152v1
+  [DeepBacs_github]: https://github.com/HenriquesLab/DeepBacs/wiki
+  [CAFI_paper]: https://www.biorxiv.org/content/10.1101/2021.11.02.466664v1
+  [CAFI_github]: https://github.com/mpriessner/CAFI
 
