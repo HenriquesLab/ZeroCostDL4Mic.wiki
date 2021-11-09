@@ -111,7 +111,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 | CAFI - ZoomingSlowMo | [here][CAFI_paper] | Content-aware frame interpolation using ZoomingSlowMo | [here][CAFI_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/mpriessner/CAFI/blob/main/ZoomingSlowMo_4_Microscopy.ipynb)|
 | DECODE | [here][DECODE_paper] | Single Molecule Localization Microscopy (SMLM) image reconstruction | [here][DECODE_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uQ7w1zaqpy9EIjUdaLyte99FJIhJ6N8E?usp=sharing)|
 | EM-stellar | [here][EM-stellar_paper] | Electron microscopy image segmentation | [here][EM-stellar_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akhadangi/EM-stellar/blob/master/EM_stellar.ipynb)|
-| EPySeg | [here][EPySeg_paper] | Segmentation of microscopy images of epithelia | [here][EPySeg_github] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akhadangi/EM-stellar/blob/master/EM_stellar.ipynb)|
+| EPySeg | [here][EPySeg_paper] | Segmentation of microscopy images of epithelia | [here][EPySeg_github] | [![Open In Colab](https://github.com/baigouy/notebooks/blob/master/EPySeg_build_or_train_a_model_or_further_train_pretrained_EPySeg_model_v3.ipynb)|
 
 
 
