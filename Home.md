@@ -148,7 +148,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 * [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 * [Erlantz Calvo ](https://github.com/ErlantzCalvo)
 * [Ignacio Arganda-Carreras](https://sites.google.com/site/iargandacarreras/home?authuser=0)
-* [Amin Rezaei](https://twitter.com/AminrezaeiAmin)
+* [Amin Rezaei](https://github.com/aminrezaei-img)
 * [Ainhoa Serrano](https://github.com/sgainhoa/DFCAN_ZeroCostDL4Mic)
 
 ## Researchers providing guidance and recommendations
