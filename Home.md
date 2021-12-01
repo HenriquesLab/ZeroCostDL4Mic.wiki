@@ -6,7 +6,7 @@ ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep L
 
 ![][WikiMainFigure]
 
-Training data can be uploaded to the Google Drive from where it can be used to train models using the provided Colab notebooks in a web-browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
+Training data can be uploaded to Google Drive from where it can be used to train models using the provided Colab notebooks in a web browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
 
 # Want to see a short video demonstration?
 
@@ -152,6 +152,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 * [Ignacio Arganda-Carreras](https://sites.google.com/site/iargandacarreras/home?authuser=0)
 * [Amin Rezaei](https://github.com/aminrezaei-img)
 * [Ainhoa Serrano](https://github.com/sgainhoa/DFCAN_ZeroCostDL4Mic)
+* Seyed M. Hosseini
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
