@@ -17,14 +17,13 @@ For instance, to create a Conda environment to run the 3D U-Net notebook locally
 5. To install the necessary packages navigate to the location of `requirements.txt` and run `$ pip install -r requirements.txt` 
 6. Let us know if you encounter any issues and enjoy ;)
 
-# Tutorial explaining how to connect Google Colab to a local runtime
+# How to connect Google Colab to a local runtime
 
 These tutorials were written by Seyed Hosseini and funded by Abo Akademi University's "Open Science" initiative.
 
 | Video tutorial | Text-based tutorial | 
 |:-:|:-:|
 | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Run_notebook_locally.png)](https://www.youtube.com/watch?v=3Kkiub5Sw8M) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Run_notebook_locally_pdf.png)](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Local%20Runtime%20Guide.pdf)
-
 
 
 # How to modify a ZeroCostDL4Mic notebook so that they can work locally
