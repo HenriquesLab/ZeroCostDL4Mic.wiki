@@ -26,5 +26,5 @@ These tutorials were written by Seyed Hosseini and funded by Abo Akademi Univers
 | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Run_notebook_locally.png)](https://www.youtube.com/watch?v=3Kkiub5Sw8M) | [![](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Run_notebook_locally_pdf.png)](https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Local%20Runtime%20Guide.pdf)
 
 
-# How to modify a ZeroCostDL4Mic notebook so that they can work locally
+# How to modify a ZeroCostDL4Mic notebook so that it can run locally
 (coming soon)
