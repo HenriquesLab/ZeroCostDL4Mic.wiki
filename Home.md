@@ -102,6 +102,8 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | Augmentor | [here][Augmentor_paper] | Image augmentation | Fully supported  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 | Quality Control | [here][QC_paper] | Error mapping and quality metrics estimation | Fully supported  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
+| Mounting DropBox in Google Colab | None | Tutorial explaining how to mount a Dropbox account in Google Colab | Under beta-testing   | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Mounting_DropBox_To_Google_Colab.ipynb) |
+| Mounting Mega Drive in Google Colab | None | Tutorial explaining how to mount a Mega account in Google Colab | Under beta-testing   | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Mounting_Mega_Drive_To_Google_Colab.ipynb) |
 
 ## Related projects hosted elsewhere
 | Network | Paper(s) | Aim | Link to the project | Direct link to the notebook in Colab |
