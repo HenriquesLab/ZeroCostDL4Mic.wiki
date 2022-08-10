@@ -33,8 +33,8 @@ With the exception of the U-net training data, we provide training and test data
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | U-Net (2D) | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Binary segmentation | Fully supported | 07/08/22 ❌ Broken (Joanna P.) | [here][zhixuhaoGithubLink]| [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
-| U-Net (3D) | [here][3D_UNET_paper] | Binary segmentation | Fully supported | | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_3D_ZeroCostDL4Mic.ipynb) |
-| U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Semantic segmentation | Under beta-testing | 09/08/22 ✅  working (EGM) | [here](https://doi.org/10.5281/zenodo.5639253) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
+| U-Net (3D) | [here][3D_UNET_paper] | Binary segmentation | Fully supported | 09/08/22 ✅  working (EGM) | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_3D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Semantic segmentation | Under beta-testing | 09/08/22 ✅  working (EGM) | [here](https://doi.org/10.5281/zenodo.5639253) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic.ipynb) |
 | DenoiSeg | [here][DenoiSeg_paper] | Joint denoising and binary segmentation | Fully supported | | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DenoiSeg_ZeroCostDL4Mic.ipynb) |
 | StarDist (2D) | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Instance segmentation | Fully supported | 09/08/22 ✅  working (EGM) | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/StarDist_2D_ZeroCostDL4Mic.ipynb) |
 | StarDist (3D) | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2] | Instance segmentation | Fully supported | 05/08/22 ✅ working (GJ) | [from Stardist github][Stardist3Dgithub] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/StarDist_3D_ZeroCostDL4Mic.ipynb) |
@@ -88,15 +88,15 @@ With the exception of the U-net training data, we provide training and test data
 
 
 ## BioImage.io notebooks
-Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink].
+Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are exported in the BioImage.IO format as well and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link].
 
 | Network | Paper(s) | Task | Last test  | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:| :-:|
-| StarDist (2D) with DeepImageJ export | StarDist: [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2], and [DeepImageJ][DIJlink]| Nuclei segmentation | 09/08/22 ✅  working (EGM) | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/StarDist_2D_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
+| StarDist (2D)| StarDist: [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2], and [DeepImageJ][DIJlink] and [BioImage Model Zoo][BioImageIO_paper_link]| Nuclei segmentation | 09/08/22 ✅  working (EGM) | [here][StardistZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/StarDist_2D_ZeroCostDL4Mic.ipynb) |
 | Deep-STORM with DeepImageJ export | [Deep-STORM][DeepSTORMpaperLink] and [DeepImageJ][DIJlink]| Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data |  | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/Deep-STORM_2D_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
-| U-Net (2D) with DeepImageJ export | [U-Net][Unet_NMeth_link] and [DeepImageJ][DIJlink]| Segmentation | 09/08/22 ✅  working (EGM) | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/U-Net_2D_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
-| U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Semantic segmentation | 09/08/22 ✅  working (EGM) | [here](https://doi.org/10.5281/zenodo.5639253) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
-| U-Net (3D) with DeepImageJ export | [3D U-Net][3D_UNET_paper] and [DeepImageJ][DIJlink]| Segmentation | 09/08/22 ✅  working (EGM) | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/BioImage.io%20notebooks/U-Net_3D_ZeroCostDL4Mic_BioImageModelZoo_export.ipynb) |
+| U-Net (2D) | [U-Net][Unet_NMeth_link] and [DeepImageJ][DIJlink] and [BioImage Model Zoo][BioImageIO_paper_link]| Segmentation | 09/08/22 ✅  working (EGM) | [ISBI challenge][UnetISBILink] or [here][zhixuhaoGithubLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] and [DeepImageJ][DIJlink] and [BioImage Model Zoo][BioImageIO_paper_link]| Semantic segmentation | 09/08/22 ✅  working (EGM) | [here](https://doi.org/10.5281/zenodo.5639253) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic.ipynb) |
+| U-Net (3D)| [3D U-Net][3D_UNET_paper] and [DeepImageJ][DIJlink] and [BioImage Model Zoo][BioImageIO_paper_link]| Segmentation | 09/08/22 ✅  working (EGM) | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_3D_ZeroCostDL4Mic.ipynb) |
 
 ## Tools
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
@@ -188,7 +188,6 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [Yolo_paper]: https://ieeexplore.ieee.org/document/8100173
   [Augmentor_paper]: https://academic.oup.com/bioinformatics/article-abstract/35/21/4522/5466454?redirectedFrom=fulltext
   [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
-  [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v3
   [3DRCANlink]: https://www.biorxiv.org/content/10.1101/2020.08.27.270439v1.full
   [Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
   [DecoNoising_link]: https://arxiv.org/abs/2008.08414
@@ -229,7 +228,11 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [QC_paper]: https://www.nature.com/articles/s41592-021-01284-3
 
   [BioImageIO_link]: https://bioimage.io/
+  [BioImageIO_paper_link]: https://doi.org/10.1101/2022.06.07.495102
+  [Ilastik_link]: https://www.ilastik.org/documentation/nn/nn
   [ImageJ_link]: https://imagej.net/
+  [DIJlink]: https://doi.org/10.1038/s41592-021-01262-9
+
   [EmbedSeg_link]: https://arxiv.org/abs/2101.10033
   [DFCANpaperLink]: https://www.nature.com/articles/s41592-020-01048-5
   [DeepBacs_paper]: https://www.biorxiv.org/content/10.1101/2021.11.03.467152v1
