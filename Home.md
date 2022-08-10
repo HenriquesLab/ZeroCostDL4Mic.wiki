@@ -2,11 +2,11 @@
 
 ## Overview
 
-ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging. It exploits the ease-of-use and access to GPU provided by [**Google Colab**][1]. 
+ZeroCostDL4Mic is a toolbox for the training and implementation of common Deep Learning approaches to microscopy imaging. It exploits the ease of use and access to GPU provided by [**Google Colab**][1]. 
 
 ![][WikiMainFigure]
 
-Training data can be uploaded to Google Drive from where it can be used to train models using the provided Colab notebooks in a web browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
+Training data can be uploaded to Google Drive, which can be used to train models using the provided Colab notebooks in a web browser. Inference (predictions) on unseen data can then also be performed within the same notebook, therefore not requiring any local hardware or software set-up.
 
 # Want to see a short video demonstration?
 
@@ -16,7 +16,7 @@ Training data can be uploaded to Google Drive from where it can be used to train
 
 ## Implemented networks
 
-ZeroCostDL4Mic provides fully annotated Google Colab optimised Jupyter Notebooks for popular pre-existing networks. These cover a range of important image analysis tasks (e.g. segmentation, denoising, restoration, label-free prediction). There are 3 types of implemented networks:
+ZeroCostDL4Mic provides fully annotated Google Colab optimized Jupyter Notebooks for popular pre-existing networks. These cover a range of important image analysis tasks (e.g., segmentation, denoising, restoration, label-free prediction). There are 3 types of implemented networks:
 * **[Fully supported](Home#fully-supported-networks)** - considered mature and considerably tested by our team. 
 * **[Under beta-testing](Home#under-beta-testing)** - an early prototype of networks that may not be stable yet.
 
@@ -32,7 +32,7 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| U-Net (2D) | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Binary segmentation | Fully supported | 07/08/22 ❌ Broken (Joanna P.) | [here][zhixuhaoGithubLink]| [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Binary segmentation | Fully supported |  09/08/22 ✅  working (EGM) | [here][zhixuhaoGithubLink]| [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
 | U-Net (3D) | [here][3D_UNET_paper] | Binary segmentation | Fully supported | 09/08/22 ✅  working (EGM) | [EPFL dataset][3DUnetDataset] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_3D_ZeroCostDL4Mic.ipynb) |
 | U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Semantic segmentation | Under beta-testing | 09/08/22 ✅  working (EGM) | [here](https://doi.org/10.5281/zenodo.5639253) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic.ipynb) |
 | DenoiSeg | [here][DenoiSeg_paper] | Joint denoising and binary segmentation | Fully supported | | Available soon | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DenoiSeg_ZeroCostDL4Mic.ipynb) |
@@ -51,7 +51,7 @@ With the exception of the U-net training data, we provide training and test data
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Noise2Void (2D) | [here][N2V_arXiv_link] | Self-supervised denoising | Fully supported | | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (3D) | [here][N2V_arXiv_link] | Self-supervised denoising | Fully supported | | [here][Noise2Void3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_3D_ZeroCostDL4Mic.ipynb) |
-| CARE (2D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | 10/08/22 ✅  working (GJ) | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
 | CARE (3D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
 | 3D-RCAN | [here][3DRCANlink] | Supervised denoising | Under beta-testing | | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/3D-RCAN_ZeroCostDL4Mic.ipynb) |
 | DecoNoising (2D) | [here][DecoNoising_link] | Self-supervised denoising | Under beta-testing | | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
@@ -88,7 +88,7 @@ With the exception of the U-net training data, we provide training and test data
 
 
 ## BioImage.io notebooks
-Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are exported in the BioImage.IO format as well and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link].
+Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are also exported in the BioImage.IO format and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link].
 
 | Network | Paper(s) | Task | Last test  | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:| :-:|
