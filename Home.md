@@ -102,7 +102,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Augmentor | [here][Augmentor_paper] | Image augmentation | Fully supported |  12/08/22 ✅  working (GJ)  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
-| Quality Control | [here][QC_paper] | Error mapping and quality metrics estimation | Fully supported |  | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
+| Quality Control | [here][QC_paper] | Error mapping and quality metrics estimation | Fully supported | 12/08/22 ✅  working (GJ) | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
 | Mounting DropBox or MEGA in Google Colab | None | Tutorial explaining how to mount a Dropbox or MEGA account in Google Colab using Rsync | Under beta-testing |   | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Mounting_DropBox_To_Google_Colab.ipynb) |
 
 
