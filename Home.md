@@ -84,7 +84,7 @@ With the exception of the U-net training data, we provide training and test data
 ## Registration networks
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Under beta-testing | | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
+| DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Under beta-testing |  12/08/22 ✅  working (GJ)  | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
 
 
 ## BioImage.io notebooks
