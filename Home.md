@@ -62,7 +62,7 @@ With the exception of the U-net training data, we provide training and test data
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Deep-STORM | [here][DeepSTORMpaperLink] | Single Molecule Localization Microscopy (SMLM) image reconstruction from high-density emitter data | Fully supported | | Training data simulated in the notebook or available from [here][DeepSTORMZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Deep-STORM_2D_ZeroCostDL4Mic.ipynb) |
 | DFCAN | [here][DFCANpaperLink] | image upsampling | Under beta-testing | | [here][DFCANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DFCAN_ZeroCostDL4Mic.ipynb) |
-
+| WGAN | [here][WGANpaperLink] | image upsampling | Under beta-testing | 22/09/22 ✅  working (IvanHidalgo & EGM) | [here][DFCANZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/WGAN_ZeroCostDL4Mic.ipynb) |
 
 ## Object detection networks
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
@@ -154,6 +154,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 * [Amin Rezaei](https://github.com/aminrezaei-img)
 * [Ainhoa Serrano](https://github.com/sgainhoa/DFCAN_ZeroCostDL4Mic)
 * Seyed M. Hosseini
+* [Iván Hidalgo](https://github.com/IvanHCenalmor)
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
@@ -193,6 +194,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [DecoNoising_link]: https://arxiv.org/abs/2008.08414
   [RetinaNet_paper]: https://arxiv.org/abs/1708.02002
   [MaskRCNN_link]: https://arxiv.org/abs/1703.06870
+  [WGANpaperLink]: https://proceedings.mlr.press/v70/arjovsky17a.html
 
   [6]: https://github.com/HenriquesLab/ZeroCostDL4Mic/releases
   [7]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/ReleaseDownload.png
