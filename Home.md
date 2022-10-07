@@ -54,12 +54,12 @@ With the exception of the U-net training data, we provide training and test data
 
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Noise2Void (2D) | [here][N2V_arXiv_link] | Self-supervised denoising | Fully supported | 06/10/22 ✅  working (EGM) | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
+| Noise2Void (2D) | [here][N2V_arXiv_link] | Self-supervised denoising | Fully supported | 06/10/22 ✅  working (EGM) | [here][NoisyNuclei] or [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (3D) | [here][N2V_arXiv_link] | Self-supervised denoising | Fully supported | 10/08/22 ✅  working (GJ)  | [here][Noise2Void3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_3D_ZeroCostDL4Mic.ipynb) |
-| CARE (2D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | 10/08/22 ✅  working (GJ) | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | 10/08/22 ✅  working (GJ) | [here][NoisyNuclei] or [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
 | CARE (3D) | [here][CARE_NatMethods_link] | Supervised denoising | Fully supported | 10/08/22 ✅  working (GJ) | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_3D_ZeroCostDL4Mic.ipynb) |
 | 3D-RCAN | [here][3DRCANlink] | Supervised denoising | Under beta-testing | | [here][CARE3DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/3D-RCAN_ZeroCostDL4Mic.ipynb) |
-| DecoNoising (2D) | [here][DecoNoising_link] | Self-supervised denoising | Under beta-testing |  18/08/22 ✅  working (GJ)  | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
+| DecoNoising (2D) | [here][DecoNoising_link] | Self-supervised denoising | Under beta-testing |  18/08/22 ✅  working (GJ)  | [here][NoisyNuclei] or [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/DecoNoising_2D_ZeroCostDL4Mic.ipynb) |
 
 
 ## Super-resolution microscopy networks
@@ -223,6 +223,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [zhixuhaoGithubLink]: https://github.com/zhixuhao/unet
   [3DUnetDataset]: https://www.epfl.ch/labs/cvlab/data/data-em/
   [DFCANZenodoLink]: https://www.dropbox.com/s/9f9xat4jbgkdchh/F-actin-small.zip?dl=0
+  [NoisyNuclei]: https://zenodo.org/record/5750174#.Y0BMDdJBxkg
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
