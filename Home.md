@@ -93,7 +93,7 @@ With the exception of the U-net training data, we provide training and test data
 
 
 ## BioImage.io notebooks
-Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are also exported in the BioImage.IO format and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link].
+Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are also exported in the BioImage.IO format and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link]. Check our [user guide][bioimageio_userguide] to learn how to use the resources in the BioImage Model Zoo with ZeroCostDL4Mic.
 
 | Network | Paper(s) | Task | Last test  | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -240,6 +240,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [Ilastik_link]: https://www.ilastik.org/documentation/nn/nn
   [ImageJ_link]: https://imagej.net/
   [DIJlink]: https://doi.org/10.1038/s41592-021-01262-9
+  [bioimageio_userguide]: https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/BioImage-Model-Zoo
 
   [EmbedSeg_link]: https://arxiv.org/abs/2101.10033
   [DFCANpaperLink]: https://www.nature.com/articles/s41592-020-01048-5
