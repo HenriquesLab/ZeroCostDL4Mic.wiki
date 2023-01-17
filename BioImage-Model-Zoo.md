@@ -22,13 +22,18 @@ The models trained with ZeroCostDL4Mic notebooks are linked to the corresponding
 <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/model_notebook_card.png" align="center" width="500"/>
 
 
-### Search for a pre-trained model compatible with a notebook
+## Search for a pre-trained model compatible with a notebook
+
 One may be interested in a specific notebook or neural network available in the ZeroCostDL4Mic platform and would like to search for existing trained models. That is possible by searching for ZeroCostDL4Mic content with the search bar and clicking on `Applications`. There, all the notebooks can be found. For each notebook's card, one can see the existing pre-trained models in the zoo compatible with this notebook 
 
 <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_card.png" align="center" width="500"/>
 
-### Loading a pre-trained model in the notebook
-![][notebook_section3]
+## Loading a pre-trained model in the notebook for inference
+
+All ZeroCostDL4Mic have the same structure. To reuse the model during training, one just needs to go to section 3 of the notebook and specify that the model to load is from the BioImage Model Zoo and the ID or nick name of the model (displayed in the model card). 
+
+<img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_section3.png" align="center" width="500"/>
+
 # Contributing a pre-trained model
 
 
