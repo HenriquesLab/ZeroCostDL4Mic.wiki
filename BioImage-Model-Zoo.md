@@ -4,7 +4,7 @@ ZeroCostDL4Mic is a community partner of the [BioImage Model Zoo][bioimageio] an
 
 # Fine-tuning a pre-trained model from the BioImage Model Zoo
 ## Search for models compatible with ZeroCostDL4Mic
-![][]
+![][bioimageio_search]
 ### Open the correct notebook
 
 ### Search for a pre-trained model compatible with a notebook
@@ -14,7 +14,7 @@ ZeroCostDL4Mic is a community partner of the [BioImage Model Zoo][bioimageio] an
 
   [bioimageio]: https://bioimage.io
   [ai4life]: https://ai4life.eurobioimaging.eu/
-  [WikiMainFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/MainFig1_Wiki_v11.png
+  [bioimageio_search]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/bioimageio_search.png
 
 
 
