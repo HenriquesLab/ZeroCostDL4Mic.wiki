@@ -1,9 +1,6 @@
 # Community partner
 
-ZeroCostDL4Mic is a community partner of the [BioImage Model Zoo][bioimageio] and the [AI4Life consortium][ai4life]. This means that in the notebooks, you can consume some of the pre-trained models of the zoo and also export trained models in the BioImage Model Zoo format, enabling their deployment in other user-friendly software for image processing.
-Two are the type of things you can do with the models in the zoo and ZeroCostDL4Mic: 
-1. [Keep training or fine-tuning a model with new data, or to do some transfer learning.](#run-a-training-schedule-using-a-pre-trained-model)
-2. [Use a model from the zoo to process data (*i.e.*, inference).](#run-inference-using-a-pre-trained-model)
+ZeroCostDL4Mic is a community partner of the [BioImage Model Zoo][bioimageio] and the [AI4Life consortium][ai4life]. This means that in the notebooks, you can consume some of the pre-trained models of the zoo for [fine-tuning with new data, or to do some transfer learning.](#run-a-training-schedule-using-a-pre-trained-model-from-the-bioimage-model-zoo) Also, these notebooks can [export trained models in the BioImage Model Zoo format](#contributing-a-pre-trained-model), enabling their deployment in other user-friendly software for image processing.
 
 Here we will guide you through the steps to perform any of the previous tasks. 
 
@@ -30,17 +27,16 @@ One may be interested in a specific notebook or neural network available in the 
 
 <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_card.png" align="center" width="500"/>
 
-# Use BioImage Model Zoo resources in ZeroCostDL4Mic
-## Run a training schedule using a pre-trained model
+# Run a training schedule using a pre-trained model from the BioImage Model Zoo
 
-All ZeroCostDL4Mic have the same structure. To reuse the model during training, one can go to section 3 of the notebook and specify that the model is from the BioImage Model Zoo and the ID or nickname of the model (displayed in the model card). 
+All ZeroCostDL4Mic have the same structure. To reuse the model during training, one can go to section 3 of the notebook and specify that the model is from the BioImage Model Zoo and the ID or nickname of the model (displayed on the model card). 
 
-<img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_section3.png" align="center" width="500"/>
-
-## Run inference using a pre-trained model
+<img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_section3.png" align="center" width="700"/>
 
 # Contributing a pre-trained model
+After the assessment of the new model's performance, in section 5, it is possible to export the recently trained model following the format of the BioImage Model Zoo. Thus, it can be directly [uploaded to the BioImage Model Zoo](https://bioimage.io/docs/#/contribute_models/README?id=_2-upload-the-model-to-the-bioimage-model-zoo-a-hrefhttpsocembldeindexphpsjbwwjggsxh0vym6-target_blank-relnoopenervideo-tutorial) as a new model.
 
+<img src="https://raw.githubusercontent.com/HenriquesLab/ZeroCostDL4Mic/master/Wiki_files/bioimageio/model_export.png" align="center" width="700"/>
 
   [bioimageio]: https://bioimage.io
   [ai4life]: https://ai4life.eurobioimaging.eu/
