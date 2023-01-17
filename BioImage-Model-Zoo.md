@@ -2,7 +2,7 @@
 
 ZeroCostDL4Mic is a community partner of the [BioImage Model Zoo][bioimageio] and the [AI4Life consortium][ai4life]. This means that in the notebooks, you can consume some of the pre-trained models of the zoo and also export trained models in the BioImage Model Zoo format, enabling their deployment in other user-friendly software for image processing.
 Two are the type of things you can do with the models in the zoo and ZeroCostDL4Mic: 
-1. [Keep training or fine-tuning a model with new data, or to do some transfer learning.](#fine-tuning-a-pre-trained-model-from-the-bioimage-model-zoo)
+1. [Keep training or fine-tuning a model with new data, or to do some transfer learning.](#run-a-training-schedule-using-a-pre-trained-model)
 2. [Use a model from the zoo to process data (*i.e.*, inference).][]
 
 Here we will guide you through the steps to perform any of the previous tasks. 
@@ -30,10 +30,10 @@ One may be interested in a specific notebook or neural network available in the 
 
 <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_card.png" align="center" width="500"/>
 
-# Run a training schedule using a pre-trained model from the BioImage Model Zoo
-## Loading a pre-trained model before training
+# Use BioImage Model Zoo resources in ZeroCostDL4Mic
+## Run a training schedule using a pre-trained model
 
-All ZeroCostDL4Mic have the same structure. To reuse the model during training, one just needs to go to section 3 of the notebook and specify that the model to load is from the BioImage Model Zoo and the ID or nick name of the model (displayed in the model card). 
+All ZeroCostDL4Mic have the same structure. To reuse the model during training, one can go to section 3 of the notebook and specify that the model is from the BioImage Model Zoo and the ID or nickname of the model (displayed in the model card). 
 
 <img src="https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/bioimageio/notebook_section3.png" align="center" width="500"/>
 ## Loading a pre-trained model in the notebook for inference
