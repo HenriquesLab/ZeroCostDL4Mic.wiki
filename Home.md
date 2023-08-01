@@ -72,7 +72,7 @@ With the exception of the U-net training data, we provide training and test data
 ## Object detection networks
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| YOLOv2 | [here][Yolo_paper] | Object detection (bounding boxes) | Fully supported | | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/YOLOv2_ZeroCostDL4Mic.ipynb) |
+| YOLOv2 | [here][Yolo_paper] | Object detection (bounding boxes) | Fully supported |🔴 broken | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/YOLOv2_ZeroCostDL4Mic.ipynb) |
 | Detectron2 | [here][Detectron2_repo] | Object detection (bounding boxes) | Under beta-testing | | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/Detectron2_2D_ZeroCostDL4Mic.ipynb) |
 | RetinaNet | [here][RetinaNet_paper] | Object detection (bounding boxes) | Under beta-testing | | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/RetinaNet_ZeroCostDL4Mic.ipynb) |
 
