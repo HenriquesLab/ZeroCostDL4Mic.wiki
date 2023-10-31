@@ -180,8 +180,8 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [Unet_NMeth_link]: https://www.nature.com/articles/s41592-018-0261-2#author-information
   [N2V_arXiv_link]: https://arxiv.org/abs/1811.10980
   [N2V_Github_link]: https://github.com/juglab/n2v
-  [Stardist_arxiv_link1]: https://arxiv.org/abs/1806.03535
-  [Stardist_arxiv_link2]: http://openaccess.thecvf.com/content_WACV_2020/papers/Weigert_Star-convex_Polyhedra_for_3D_Object_Detection_and_Segmentation_in_Microscopy_WACV_2020_paper.pdf
+  [Stardist_arXiv_link1]: https://arxiv.org/abs/1806.03535
+  [Stardist_arXiv_link2]: http://openaccess.thecvf.com/content_WACV_2020/papers/Weigert_Star-convex_Polyhedra_for_3D_Object_Detection_and_Segmentation_in_Microscopy_WACV_2020_paper.pdf
   [Stardist_Github_link]: https://github.com/mpicbg-csbd/stardist
   [fnet_NMeth_link]: https://www.nature.com/articles/s41592-018-0111-2
   [fnet_Github_link]: https://github.com/AllenCellModeling/pytorch_fnet
