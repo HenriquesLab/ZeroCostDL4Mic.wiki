@@ -9,10 +9,17 @@ But here are the different steps:
 
 # Preparing your data
 
-1. Decide what task you want to perform using ZeroCostDL4Mic: we currently provide published networks that can perform **image segmentation**, **denoising**, **restoration** and **artificial labelling**. Please refer to [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) for info on the currently implemented notebooks. You should also read our [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2020.03.20.000133v1) on the general framework to understand whether that's the right tool for you.
+1. Decide what task you want to perform using ZeroCostDL4Mic: we currently provide published networks that can perform **image segmentation**, **denoising**, **restoration** and **artificial labelling**. Please refer to [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) for info on the currently implemented notebooks. You should also read our [paper](https://www.nature.com/articles/s41467-021-22518-0) about the general framework to understand whether that's the right tool for you.
 ![][NetworkTasksFigure]
 
-2. Now, you need some training dataset. You can either test the networks on the example training dataset that we provide or generate your own training dataset to be used on your own data. The different pages of our Wiki describe how to acquire the data you need in order to train the different networks. 
+2. Now, you need a training dataset. You can either test the networks on the example training dataset that we provide or generate your own training dataset to train a model for your data. The different pages of our Wiki describe how to acquire the data you need in order to train the different networks. 
+
+3. The data should be divided into two sets: 
+  -  Train dataset: Contains the images that will be used to train the deep learning model. 
+  -  Test dataset: The images that will be used for the Quality Check of the trained model. These images should never be included in the model training. 
+For most tasks, the data needs to be organised in two subfolders, one with the `source images` (e.g., brightfield microscopy images) and another with `target images` (e.g., masks of the cells segmented in the brightfield microscopy images). When using supervised learning methods, paired images in these folders share identical filenames, ensuring each source image correctly corresponds to its target. Otherwise, they can differ. For the quality check, the names should be the same in both folders. 
+
+The notebooks are designed to work with both `.png` and  `.tiff` file formats. For specific applications, such as SMLM, the data needs to be given in text format (`.csv`). 
 
 If you decide to simply test the networks on our example training dataset, you can simply follow the different Zenodo links that we provide on [our main Wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki). You can download the whole dataset by clicking on the **Download** button on the Zenodo pages. (For U-net we do not provide dataset ourselves but point towards an available dataset originally generated for the ISBI 2012 Segmentation challenge, see the [U-net page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet) for details).
 
