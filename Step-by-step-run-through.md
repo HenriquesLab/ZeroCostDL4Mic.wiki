@@ -17,6 +17,7 @@ But here are the different steps:
 3. The data should be divided into two sets: 
   -  Train dataset: Contains the images that will be used to train the deep learning model. 
   -  Test dataset: The images that will be used for the Quality Check of the trained model. These images should never be included in the model training. 
+
 For most tasks, the data needs to be organised in two subfolders, one with the `source images` (e.g., brightfield microscopy images) and another with `target images` (e.g., masks of the cells segmented in the brightfield microscopy images). When using supervised learning methods, paired images in these folders share identical filenames, ensuring each source image correctly corresponds to its target. Otherwise, they can differ. For the quality check, the names should be the same in both folders. 
 
 The notebooks are designed to work with both `.png` and  `.tiff` file formats. For specific applications, such as SMLM, the data needs to be given in text format (`.csv`). 
