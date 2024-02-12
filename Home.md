@@ -92,6 +92,11 @@ With the exception of the U-net training data, we provide training and test data
 | DRMIME | [here][DRMIME_link] | Affine or perspective image registration | Under beta-testing |  12/08/22 ✅  working (GJ)  | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/DRMIME_2D_ZeroCostDL4Mic.ipynb) |
 
 
+## Image generation network
+| Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Diffusion Model (SMLM) | [here][Diffusion_SMLM] | SMLM image generation | Fully supported |  12/02/24 ✅  working (EGM)  | [here][CycleGANZenodoLink] and [here][shareloc] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Diffusion_Model_for_SMLM_ZeroCostDL4Mic.ipynb) |
+
 ## BioImage.io notebooks
 Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are also exported in the BioImage.IO format and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link]. Check our [user guide][bioimageio_userguide] to learn how to use the resources in the BioImage Model Zoo with ZeroCostDL4Mic.
 
@@ -226,6 +231,7 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [DFCANZenodoLink]: https://www.dropbox.com/s/9f9xat4jbgkdchh/F-actin-small.zip?dl=0
   [NoisyNuclei]: https://zenodo.org/record/5750174#.Y0BMDdJBxkg
   [livecell_data]: https://zenodo.org/records/10277106
+  [shareloc]: https://shareloc.xyz
 
   [StardistMICCAIlink]: https://link.springer.com/chapter/10.1007%2F978-3-030-00934-2_30
   [DeepSTORMpaperLink]: https://www.osapublishing.org/optica/abstract.cfm?uri=optica-5-4-458
@@ -256,4 +262,5 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
   [EM-stellar_github]: https://github.com/cellsmb/em-stellar
   [EPySeg_paper]: https://journals.biologists.com/dev/article/147/24/dev194589/226105/EPySeg-a-coding-free-solution-for-automated
   [EPySeg_github]: https://github.com/baigouy/EPySeg
+  [Diffusion_SMLM]: https://www.biorxiv.org/content/10.1101/2023.07.06.548004v2
 
