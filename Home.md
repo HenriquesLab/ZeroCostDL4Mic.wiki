@@ -166,6 +166,8 @@ Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used
 * [Ainhoa Serrano](https://github.com/sgainhoa/DFCAN_ZeroCostDL4Mic)
 * Seyed M. Hosseini
 * [Iván Hidalgo](https://github.com/IvanHCenalmor)
+* [Alon Saguy](https://github.com/alonsaguy)
+
 
 ## Researchers providing guidance and recommendations
 * [Martin Weigert](https://twitter.com/martweig)
