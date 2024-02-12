@@ -95,7 +95,7 @@ With the exception of the U-net training data, we provide training and test data
 ## Image generation network
 | Network | Paper(s) | Tasks | Status | Last test | Link to example training and test dataset | Direct link to the notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Diffusion Model (SMLM) | [here][Diffusion_SMLM] | SMLM image generation | Fully supported |  12/02/24 ✅  working (EGM)  | [here][CycleGANZenodoLink] and [here][shareloc] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Diffusion_Model_for_SMLM_ZeroCostDL4Mic.ipynb) |
+| Diffusion Model for SMLM | [here][Diffusion_SMLM] | SMLM image generation | Fully supported |  12/02/24 ✅  working (EGM)  | [here][CycleGANZenodoLink] and [here][shareloc] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Diffusion_Model_SMLM_ZeroCostDL4Mic.ipynb) |
 
 ## BioImage.io notebooks
 Networks that are compatible with [BioImage.IO][BioImageIO_link] and can be used in [ImageJ][ImageJ_link] via [deepImageJ][DIJlink] or [Ilastik][Ilastik_link]. The trained models in these notebooks are also exported in the BioImage.IO format and can be uploaded to the [BioImage Model Zoo][BioImageIO_paper_link]. Check our [user guide][bioimageio_userguide] to learn how to use the resources in the BioImage Model Zoo with ZeroCostDL4Mic.
