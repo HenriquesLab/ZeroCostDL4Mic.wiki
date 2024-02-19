@@ -9,6 +9,7 @@
 + [Running notebooks on FloydHub](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Running-ZeroCostDL4Mic-notebooks-on-FloydHub)
 + [BioImage Modell Zoo user guide](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/BioImage-Model-Zoo)
 + [ZeroCostDL4Mic over time](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/History-of-ZeroCostDL4Mic)
+
 **Fully supported networks:**
 + [U-Net](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Unet)
 + [StarDist](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist)
